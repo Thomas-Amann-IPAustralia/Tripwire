@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X3E05B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to an IP Australia webpage about preventing infringement of IP, focusing on strategies to protect IP rights, labeling, monitoring, and counterfeiting. The IPFR page in question deals with reporting scams, fraud, and risks to public interest related to IP, including how to report and what agencies to contact. The content areas overlap broadly around IP protection, but the upstream change does not update or contradict any specific procedural, legal, or factual information presented in the IPFR page about reporting scams or fraud. There are no changes to reporting processes, agency contacts, or scam definitions that would require updating the IPFR page. Therefore, no amendment is needed.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3969,
+  "completion_tokens": 166,
+  "total_tokens": 4135,
+  "processing_time_seconds": 2.379930661000003,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857278+00:00"
+}

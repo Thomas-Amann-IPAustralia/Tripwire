@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X922F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to amendments in customs legislation introducing a new offence and infringement notice scheme for false trade marks at the border, specifically targeting importation of counterfeit goods. The IPFR page concerns the opposition process to new or amended patents in Australia, which is a distinct subject area focused on patent validity challenges prior to grant. There is no direct impact on the patent opposition procedures, timelines, fees, or outcomes described in the IPFR page. The legislative changes do not affect the accuracy or currency of the patent opposition content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2759,
+  "completion_tokens": 136,
+  "total_tokens": 2895,
+  "processing_time_seconds": 2.7866537319999907,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856815+00:00"
+}

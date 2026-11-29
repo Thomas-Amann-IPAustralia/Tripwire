@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X80188",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The IPFR page 'Infringement 101' provides a broad, introductory overview of IP infringement concepts aimed at small businesses and creators, focusing on general principles and practical understanding rather than specific legislative details or procedural updates. The upstream changes include a legislative amendment introducing a new strict liability offence for importation of goods bearing false trade marks and infringement notices under customs law, as well as updates to an IP Australia webpage about preventing infringement that include procedural and enforcement details. However, the IPFR page does not contain specific references to customs legislation, infringement notice schemes, or detailed procedural steps that would be rendered inaccurate by these changes. The page's content remains accurate as a general educational resource and does not require updates to reflect these specific legal amendments or procedural details. Therefore, no change to the IPFR page is necessary.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3781,
+  "completion_tokens": 196,
+  "total_tokens": 3977,
+  "processing_time_seconds": 2.926144550999993,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856637+00:00"
+}

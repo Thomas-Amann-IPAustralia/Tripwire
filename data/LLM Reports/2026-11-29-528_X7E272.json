@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X7E272",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns amendments to customs legislation introducing a new strict liability offence and infringement notice scheme related to importation of goods bearing false trade marks. This is a regulatory and enforcement change at the border involving the Australian Border Force and Customs, which complements the existing Notice of Objection scheme under the Trade Marks Act. However, the IPFR page 'What happens in an IP Australia hearing?' focuses on the internal administrative hearing process at IP Australia for disputes such as oppositions and challenges to IP rights. The customs amendments do not affect the procedural steps, fees, hearing scheduling, or decision-making processes described in the IPFR page. Therefore, the content about hearings at IP Australia remains accurate and does not require update based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1573,
+  "completion_tokens": 179,
+  "total_tokens": 1752,
+  "processing_time_seconds": 2.7214128309999523,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856952+00:00"
+}

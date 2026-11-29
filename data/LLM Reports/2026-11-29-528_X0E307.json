@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X0E307",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The first upstream change introduces a new strict liability offence for the importation of goods bearing false trade marks and enables the Australian Border Force to issue infringement notices as an alternative to prosecution. This directly affects the section in the IPFR page discussing customs enforcement as an option for addressing overseas infringement, specifically regarding the seizure of infringing goods at the border. The IPFR page currently only mentions the Notice of Objection scheme under the Trade Marks Act 1995 but does not reflect this new enforcement mechanism via infringement notices under the Customs Regulation. Including this new enforcement option would improve the accuracy and currency of the page. The second change, while related to IP infringement prevention, does not introduce specific procedural or legal changes that contradict or update the IPFR page content.",
+  "suggested_changes": [
+    "Update the 'Enforcement options' section to include information about the new strict liability offence for importing goods bearing false trade marks introduced by the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026, and explain that the Australian Border Force can now issue infringement notices as an alternative to prosecution for such offences.",
+    "Clarify that this new infringement notice scheme complements the existing Notice of Objection scheme under the Trade Marks Act 1995, enhancing customs enforcement options against counterfeit goods."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4253,
+  "completion_tokens": 289,
+  "total_tokens": 4542,
+  "processing_time_seconds": 4.073546546999978,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856587+00:00"
+}

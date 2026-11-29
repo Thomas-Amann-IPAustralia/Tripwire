@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X11701",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes include a legislative amendment introducing a new strict liability offence for the importation of goods bearing false trade marks, with a new infringement notice scheme under the Customs Regulation 2015. This is a significant development relevant to the IPFR page's guidance on what to do if someone infringes your IP, especially regarding counterfeit goods and enforcement options. Additionally, the updated IP Australia webpage content emphasizes the ability to lodge a notice of objection with the Australian Border Force to seize suspected infringing goods, which aligns with the new legislative framework. The IPFR page currently mentions the Notice of Objection scheme but does not reflect the new strict liability offence or the infringement notice scheme as an alternative to prosecution. Given the audience of small business owners, updating the page to include this new enforcement mechanism and its implications would improve accuracy and usefulness.",
+  "suggested_changes": [
+    "Add a section explaining the new strict liability offence for importing goods bearing false trade marks introduced by the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026.",
+    "Update the enforcement options to include the Australian Border Force's ability to issue infringement notices as an alternative to prosecution for counterfeit goods under the new Customs Regulation 2015 amendments.",
+    "Clarify that the infringement notice scheme complements the existing Notice of Objection scheme and provides an additional financial deterrent against counterfeit imports.",
+    "Enhance the counterfeit goods section to reflect the new legislative framework and enforcement tools available to IP rights holders."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7730,
+  "completion_tokens": 327,
+  "total_tokens": 8057,
+  "processing_time_seconds": 7.243496018999963,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856391+00:00"
+}

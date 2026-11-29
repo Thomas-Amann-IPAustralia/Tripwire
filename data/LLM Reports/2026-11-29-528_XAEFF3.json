@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XAEFF3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes in the upstream source relate to general advice on how to prevent infringement of IP rights, including strategies, labeling, market monitoring, and anti-counterfeit measures. These changes do not affect the specific content of the IPFR page on patent infringement, which focuses on defining patent infringement, what is protected, examples, and exceptions under the Patents Act 1990. There are no updates to statutory references, time periods, or legal thresholds in the IPFR page content that are contradicted or outdated by the upstream changes. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5882,
+  "completion_tokens": 150,
+  "total_tokens": 6032,
+  "processing_time_seconds": 2.9738004140000385,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856499+00:00"
+}

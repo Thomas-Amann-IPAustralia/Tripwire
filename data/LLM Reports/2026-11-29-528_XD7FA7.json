@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XD7FA7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The external changes relate to a proposed amendment establishing a new strict liability offence for importation of goods bearing false trade marks and enabling infringement notices under the Customs Infringement Notice Scheme. This concerns customs enforcement and importation offences rather than the trade mark opposition process described in the IPFR page. The IPFR page focuses on challenging trade mark registrations through opposition procedures with IP Australia, including timelines, fees, and procedural steps. The new customs offence and infringement notice scheme do not affect the accuracy or currency of the opposition process information provided. Therefore, no update to the opposition process content is required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3145,
+  "completion_tokens": 156,
+  "total_tokens": 3301,
+  "processing_time_seconds": 2.2116329560000167,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856683+00:00"
+}

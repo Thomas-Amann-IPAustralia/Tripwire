@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about how to prevent infringement of IP, focusing on infringement definitions, enforcement, and protection strategies. The IPFR page is about common scams impersonating IP Australia and warning signs to identify them. The change does not update or contradict any specific factual detail in the IPFR page about scams, email domains, payment methods, or reporting procedures. Therefore, the IPFR page content remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3066,
+  "completion_tokens": 126,
+  "total_tokens": 3192,
+  "processing_time_seconds": 1.915916429000049,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857125+00:00"
+}

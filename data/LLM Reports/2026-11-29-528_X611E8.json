@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X611E8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream changes relate to amendments in customs legislation concerning false trade marks and infringement notices for importation of counterfeit goods. These changes pertain to trade marks enforcement and customs procedures, which are distinct from the patent opposition process described in the IPFR page. The IPFR page focuses specifically on responding to oppositions filed against patents through IP Australia's administrative hearing process. There is no overlap or direct impact on the procedural details, costs, timelines, or outcomes of patent oppositions. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2560,
+  "completion_tokens": 145,
+  "total_tokens": 2705,
+  "processing_time_seconds": 3.8777518319999444,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856773+00:00"
+}

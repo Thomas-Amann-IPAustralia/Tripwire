@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X7F52E",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The IPFR page discusses Toyota's use of the Australian Border Force's Notice of Objection scheme to combat counterfeit products. The upstream change introduces a new strict liability offence for importing goods bearing false trade marks and a new Customs Infringement Notice Scheme as an alternative to prosecution. This new infringement notice scheme is intended to complement the existing Notice of Objection scheme. Since the IPFR page currently only references the Notice of Objection scheme, it is now outdated and should be updated to reflect this new enforcement mechanism that affects how counterfeit goods are handled at the border.",
+  "suggested_changes": [
+    "Add a section explaining the new Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026, highlighting the introduction of a strict liability offence for importing counterfeit goods and the new Customs Infringement Notice Scheme as an alternative enforcement tool alongside the existing Notice of Objection scheme.",
+    "Update the description of the ABF's enforcement options to include the ability to issue infringement notices for counterfeit imports, explaining how this complements Toyota's existing use of the Notice of Objection scheme.",
+    "Clarify that the enforcement landscape for counterfeit goods at the border is evolving with new legislative tools that may affect how companies like Toyota collaborate with the ABF to protect their IP."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2410,
+  "completion_tokens": 288,
+  "total_tokens": 2698,
+  "processing_time_seconds": 3.7533320889999686,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857444+00:00"
+}

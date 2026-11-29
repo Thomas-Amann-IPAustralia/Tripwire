@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes include the introduction of a new strict liability offence for the importation of goods bearing false trade marks under the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026, which enables Australian Border Force to issue infringement notices as an alternative to prosecution. This is a significant legal development related to trade mark infringement enforcement at the border. The IPFR page on 'Infringement 101' currently discusses infringement basics, including trade mark infringement and enforcement, but does not mention this new enforcement mechanism or the role of infringement notices under customs law. Additionally, the changes to the IP Australia webpage on preventing infringement emphasize the role of Australian Border Force in seizing suspected infringing goods and lodging notices of objection, which aligns with the new customs enforcement framework. Therefore, the IPFR page should be updated to include information about this new strict liability offence, the infringement notice scheme by Customs, and how it complements existing trade mark enforcement options, to keep the content accurate and current for small business owners.",
+  "suggested_changes": [
+    "Add a section explaining the new strict liability offence for importing goods bearing false trade marks introduced by the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026.",
+    "Include information that the Australian Border Force can now issue infringement notices as an alternative to prosecution for counterfeit goods at the border, providing a financial deterrent.",
+    "Explain how this new customs infringement notice scheme complements the existing Notice of Objection scheme under the Trade Marks Act 1995 for seizing infringing goods.",
+    "Update the enforcement section to highlight the role of Australian Border Force in IP infringement enforcement at the border, including the ability to temporarily seize suspected infringing goods.",
+    "Mention that this new enforcement option is intended to help small businesses protect their trade marks against counterfeit imports more effectively."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 10225,
+  "completion_tokens": 403,
+  "total_tokens": 10628,
+  "processing_time_seconds": 7.026745938999966,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856061+00:00"
+}

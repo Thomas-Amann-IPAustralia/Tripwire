@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XD0E48",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is from an IP Australia webpage about how to prevent infringement of IP, which includes general advice on infringement, monitoring, and protection strategies such as brand registries and anti-counterfeit measures. The IPFR page on notifying online marketplaces of infringement already covers the use of brand registries, monitoring, and takedown mechanisms on online platforms. The change does not introduce new procedures, timeframes, or legal thresholds that would directly affect the accuracy or currency of the IPFR page content. It mainly provides additional background and detail on prevention strategies rather than altering the process or requirements for notifying online marketplaces. Therefore, no specific amendments to the IPFR page are required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4110,
+  "completion_tokens": 171,
+  "total_tokens": 4281,
+  "processing_time_seconds": 2.537554689999979,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857231+00:00"
+}

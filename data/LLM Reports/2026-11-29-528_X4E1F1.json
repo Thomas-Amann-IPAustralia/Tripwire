@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage on how to prevent infringement of IP provide detailed guidance on protecting IP rights, monitoring the market, labeling IP, and combating counterfeit goods. However, the IPFR page in question focuses on the risks of using IP that is not yours, the need to check ownership, and obtaining permission or licenses. The upstream changes do not contradict or update any specific factual statements, legal thresholds, or procedural steps in the IPFR page. They add more detailed enforcement and protection advice, which is complementary but does not require updating the existing IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6750,
+  "completion_tokens": 147,
+  "total_tokens": 6897,
+  "processing_time_seconds": 3.4599499249999326,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856544+00:00"
+}

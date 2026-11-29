@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes include the introduction of the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026, which establishes a new strict liability offence for importing goods bearing false trade marks and allows the Australian Border Force to issue infringement notices as an alternative to prosecution. This is a significant legal development directly relevant to the IPFR page's discussion on enforcement against counterfeit goods and reporting IP crime. The IPFR page currently references the Australian Border Force's role in seizing counterfeit goods but does not mention this new infringement notice scheme or the strict liability offence. Including this new enforcement mechanism will improve the accuracy and currency of the guidance provided to small business owners about their options and the legal framework for dealing with counterfeit imports.",
+  "suggested_changes": [
+    "Add a section explaining the new strict liability offence for importing goods bearing false trade marks introduced by the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026.",
+    "Update the description of enforcement options to include that the Australian Border Force (ABF) can now issue infringement notices for counterfeit imports as an alternative to prosecution.",
+    "Clarify that this new infringement notice scheme complements the existing Notice of Objection scheme under the Trade Marks Act 1995, which allows the ABF to seize suspected infringing goods.",
+    "Include a note that this amendment is recent and may affect how counterfeit goods are handled at the border, providing a financial deterrent to importers of counterfeit goods."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4177,
+  "completion_tokens": 327,
+  "total_tokens": 4504,
+  "processing_time_seconds": 3.939257792000035,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857079+00:00"
+}

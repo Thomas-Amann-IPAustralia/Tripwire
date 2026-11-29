@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XFC0CD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document is a webpage from IP Australia about how to prevent infringement of IP. It provides practical advice and tips on enforcement, monitoring, labelling, and anti-counterfeit measures. However, the IPFR page is a glossary of IP terms and statuses, providing definitions and explanations rather than procedural or strategic guidance. The change does not update or contradict any specific definitions, legal thresholds, or statutory references in the glossary. Therefore, the glossary content remains accurate and current despite the upstream content update.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4470,
+  "completion_tokens": 133,
+  "total_tokens": 4603,
+  "processing_time_seconds": 2.2356121170000733,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856994+00:00"
+}

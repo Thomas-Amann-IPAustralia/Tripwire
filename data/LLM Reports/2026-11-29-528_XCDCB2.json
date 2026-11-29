@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The IPFR page currently mentions the Australian Border Force (ABF) Notice of Objection scheme as an enforcement option available only if the trade mark is registered. The upstream change introduces a new strict liability offence for importation of goods bearing false trade marks and enables the ABF to issue infringement notices as an alternative to prosecution. This is a significant legislative development that affects enforcement options related to registered trade marks at the border. The IPFR page should be updated to reflect this new enforcement mechanism and the existence of infringement notices under the Customs Infringement Notice Scheme, providing more accurate and current information to users about their enforcement options.",
+  "suggested_changes": [
+    "Update the section on enforcement options to include the new Customs Infringement Notice Scheme allowing the Australian Border Force to issue infringement notices for importation of goods bearing false trade marks as an alternative to prosecution.",
+    "Clarify that this new scheme complements the existing Notice of Objection scheme under the Trade Marks Act 1995.",
+    "Add a note that this amendment is part of the Customs Legislation Amendment (False Trade Marks Infringement Notices) Bill 2026, which establishes a strict liability offence for importation of counterfeit goods."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2681,
+  "completion_tokens": 273,
+  "total_tokens": 2954,
+  "processing_time_seconds": 3.2048258219999752,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856728+00:00"
+}

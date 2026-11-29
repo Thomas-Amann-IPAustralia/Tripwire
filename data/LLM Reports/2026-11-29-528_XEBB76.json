@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a detailed update to the IP Australia webpage on how to prevent infringement of IP, including practical enforcement tips, labeling, market monitoring, and anti-counterfeit measures. However, the IPFR page 'What is IP and how does it protect me?' provides a high-level overview of IP types and general benefits of IP rights without specific procedural details or enforcement steps. There is no specific factual information, statutory reference, or procedural detail in the IPFR page that is contradicted or outdated by the upstream change. The IPFR page remains accurate as a general introduction to IP and its protective function.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3005,
+  "completion_tokens": 154,
+  "total_tokens": 3159,
+  "processing_time_seconds": 5.5346480010000505,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.857319+00:00"
+}

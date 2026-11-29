@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-29-528",
+  "ipfr_page_id": "X39428",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes include a new strict liability offence for importing goods bearing false trade marks and the ability for Australian Border Force to issue infringement notices as an alternative to prosecution. While these changes relate to IP infringement and enforcement, the IPFR page is focused on practical advice for small businesses on how to avoid infringing others' IP, including conducting searches, creating original work, understanding permitted uses, and obtaining permission. The page does not provide detailed legal enforcement mechanisms or statutory offence descriptions that would be affected by the new Customs legislation amendments. Additionally, the changes to the IP Australia webpage emphasize enforcement strategies and market monitoring but do not contradict or render inaccurate any specific guidance or factual content in the IPFR page. Therefore, no specific factual or procedural content in the IPFR page is outdated or incorrect as a result of these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6068,
+  "completion_tokens": 196,
+  "total_tokens": 6264,
+  "processing_time_seconds": 3.814556037999978,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-29T10:04:34.856316+00:00"
+}
