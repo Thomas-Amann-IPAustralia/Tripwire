@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to news items about a parliamentary committee recommending Australia ratify the GRATK Treaty and the Regulatory Reform Omnibus Act 2026 receiving Royal Assent to streamline parts of Australia's IP system. However, the IPFR page content is a general overview of what IP is and how it protects rights holders, without specific references to treaties, legislative acts, or procedural details that have changed. There are no specific dates, statutory references, or procedural steps in the IPFR page that are contradicted or outdated due to these news updates. Therefore, the page remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2603,
+  "completion_tokens": 156,
+  "total_tokens": 2759,
+  "processing_time_seconds": 2.1808929879999823,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182523+00:00"
+}

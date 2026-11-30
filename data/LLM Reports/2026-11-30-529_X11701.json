@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document reports on recent news items from IP Australia, including the tabling of the Annual Report 2025-26, a parliamentary committee recommendation for Australia to ratify the GRATK Treaty, and the Royal Assent of the Regulatory Reform Omnibus Act 2026 introducing reforms to streamline Australia's IP system. However, none of these updates provide specific changes to the procedural steps, timeframes, or legal thresholds related to responding to IP infringement that are described in the IPFR page. The IPFR page content remains accurate and current for its intended audience, as it provides general guidance on what to do if someone infringes your IP without referencing any specific legislative provisions or dates that have changed. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2018,
+  "completion_tokens": 188,
+  "total_tokens": 2206,
+  "processing_time_seconds": 2.4352025550000462,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182683+00:00"
+}

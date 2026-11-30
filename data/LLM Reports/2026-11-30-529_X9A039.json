@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to a webpage about how to prevent infringement of IP, including general advice on enforcement, labeling, monitoring, and counterfeiting. While the topic overlaps with trade mark registration and enforcement, the changes do not provide any updated or corrected specific information about trade mark registration fees, timeframes, procedures, or legal thresholds that would directly affect the accuracy or currency of the IPFR page content. The IPFR page content about registering a trade mark remains accurate and up to date based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7269,
+  "completion_tokens": 136,
+  "total_tokens": 7405,
+  "processing_time_seconds": 2.2975915370000166,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182409+00:00"
+}

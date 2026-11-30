@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes are to a page about how to prevent infringement of IP, focusing on definitions of infringement, why it matters, and general tips on protecting IP such as labeling, monitoring, and searching existing IP. The IPFR page in question is about considerations before enforcing IP overseas, covering enforcement options, risks, benefits, and procedural steps for overseas enforcement. While both pages relate to IP infringement, the changes do not update or contradict any specific factual or procedural content in the IPFR page. The IPFR page does not contain the prevention tips or definitions that were added or changed upstream, so its content remains accurate and current.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7436,
+  "completion_tokens": 158,
+  "total_tokens": 7594,
+  "processing_time_seconds": 6.288577572999998,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182166+00:00"
+}

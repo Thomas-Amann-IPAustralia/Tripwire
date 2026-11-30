@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "XD0E48",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes are updates to the IPAustralia webpage on how to prevent infringement of IP, focusing on general advice about infringement, enforcement, and prevention strategies. The IPFR page on notifying online marketplaces of infringement already provides detailed guidance on how to approach online platforms for takedown of infringing content, the benefits, risks, and procedural considerations. The changes do not introduce new or updated specific procedural steps, timeframes, or legal thresholds that would directly affect the accuracy or currency of the IPFR page content. The IPFR page remains accurate and relevant as is.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7663,
+  "completion_tokens": 147,
+  "total_tokens": 7810,
+  "processing_time_seconds": 2.7865844359999983,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182094+00:00"
+}

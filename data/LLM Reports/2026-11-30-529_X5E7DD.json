@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X5E7DD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about how to prevent infringement of IP, focusing on strategies like labeling, monitoring, and protecting IP rights. The IPFR page on responding to unjustified threats deals with legal responses to threats of infringement, including court actions and considerations. The change does not update or contradict any specific legal provisions, procedures, or factual statements in the IPFR page about unjustified threats. Therefore, the IPFR page content remains accurate and does not require amendment based on this upstream change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4907,
+  "completion_tokens": 133,
+  "total_tokens": 5040,
+  "processing_time_seconds": 2.269328514999984,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.181778+00:00"
+}

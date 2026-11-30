@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X00159",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to news updates about IP Australia, including the recommendation to ratify the GRATK Treaty and the tabling of the Annual Report 2025-26, as well as reforms to streamline Australia's IP system. However, the IPFR page content is a general informational overview about buying, selling, and licensing IP, without specific references to treaties, legislative reforms, or detailed procedural or legal changes. There are no specific dates, fees, procedures, or legal references in the IPFR page that are contradicted or rendered outdated by these news updates. Therefore, the page remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2264,
+  "completion_tokens": 160,
+  "total_tokens": 2424,
+  "processing_time_seconds": 2.19916054600003,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182740+00:00"
+}

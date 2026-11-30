@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to news items about IP Australia activities, including a parliamentary committee recommendation to ratify the GRATK Treaty and the passage of the Regulatory Reform Omnibus Act 2026. However, the IPFR page content is a general overview about whether it is worth registering IP, focusing on the benefits and contexts of registration versus unregistered protections. There are no specific references to treaties, legislative reforms, or procedural details that would be affected by these news updates. Therefore, the page content remains accurate and does not require amendment based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1560,
+  "completion_tokens": 144,
+  "total_tokens": 1704,
+  "processing_time_seconds": 1.8131977209999377,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182850+00:00"
+}

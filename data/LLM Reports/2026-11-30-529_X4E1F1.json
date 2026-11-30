@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily consist of news updates about IP Australia activities, treaty recommendations, and a detailed new or updated page on how to prevent infringement of IP. While these changes relate to IP infringement and enforcement, the IPFR page content is a general overview aimed at small business owners explaining the basics of using IP that is not theirs and the risks involved. There are no specific factual inaccuracies, outdated legal references, or procedural steps in the IPFR page that are contradicted or superseded by the new information. The IPFR page remains accurate and appropriate for its intended audience without requiring update based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 9909,
+  "completion_tokens": 155,
+  "total_tokens": 10064,
+  "processing_time_seconds": 8.414251652999951,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.181467+00:00"
+}

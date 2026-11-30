@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to news updates about a parliamentary committee recommending Australia ratify the GRATK Treaty and the Regulatory Reform Omnibus Act 2026 receiving Royal Assent to streamline Australia's IP system. These are high-level policy and legislative developments without specific details or changes to the basic IP registration requirements, processes, or timelines described in the IPFR page. The IPFR page content focuses on practical guidance for small business owners about what to check before getting registered IP, including basic IP types, requirements, timing considerations, and procedural advice. Since the changes do not specify amendments to registration criteria, fees, timeframes, or procedural steps, the current IPFR content remains accurate and up to date for its intended audience.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2562,
+  "completion_tokens": 174,
+  "total_tokens": 2736,
+  "processing_time_seconds": 2.291770208999992,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182623+00:00"
+}

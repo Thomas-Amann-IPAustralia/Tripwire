@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to updates on the 'How to prevent infringement of my IP' page on the IP Australia website, focusing on definitions of infringement, enforcement importance, and tips for protecting IP domestically. The IPFR page in question deals specifically with considerations when responding to international accusations of IP infringement. The changes do not introduce new or updated information about international enforcement, cross-border legal considerations, or specific procedural or legal thresholds relevant to responding to overseas infringement accusations. Therefore, the IPFR page content remains accurate and current with respect to its focus on international considerations.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 15343,
+  "completion_tokens": 145,
+  "total_tokens": 15488,
+  "processing_time_seconds": 1.8232670010000902,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.181909+00:00"
+}

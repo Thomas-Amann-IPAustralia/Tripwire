@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X76412",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the external IP Australia webpage provide general information about IP infringement, enforcement, and prevention strategies, including labeling and market monitoring. However, the IPFR page 'Ask your suppliers and sellers to help protect your IP' focuses specifically on the informal approach of contacting intermediaries to stop infringement. The updated content does not contradict or update any specific procedural details, legal thresholds, or guidance given in the IPFR page. Therefore, no specific amendments to the IPFR page content are required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7038,
+  "completion_tokens": 135,
+  "total_tokens": 7173,
+  "processing_time_seconds": 1.9269483140000148,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182234+00:00"
+}

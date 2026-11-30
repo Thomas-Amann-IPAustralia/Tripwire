@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-11-30-529",
+  "ipfr_page_id": "X84E79",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a general update to the 'How to prevent infringement of my IP' page on IP Australia's website, providing broad guidance on IP infringement, enforcement, and prevention strategies. The IPFR page 'Stop infringing goods entering the country' is specifically about the Notice of Objection scheme with the Australian Border Force, detailing procedural steps, timelines, and requirements. The change document does not indicate any amendments to the Notice of Objection process, timelines, or legal requirements that would affect the accuracy or currency of the IPFR page content. Therefore, no specific updates to the IPFR page are necessary based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4987,
+  "completion_tokens": 159,
+  "total_tokens": 5146,
+  "processing_time_seconds": 2.0317066600000544,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-11-30T11:19:47.182291+00:00"
+}
