@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X35E80",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to the content of the IP Australia's public consultations webpage, describing stakeholders, collaboration, and how to access and participate in consultations. The IPFR page content is a Privacy Notice specifically about the IP First Response chatbot's data handling and privacy practices. There is no overlap in specific privacy details, data handling procedures, or consent information that would require updating the Privacy Notice. The change does not affect any factual or procedural statements in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4166,
+  "completion_tokens": 125,
+  "total_tokens": 4291,
+  "processing_time_seconds": 2.1406084160000773,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864651+00:00"
+}

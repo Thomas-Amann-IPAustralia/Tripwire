@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the external sources are mostly updates to webpage content, such as the addition of stakeholder engagement information on the IP Australia consultation hub, minor content reordering and additions on the WIPO Madrid System page, and a date update on the WIPO Hague System guide. None of these changes affect the factual accuracy, procedural steps, or specific guidance provided in the IPFR page about checking products against existing designs. The IPFR page content remains accurate and current with respect to the information it provides about design searches, freedom to operate, and related considerations.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4671,
+  "completion_tokens": 143,
+  "total_tokens": 4814,
+  "processing_time_seconds": 2.334525461000112,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865183+00:00"
+}

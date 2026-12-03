@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X1C693",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO Madrid System and Hague System webpages primarily involve additions of new resources, updates to publication dates, and minor content reordering without altering substantive information about the systems themselves. The IPFR page 'Does my Australian IP work overseas?' provides general guidance on the territorial nature of Australian IP rights and mentions international filing systems without specific procedural or legal details that would be affected by these updates. There are no changes to legal thresholds, procedures, or costs that would require updating the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2064,
+  "completion_tokens": 135,
+  "total_tokens": 2199,
+  "processing_time_seconds": 2.2407889700000396,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865038+00:00"
+}

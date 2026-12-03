@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XFF7CD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia public consultations webpage describe the consultation process, stakeholders, and how to participate in policy consultations. The IPFR page 'Free IP tools you can use' focuses on listing and describing free IP search and monitoring tools available to users. There is no specific information in the IPFR page about consultations, policy processes, or stakeholder engagement that would be affected by these changes. Therefore, the accuracy and currency of the IPFR page content remain unaffected.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5927,
+  "completion_tokens": 126,
+  "total_tokens": 6053,
+  "processing_time_seconds": 2.534099087999948,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865223+00:00"
+}

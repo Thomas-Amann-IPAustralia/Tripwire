@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X3B183",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes add detailed information about the Code of Conduct obligations for registered attorneys, including their priorities and key ethical requirements. The IPFR page currently mentions that attorneys are qualified to give advice but does not describe their professional obligations or ethical standards. Adding this information would improve the accuracy and completeness of the page for small business owners seeking to understand what to expect from a lawyer or attorney, especially regarding their duties and conduct.",
+  "suggested_changes": [
+    "Add a section summarizing the Code of Conduct obligations for registered attorneys, including that they must act in accordance with the law, the best interests of clients, the public interest, and the interests of the profession, prioritizing these in that order if conflicts arise.",
+    "Include key ethical requirements such as being courteous, ethical, well-informed, avoiding fraud or misleading conduct, only undertaking work they are competent to do, working in a timely manner, maintaining client confidentiality, and avoiding conflicts of interest."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3045,
+  "completion_tokens": 219,
+  "total_tokens": 3264,
+  "processing_time_seconds": 4.883569119999947,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864266+00:00"
+}

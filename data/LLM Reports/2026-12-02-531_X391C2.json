@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a modification to the IP Australia's public consultations webpage content, focusing on stakeholder engagement and consultation processes. It does not contain any changes to substantive IP rights information, registration processes, or factors affecting the decision to register IP rights. The IPFR page 'Is it worth registering my IP?' provides general guidance on the value and considerations of registering IP, which remains accurate and unaffected by this update.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3532,
+  "completion_tokens": 114,
+  "total_tokens": 3646,
+  "processing_time_seconds": 2.1329669900001136,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865420+00:00"
+}

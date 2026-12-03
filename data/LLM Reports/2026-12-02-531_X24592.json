@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X24592",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds detailed information about the Code of Conduct obligations for registered attorneys, including the prioritisation of obligations and key requirements such as acting lawfully, in clients' best interests, and the public interest, as well as ethical standards and confidentiality. The IPFR page currently only briefly mentions that the Code of Conduct requires attorneys to act lawfully, in clients' best interests, and in the public interest, but does not include the prioritisation or other key requirements. Including this updated and more comprehensive description would improve the accuracy and completeness of the IPFR page's guidance on complaints about attorneys.",
+  "suggested_changes": [
+    "Update the section describing the Code of Conduct for registered patent and trade marks attorneys to include the prioritisation of obligations: acting in accordance with the law, then the best interests of clients, then the public interest, and finally the interests of the profession.",
+    "Add the key requirements from the updated Code of Conduct, including being courteous, ethical, and well-informed; avoiding fraud, deceit, or misleading conduct; only undertaking work the attorney is competent to perform; working in a timely manner; maintaining client confidentiality; and avoiding conflicts of interest."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1640,
+  "completion_tokens": 264,
+  "total_tokens": 1904,
+  "processing_time_seconds": 3.683542908000163,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865460+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes to the IP Australia public consultations webpage primarily update the content about how IP Australia engages with stakeholders and invites public participation in policy consultations. These changes do not affect any specific legal information, procedural steps, or factual details about IP infringement, ownership, or licensing that are presented in the IPFR page. The IPFR page content remains accurate and current regarding the risks of using IP without permission and the options for obtaining licenses or legal advice.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5801,
+  "completion_tokens": 121,
+  "total_tokens": 5922,
+  "processing_time_seconds": 2.7169549939999342,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863558+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XD0E48",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes provided relate to consultation hubs and lists of consultations from IP Australia and the ACCC, which are general policy and regulatory consultation pages. They do not contain any specific updates or amendments to procedures, timeframes, costs, or legal requirements related to notifying online marketplaces of IP infringement. The IPFR page content about notifying online marketplaces remains accurate and unaffected by these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7313,
+  "completion_tokens": 108,
+  "total_tokens": 7421,
+  "processing_time_seconds": 2.4421036779999667,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863735+00:00"
+}

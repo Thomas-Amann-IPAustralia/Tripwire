@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X9D569",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes add detailed information about the Code of Conduct obligations for registered attorneys, including their priorities and ethical requirements. However, the IPFR page content on obtaining legal advice already broadly covers the role and benefits of legal professionals without specifying the Code of Conduct or detailed ethical obligations. The new details about attorney conduct do not contradict or render any specific statements on the IPFR page inaccurate or outdated. Therefore, while related, these changes do not require updating the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4174,
+  "completion_tokens": 128,
+  "total_tokens": 4302,
+  "processing_time_seconds": 3.795765789999905,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864178+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes relate to the content of the IP Australia public consultations webpage, describing stakeholders, collaboration, and how to participate in consultations. The IPFR page is a general disclaimer about the nature of the website's content and liability disclaimers. There is no specific information in the IPFR page that is factually contradicted or outdated by the changes to the consultation hub content. The changes do not affect any legal disclaimers, procedural steps, or factual statements in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5806,
+  "completion_tokens": 129,
+  "total_tokens": 5935,
+  "processing_time_seconds": 2.1594834340000943,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863997+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XF33B8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the WIPO IP Strategy Checklist webpage by expanding the introductory text and clarifying the checklist's scope and purpose. It adds a breakdown of the checklist into four parts reflecting general stages of commercialization. However, the IPFR page content already broadly covers the stages of the IP journey for businesses and does not cite or rely on the specific WIPO checklist text or structure. The change does not contradict or invalidate any specific information on the IPFR page, nor does it require updating any factual details such as timeframes, statutory references, or procedural steps. The IPFR page remains accurate and relevant as is.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2092,
+  "completion_tokens": 156,
+  "total_tokens": 2248,
+  "processing_time_seconds": 2.846724548999873,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864041+00:00"
+}

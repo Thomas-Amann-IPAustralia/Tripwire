@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes relate to updates on the IP Australia public consultation hub and the ACCC consultation hub, describing stakeholder engagement processes and listing various consultations. These updates do not affect any specific factual content, legal references, or procedural details in the IPFR page about IP protection for businesses. The IPFR page content remains accurate and current regarding IP protection basics, enforcement, and rights. There is no indication that the consultation information changes any substantive guidance or factual statements in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7500,
+  "completion_tokens": 128,
+  "total_tokens": 7628,
+  "processing_time_seconds": 3.0406773470001554,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864812+00:00"
+}

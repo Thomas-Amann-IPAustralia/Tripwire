@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X9051D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the ACCC consultation hub relate to various regulatory consultations and reviews unrelated to IP rights enforcement or customer education about IP. The WIPO IP checklist update adds a more detailed introduction and structure to an IP strategy checklist for SMEs, but does not provide specific new guidance or factual updates that would affect the content of the IPFR page about helping customers differentiate products and lookalikes. The IPFR page focuses on practical customer education strategies and risks, which remain accurate and unaffected by these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3526,
+  "completion_tokens": 133,
+  "total_tokens": 3659,
+  "processing_time_seconds": 2.4540894030001255,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864400+00:00"
+}

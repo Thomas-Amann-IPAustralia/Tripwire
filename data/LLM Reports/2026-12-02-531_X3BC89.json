@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X3BC89",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a replacement of the content on the IP Australia public consultations webpage, shifting from a TLS certificate warning to a description of consultation processes and stakeholder engagement. This change does not affect any specific factual information, definitions, or procedural guidance related to checking IP ownership as presented in the IPFR page. The IPFR page content remains accurate and current, as the change does not update or alter any IP registers, search tools, or legal advice referenced.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3401,
+  "completion_tokens": 124,
+  "total_tokens": 3525,
+  "processing_time_seconds": 2.4586124280001513,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865343+00:00"
+}

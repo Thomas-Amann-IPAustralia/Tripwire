@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X99E90",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO Madrid System webpage primarily add new promotional and educational content (e.g., eMadrid beta environment, podcasts, cheat sheets) and update some metadata like dates and news items. Similarly, the Hague System guide's latest revision date was updated from December 2025 to November 2026, which is a minor update to the document's currency. None of these changes affect the fundamental description or explanation of WIPO's role, the existence of national IP offices, or the basic facts about the Madrid, Hague, or PCT systems as presented in the IPFR page. There are no changes to legal thresholds, procedural steps, or definitions that would require updating the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2278,
+  "completion_tokens": 174,
+  "total_tokens": 2452,
+  "processing_time_seconds": 3.004368631000034,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864996+00:00"
+}

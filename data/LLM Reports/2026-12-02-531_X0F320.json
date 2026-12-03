@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X0F320",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to the content of the IP Australia's public consultations webpage, describing stakeholder engagement and consultation processes. The IPFR page on Privacy focuses on IP Australia's privacy policy and data collection practices for the IP First Response tool. There is no indication that the privacy policy, data collection, or privacy-related statements on the IPFR page have changed or are affected by the updated consultation hub content. Therefore, the IPFR page remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3404,
+  "completion_tokens": 125,
+  "total_tokens": 3529,
+  "processing_time_seconds": 2.1881997709999723,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864732+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X7F52E",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change document relates to ACCC consultations on various safety standards and regulatory reviews, including e-bike safety, child restraint systems, and water market regulations. These topics do not directly impact or alter any specific information, procedures, or legal references in the IPFR page about Toyota's approach to counterfeit products and the use of the Australian Border Force's Notice of Objection scheme. The IPFR page content remains accurate and current with respect to its focus on IP enforcement and counterfeit product interception. Therefore, no changes to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3407,
+  "completion_tokens": 142,
+  "total_tokens": 3549,
+  "processing_time_seconds": 2.5233495080001376,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864851+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updates on external webpages such as the IP Australia public consultations page, WIPO Madrid System page, and the Hague System guide. These changes mostly involve updates to webpage content, navigation, or minor date revisions (e.g., latest revision date of the Hague System guide). None of the changes provide new or updated substantive information that directly affects the accuracy or currency of the IPFR page content about considerations when responding to international accusations. The IPFR page provides general guidance and does not cite specific procedural steps, dates, or statutory references that have been altered by these changes. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7234,
+  "completion_tokens": 162,
+  "total_tokens": 7396,
+  "processing_time_seconds": 3.37285546000021,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863629+00:00"
+}

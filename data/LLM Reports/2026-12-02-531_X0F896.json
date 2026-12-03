@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X0F896",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Trans-Tasman IP Attorneys Board webpage add detailed information about the Code of Conduct obligations for registered attorneys, including the priority order of obligations and key requirements such as acting ethically, competently, and avoiding conflicts of interest. The IPFR page currently mentions that IP lawyers and attorneys are bound by codes of conduct and professional standards but does not detail these obligations. Including the updated and more specific Code of Conduct obligations would improve the accuracy and completeness of the IPFR page's guidance about what clients can expect from IP attorneys, which is important for small business owners seeking legal advice on infringement accusations.",
+  "suggested_changes": [
+    "Add a section or paragraph summarizing the core obligations of registered attorneys as outlined in the updated Code of Conduct: to act in accordance with the law, the best interests of clients, the public interest, and the interests of the profession, with the priority order if obligations conflict.",
+    "Include key requirements from the updated Code of Conduct such as being courteous, ethical, well-informed, only undertaking work they are competent to do, working in a timely manner, maintaining client confidentiality, and avoiding conflicts of interest.",
+    "Update the existing statement about professional standards and ethical obligations to reflect these specific updated requirements from the Trans-Tasman IP Attorneys Board."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4024,
+  "completion_tokens": 287,
+  "total_tokens": 4311,
+  "processing_time_seconds": 4.62984392899989,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864124+00:00"
+}

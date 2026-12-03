@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X06BD4",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia public consultations webpage, replacing a TLS certificate warning with information about IP Australia's consultation processes, stakeholders, and how to participate. The IPFR page about the AI Chatbot describes how the chatbot works, its data sources, privacy, and usage, but does not reference or rely on specific details from the IP Australia consultations page. The change does not affect any factual or procedural information presented in the IPFR page, nor does it impact the chatbot's description or functionality. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4246,
+  "completion_tokens": 147,
+  "total_tokens": 4393,
+  "processing_time_seconds": 2.4126829079998515,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864772+00:00"
+}

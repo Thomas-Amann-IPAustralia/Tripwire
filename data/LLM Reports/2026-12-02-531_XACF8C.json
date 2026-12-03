@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes relate to the content of the IP Australia's public consultations webpage, describing stakeholder engagement and how to participate in consultations. There is no update or amendment to warnings, scam examples, official email domains, or procedures related to identifying or reporting scams. The IPFR page content about common scams, warning signs, and reporting remains accurate and unaffected by these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5842,
+  "completion_tokens": 104,
+  "total_tokens": 5946,
+  "processing_time_seconds": 2.2334470509999846,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863899+00:00"
+}

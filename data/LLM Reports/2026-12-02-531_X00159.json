@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X00159",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is an update to the IP Australia public consultations webpage content, describing who they work with and how to access consultations. It does not contain any specific changes to IP rights, procedures, definitions, or transactional details relevant to buying, selling, or licensing IP. The IPFR page content about buying, selling, or licensing IP remains accurate and unaffected by this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3533,
+  "completion_tokens": 108,
+  "total_tokens": 3641,
+  "processing_time_seconds": 1.8381733830001394,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865382+00:00"
+}

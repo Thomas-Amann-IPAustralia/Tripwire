@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X84026",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document adds detailed information about the Code of Conduct obligations for registered attorneys, including prioritization of obligations and key requirements such as confidentiality and conflict of interest avoidance. However, the IPFR page 'I am not happy with IP Australia - what can I do?' focuses on how to make complaints about IP Australia service and staff conduct, referencing the APS Code of Conduct for IP Australia staff, not registered attorneys. There is no specific mention or guidance about complaints against registered attorneys or their Code of Conduct in the IPFR page content. Therefore, the new information about attorney obligations does not directly affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1566,
+  "completion_tokens": 162,
+  "total_tokens": 1728,
+  "processing_time_seconds": 2.1369797629999994,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865508+00:00"
+}

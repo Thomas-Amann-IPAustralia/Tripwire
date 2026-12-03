@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change updates the content of IP Australia's public consultations webpage, describing their stakeholder engagement and consultation processes. The IPFR page focuses on explaining how IP Australia compares to other government services and does not mention consultation processes, stakeholder engagement, or policy development. There is no specific information in the IPFR page that is contradicted or outdated by the change. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3656,
+  "completion_tokens": 115,
+  "total_tokens": 3771,
+  "processing_time_seconds": 2.4949253600000247,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865302+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to ACCC consultation and review activities on various safety standards and regulatory exemptions unrelated to intellectual property rights or their enforcement. The IPFR page content focuses on explaining what IP is and how it protects rights holders, including types of IP and enforcement basics. There is no overlap in substantive content or specific factual information that would be affected by the ACCC consultation changes. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2588,
+  "completion_tokens": 120,
+  "total_tokens": 2708,
+  "processing_time_seconds": 1.9004914560000543,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864951+00:00"
+}

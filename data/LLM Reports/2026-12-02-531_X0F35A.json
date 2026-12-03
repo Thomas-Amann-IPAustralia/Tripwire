@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X0F35A",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds a detailed IP strategy checklist from WIPO, emphasizing the evolving nature of an IP strategy and the importance of tailored advice. However, the IPFR page already covers the concept of developing an IP strategy, its benefits, risks, and the role of professional advice in a general and accessible manner. The new checklist content does not contradict or update any specific factual detail or procedural step in the IPFR page, nor does it introduce new statutory or regulatory requirements that would require amending the existing guidance. The IPFR page remains accurate and relevant as is.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2109,
+  "completion_tokens": 146,
+  "total_tokens": 2255,
+  "processing_time_seconds": 2.9245862909999687,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864443+00:00"
+}

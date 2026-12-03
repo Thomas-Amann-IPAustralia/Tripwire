@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change document relates to the content of the IP Australia public consultations webpage, describing who they work with and how to participate in consultations. It does not contain any specific updates to trade mark registration fees, procedures, timeframes, or legal requirements that would affect the accuracy or currency of the IPFR page content about registering a trade mark. The IPFR page's detailed information about trade mark registration costs, benefits, risks, and processes remains unaffected by this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4221,
+  "completion_tokens": 125,
+  "total_tokens": 4346,
+  "processing_time_seconds": 2.9741004229999817,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.863688+00:00"
+}

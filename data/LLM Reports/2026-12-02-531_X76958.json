@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO Madrid System webpage mainly involve minor content additions such as new resources, podcasts, and educational materials, without altering any substantive legal or procedural information relevant to enforcing IP overseas. Similarly, the update to the Hague System guide only changes the latest revision date from December 2025 to November 2026, which does not affect the accuracy of the IPFR page content. The IPFR page provides general guidance on considerations before enforcing IP overseas and does not include specific procedural details, dates, or legal thresholds that are impacted by these upstream changes. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3179,
+  "completion_tokens": 157,
+  "total_tokens": 3336,
+  "processing_time_seconds": 2.3558565319999616,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865101+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "X87538",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to the IPAustralia public consultations webpage content, describing who they work with and how to participate in consultations. The IPFR Developers page focuses on providing technical resources and licensing information for developers using IP First Response data. There is no specific information in the IPFR page about consultations, stakeholder engagement, or policy participation that is contradicted or outdated by this change. Therefore, the IPFR page content remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3848,
+  "completion_tokens": 126,
+  "total_tokens": 3974,
+  "processing_time_seconds": 2.361359072999903,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.864692+00:00"
+}

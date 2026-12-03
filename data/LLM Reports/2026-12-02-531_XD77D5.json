@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-02-531",
+  "ipfr_page_id": "XD77D5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds detailed information about the Code of Conduct obligations for registered attorneys, including prioritisation of obligations and key requirements such as ethics, competence, confidentiality, and conflict of interest avoidance. However, the IPFR page focuses on advising SMEs on how to handle AI-generated IP infringement allegations and provides a practical checklist for responding to such allegations. It does not discuss the Code of Conduct for registered attorneys or their professional obligations. Therefore, the new information about attorney conduct does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3383,
+  "completion_tokens": 139,
+  "total_tokens": 3522,
+  "processing_time_seconds": 3.265096701999937,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-03T00:17:27.865145+00:00"
+}
