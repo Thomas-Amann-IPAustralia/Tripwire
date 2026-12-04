@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XAAA4C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, formatting, and consolidation of parts related to revocation and amendment of trade mark registrations. The IPFR page in question is a blog contributor guideline focused on content creation, style, and submission process for contributors, without any specific references to trade mark classification procedures or legal procedural details. Therefore, the changes to the trade marks manual do not affect the accuracy or currency of the contributor guidelines content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3194,
+  "completion_tokens": 130,
+  "total_tokens": 3324,
+  "processing_time_seconds": 1.8827295490000324,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892401+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X976CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a minor update to the WIPO domain name dispute resolution webpage, adding a 'News' section to the navigation. This change does not affect the content or accuracy of the IPFR page about the WIPO Clause Generator for IP dispute resolution via contracts. The IPFR page focuses on the Clause Generator tool and ADR options, and there is no indication that the added 'News' section or other domain name dispute resolution details impact the guidance or factual statements in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2103,
+  "completion_tokens": 132,
+  "total_tokens": 2235,
+  "processing_time_seconds": 2.024532033000014,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892665+00:00"
+}

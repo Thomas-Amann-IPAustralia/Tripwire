@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The first change relates to amendments in the Customs (Prohibited Exports and Imports) Regulations 1956 concerning controlled substances and drugs, which does not affect the IPFR page content about risks related to IP infringement, counterfeit goods, or reporting procedures. The second change concerns updates to the Trade Marks Manual of Practice and Procedure, specifically classification procedures and other trademark examination details, which are procedural and technical updates not impacting the guidance on reporting IP infringement or public interest risks. The IPFR page content remains accurate and current regarding enforcement and reporting of IP infringement and counterfeit goods risks.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4110,
+  "completion_tokens": 147,
+  "total_tokens": 4257,
+  "processing_time_seconds": 2.2490468349999446,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891997+00:00"
+}

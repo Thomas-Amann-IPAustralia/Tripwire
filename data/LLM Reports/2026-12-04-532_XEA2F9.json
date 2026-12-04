@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XEA2F9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change is a minor update to the WIPO domain name dispute resolution webpage, adding a 'News' section to the menu. This update does not affect the content or accuracy of the IPFR page about the WIPO Good Offices Program, which focuses on alternative dispute resolution services for IP disputes rather than domain name dispute procedures. There is no specific information in the IPFR page that is contradicted or outdated by this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2089,
+  "completion_tokens": 118,
+  "total_tokens": 2207,
+  "processing_time_seconds": 1.823066572000016,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892772+00:00"
+}

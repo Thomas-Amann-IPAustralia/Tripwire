@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily concern updates to customs regulations related to prohibited imports and exports of drugs, administrative updates to design registration surrenders, formatting and minor wording clarifications in design and PBR manuals, and updates to procedural guidance and portals for PBR applications. None of these changes affect the fundamental explanatory content of the IPFR page about what to check before getting registered IP, such as the basic requirements for registration, timing considerations, ownership, or availability checks. The IPFR page does not contain specific statutory references, dates, fees, or procedural steps that are contradicted or outdated by these upstream changes. Therefore, no amendments are required to maintain accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5382,
+  "completion_tokens": 172,
+  "total_tokens": 5554,
+  "processing_time_seconds": 4.908473349000019,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.889100+00:00"
+}

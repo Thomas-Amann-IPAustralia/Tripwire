@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X922F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes identified are mostly minor updates, formatting amendments, typo fixes, and clarifications in upstream manuals related to patents, trademarks, and designs. None of the changes explicitly affect the specific procedural details, timelines, fees, or legal references described in the IPFR page about challenging a new or amended patent. The IPFR page content remains accurate and current based on the provided change documents.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5659,
+  "completion_tokens": 110,
+  "total_tokens": 5769,
+  "processing_time_seconds": 1.7579647590000604,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.890268+00:00"
+}

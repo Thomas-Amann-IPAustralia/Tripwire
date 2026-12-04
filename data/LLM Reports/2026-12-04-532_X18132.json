@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X18132",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the PBR Manual concerning application processes, portal guidance, and submission workflows. The IPFR page focuses on seeking binding, authoritative decisions in court for PBR disputes, including infringement and validity challenges, and does not discuss application procedures or portal submissions. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2731,
+  "completion_tokens": 107,
+  "total_tokens": 2838,
+  "processing_time_seconds": 1.9260474800000793,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891622+00:00"
+}

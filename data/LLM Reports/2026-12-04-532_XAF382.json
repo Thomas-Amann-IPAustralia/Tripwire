@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XAF382",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change concerns specific design registrations being surrendered under Section 49 of the Designs Act 2003, which is a procedural update about particular design registrations. The IPFR page provides a general overview of IP infringement concepts and does not mention specific design registrations, surrender procedures, or detailed statutory references that would be affected by this change. Therefore, the change does not impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3175,
+  "completion_tokens": 117,
+  "total_tokens": 3292,
+  "processing_time_seconds": 1.7646637870000177,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.890830+00:00"
+}

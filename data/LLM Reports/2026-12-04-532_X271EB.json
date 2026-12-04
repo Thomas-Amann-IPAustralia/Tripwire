@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X271EB",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to formatting and minor wording updates in the IPAustralia design manual, specifically around application registration processes and minimum filing requirements for designs. There is no indication of changes to trade mark law, procedures, timeframes, fees, or removal processes that would affect the content of the IPFR page about requesting removal of unused trade marks. The IPFR page content remains accurate and current based on the provided change document.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2572,
+  "completion_tokens": 118,
+  "total_tokens": 2690,
+  "processing_time_seconds": 1.7788966140000184,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.893033+00:00"
+}

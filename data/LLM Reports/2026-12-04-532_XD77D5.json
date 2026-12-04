@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XD77D5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, formatting, and structural updates to the manual. The IPFR page focuses on guidance for SMEs receiving AI-generated IP infringement allegations, including a checklist for assessing such allegations. There is no specific mention or reliance on classification procedures, manual parts, or detailed trademark examination processes in the IPFR content. Therefore, the changes to the trademark manual do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4367,
+  "completion_tokens": 133,
+  "total_tokens": 4500,
+  "processing_time_seconds": 2.064510215000041,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.890986+00:00"
+}

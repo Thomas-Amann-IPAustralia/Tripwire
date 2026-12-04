@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X72EB3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates primarily to updates in the PBR manual concerning new pages and guidance for the QP Portal, submission workflows, and chapter link updates. The IPFR page content focuses on explaining what a Qualified Person (QP) is, their role, accreditation, benefits, risks, costs, and usage in a general, introductory manner for small business users. There is no specific information in the IPFR page about the QP Portal, submission processes, or detailed procedural workflows that would be rendered inaccurate or outdated by these upstream changes. Therefore, the IPFR page remains accurate and does not require amendment based on the provided change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2297,
+  "completion_tokens": 159,
+  "total_tokens": 2456,
+  "processing_time_seconds": 2.479201345999968,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891443+00:00"
+}

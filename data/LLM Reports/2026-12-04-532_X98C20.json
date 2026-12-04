@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes relate to amendments in the Customs (Prohibited Exports and Imports) Regulations 1956 and 1958 concerning the control of narcotic drugs and psychotropic substances, aligning Australia's border control framework with international treaty obligations. The IPFR page compares IP Australia to other government services and focuses on intellectual property rights and their registration. The customs regulations amendments do not affect the accuracy or currency of the IPFR page content, which does not mention customs controls, prohibited imports/exports, or drug scheduling. Therefore, no update to the IPFR page is necessary.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3747,
+  "completion_tokens": 146,
+  "total_tokens": 3893,
+  "processing_time_seconds": 2.3175861559999476,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891170+00:00"
+}

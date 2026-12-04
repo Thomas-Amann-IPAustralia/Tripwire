@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X0E307",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to specific design registration surrender requests under the Designs Act 2003, which are administrative updates about individual design registrations being surrendered. The IPFR page 'Addressing overseas infringement' provides general guidance on international IP enforcement and does not mention specific design registration numbers, surrender procedures, or dates. Therefore, these administrative updates do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2639,
+  "completion_tokens": 113,
+  "total_tokens": 2752,
+  "processing_time_seconds": 1.9521722419999605,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.890085+00:00"
+}

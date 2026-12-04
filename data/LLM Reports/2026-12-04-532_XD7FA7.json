@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XD7FA7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily relate to updates and minor formatting changes in the IP Australia manuals for patents, trademarks, and designs, including classification procedures, revocation processes, and formatting improvements. None of the changes explicitly mention amendments to the opposition process timelines, fees, procedures, or outcomes that are described in the IPFR page. The IPFR page content about trade mark opposition remains accurate and up to date based on the provided change documents, which do not indicate any modifications to the opposition period, fees, or procedural steps. Therefore, no changes to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7019,
+  "completion_tokens": 148,
+  "total_tokens": 7167,
+  "processing_time_seconds": 2.8531916219999403,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.890357+00:00"
+}

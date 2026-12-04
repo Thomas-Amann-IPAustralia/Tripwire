@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XE69D4",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor addition of a 'News' section header on the WIPO domain name dispute resolution webpage. It does not alter any substantive content, procedures, fees, timelines, or legal information relevant to the IPFR page on challenging the use of international domain names. Therefore, the IPFR page remains accurate and up-to-date.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2739,
+  "completion_tokens": 102,
+  "total_tokens": 2841,
+  "processing_time_seconds": 1.9343153569999458,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892578+00:00"
+}

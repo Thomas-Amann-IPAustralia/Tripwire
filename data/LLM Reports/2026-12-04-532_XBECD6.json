@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XBECD6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document indicates minor clarifications, typo fixes, broken link fixes, and minor grammatical updates in the IP Australia patent manual, but none of these changes specifically address or alter the process, timing, or substantive details of lodging a section 27 notice or third party notification of prior art. The IPFR page content about preventing a patent under examination from being granted remains accurate and current based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2255,
+  "completion_tokens": 116,
+  "total_tokens": 2371,
+  "processing_time_seconds": 1.6825559280000562,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891820+00:00"
+}

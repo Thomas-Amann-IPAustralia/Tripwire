@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The first change concerns amendments to Australia's Customs (Prohibited Exports and Imports) Regulations 1956 to update drug schedules and delegation powers, which relate to border controls on narcotic and psychotropic substances. This is unrelated to the IPFR page content about enforcing IP rights overseas, which focuses on copyright, trademarks, and general IP enforcement strategies rather than customs drug controls. The second change is a minor update to the WIPO domain name dispute resolution webpage adding a 'News' section, which does not affect the guidance on overseas IP enforcement provided in the IPFR page. Neither change affects the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3391,
+  "completion_tokens": 161,
+  "total_tokens": 3552,
+  "processing_time_seconds": 2.365426816999957,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892489+00:00"
+}

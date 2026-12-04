@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change document relates to amendments in the Customs (Prohibited Exports and Imports) Regulations 1956 concerning the import and export controls of certain drugs, reflecting Australia's compliance with international drug control treaties. The IPFR page 'What is IP and how does it protect me?' provides a general overview of intellectual property rights and their protections, focusing on patents, trade marks, designs, plant breeder's rights, and copyright. The customs regulations amendments do not affect the definitions, scope, or enforcement of IP rights as described in the IPFR page. There is no mention of customs import/export controls or drug scheduling in the IPFR content, and the changes do not impact the accuracy or currency of the IPFR page's information.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2377,
+  "completion_tokens": 178,
+  "total_tokens": 2555,
+  "processing_time_seconds": 3.407732381999949,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891353+00:00"
+}

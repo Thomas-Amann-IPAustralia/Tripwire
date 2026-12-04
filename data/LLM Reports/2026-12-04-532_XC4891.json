@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XC4891",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the IPAustralia PBR manual concerning application forms, workflows, portal guidance, and links. There is no indication that the changes affect the substantive content about PBR infringement, its definition, scope, or legal thresholds as described in the IPFR page. The IPFR page focuses on explaining infringement concepts, examples, and legal provisions, none of which are contradicted or updated by the changes to procedural or portal guidance. Therefore, no amendment to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2900,
+  "completion_tokens": 137,
+  "total_tokens": 3037,
+  "processing_time_seconds": 1.876624821000064,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891729+00:00"
+}

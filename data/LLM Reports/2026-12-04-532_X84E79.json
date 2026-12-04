@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X84E79",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The first change relates to amendments in the Customs (Prohibited Exports and Imports) Regulations 1956 concerning drug scheduling and import/export controls, which do not affect the Notice of Objection scheme for intellectual property rights enforcement described in the IPFR page. The second change concerns updates to the Trade Marks Manual of Practice and Procedure, specifically classification procedures and related parts, which are unrelated to the Notice of Objection process or its procedural details. Neither change impacts the accuracy or currency of the IPFR page content about Notices of Objection, seizure procedures, timelines, or costs.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4800,
+  "completion_tokens": 148,
+  "total_tokens": 4948,
+  "processing_time_seconds": 1.8331712560000142,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891908+00:00"
+}

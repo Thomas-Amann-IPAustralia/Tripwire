@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X7F52E",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Customs (Prohibited Imports) Regulations 1956 relate to updates in drug scheduling and import/export controls for narcotic and psychotropic substances, which do not affect the content of the IPFR page about Toyota's approach to counterfeit vehicle parts and the use of the Australian Border Force's Notice of Objection scheme. The changes to the Trade Marks Manual concern classification procedures and updates to trademark examination and revocation processes, which are procedural and technical updates not directly impacting the narrative or factual content of the Toyota story or its use of IP enforcement mechanisms described in the IPFR page. Therefore, the IPFR page remains accurate and current with respect to the described enforcement strategies and border control collaboration.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4587,
+  "completion_tokens": 173,
+  "total_tokens": 4760,
+  "processing_time_seconds": 2.4697551309999426,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892101+00:00"
+}

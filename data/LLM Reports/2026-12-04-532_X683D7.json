@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X683D7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page relate to specific design registrations being surrendered under Section 49 of the Designs Act 2003, which are individual case notices and do not affect the general procedural or substantive content of the IPFR page about requesting third party examination of registered designs. The change to the Designs Manual is a minor formatting update and page review with no substantive content changes affecting the process or requirements described in the IPFR page. Therefore, none of the changes impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4068,
+  "completion_tokens": 139,
+  "total_tokens": 4207,
+  "processing_time_seconds": 2.3764426310000317,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.889799+00:00"
+}

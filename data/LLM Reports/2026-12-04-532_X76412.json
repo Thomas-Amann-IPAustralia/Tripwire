@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X76412",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, annexes, and formatting updates. The IPFR page content focuses on practical steps for IP rights holders to engage intermediaries to stop infringement, without discussing classification procedures or manual details. There is no direct or specific information in the IPFR page that is contradicted or outdated by the changes in the Trade Marks Manual. Therefore, no amendment to the IPFR page is required based on this update.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2978,
+  "completion_tokens": 132,
+  "total_tokens": 3110,
+  "processing_time_seconds": 1.998116563999929,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892207+00:00"
+}

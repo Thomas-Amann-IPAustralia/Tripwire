@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updates in the Customs (Prohibited Exports and Imports) Regulations 1956 concerning drug scheduling and delegation of powers, and updates to the Plant Breeder's Rights Manual regarding portal guidance and links. The IPFR page 'Familiarise yourself with IP laws' provides a general overview of Australian IP legislation and agencies, including references to the Plant Breeder\u2019s Rights Act and IP Australia manuals, but does not detail customs regulations or specific procedural updates. The amendments do not affect the accuracy or currency of the general legislative framework, agency roles, or the list of main IP Acts presented in the IPFR page. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5050,
+  "completion_tokens": 172,
+  "total_tokens": 5222,
+  "processing_time_seconds": 2.2440241519999518,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.891078+00:00"
+}

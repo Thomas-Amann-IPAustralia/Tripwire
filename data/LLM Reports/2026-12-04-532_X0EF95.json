@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X0EF95",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page relate to specific surrender requests of design registrations under Section 49 of the Designs Act 2003. These are administrative updates about particular design registrations being surrendered and do not affect the general procedural, legal, or fee-related information presented on the IPFR page. The design manual update is a minor formatting change and does not alter substantive content relevant to the IPFR page. Therefore, none of the specific information about registration process, fees, duration, certification, or grace period in the IPFR page is impacted by these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5469,
+  "completion_tokens": 146,
+  "total_tokens": 5615,
+  "processing_time_seconds": 2.576503505000005,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.889345+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change to the WIPO webpage on domain name dispute resolution is minimal and only adds a 'News' section heading without altering substantive content related to arbitration or mediation services. The IPFR page focuses on WIPO's Arbitration and Mediation Center services broadly and does not specifically discuss domain name dispute resolution or the new 'News' section. Therefore, the change does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2539,
+  "completion_tokens": 118,
+  "total_tokens": 2657,
+  "processing_time_seconds": 2.0339259630000015,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892859+00:00"
+}

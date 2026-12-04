@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Trade Marks Manual of Practice and Procedure primarily involve updates to classification procedures, formatting, and the addition of new parts related to revocation and classification reports. These updates do not directly affect the specific content of the IPFR page, which focuses on the benefits, risks, costs, and process of registering a trade mark with IP Australia. There are no changes to fees, timeframes, or procedural steps described in the IPFR page that would require updating. The design manual changes are unrelated to trade marks and thus irrelevant to this page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3634,
+  "completion_tokens": 143,
+  "total_tokens": 3777,
+  "processing_time_seconds": 1.9926770089999764,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.892313+00:00"
+}

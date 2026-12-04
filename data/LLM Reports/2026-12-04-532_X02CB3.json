@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-04-532",
+  "ipfr_page_id": "X02CB3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change document relates to amendments to the Customs (Prohibited Exports and Imports) Regulations 1956 and 1958 concerning the control of narcotic drugs and psychotropic substances, updating Australia's compliance with international drug control treaties. The IPFR page on copyright infringement focuses on copyright law, its scope, infringement criteria, and exceptions under the Copyright Act 1968. There is no overlap or direct impact of customs import/export drug regulations on copyright infringement content. Therefore, the IPFR page content remains accurate and unaffected by these regulatory changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4020,
+  "completion_tokens": 141,
+  "total_tokens": 4161,
+  "processing_time_seconds": 2.0509344240000473,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-04T03:09:04.895592+00:00"
+}
