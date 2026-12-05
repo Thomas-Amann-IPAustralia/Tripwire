@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-05-533",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change concerns amendments to the Australian Securities and Investments Commission Act 2001, specifically the merger of financial reporting standard-setting bodies into External Reporting Australia. This change relates to financial reporting and accounting standards governance and does not affect the content of the IPFR page, which focuses on explaining IP Australia's role compared to other government agencies in intellectual property matters. There is no mention or detail about ASIC's functions changing in a way that impacts the IPFR page content, nor any changes to IP Australia or its services. The relevance scores are low, and the subject matter of the change is distinct from the IPFR page's focus.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2028,
+  "completion_tokens": 158,
+  "total_tokens": 2186,
+  "processing_time_seconds": 3.5175038549999726,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-05T10:26:29.331302+00:00"
+}

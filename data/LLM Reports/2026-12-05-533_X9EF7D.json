@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-05-533",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change concerns amendments to the Australian Securities and Investments Commission Act 2001 and the creation of a new financial reporting standard-setting body called External Reporting Australia. This change relates to financial reporting and accounting standards, not intellectual property law or the IP legislation framework described in the IPFR page. The IPFR page focuses on Australian IP laws, their administration, and relevant government agencies such as IP Australia and the Attorney-General\u2019s Department. There is no mention or overlap with financial reporting legislation or bodies in the IPFR content. Therefore, the change does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2796,
+  "completion_tokens": 155,
+  "total_tokens": 2951,
+  "processing_time_seconds": 2.292050472000028,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-05T10:26:29.331912+00:00"
+}

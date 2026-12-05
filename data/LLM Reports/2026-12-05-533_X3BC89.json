@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-05-533",
+  "ipfr_page_id": "X3BC89",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change concerns amendments to the Australian Securities and Investments Commission Act 2001 related to financial reporting and sustainability standard-setting bodies. The IPFR page focuses on checking existing IP rights such as trade marks, patents, designs, and domain names, and does not discuss financial reporting, accounting standards, or related governance structures. There is no overlap in subject matter that affects the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1773,
+  "completion_tokens": 117,
+  "total_tokens": 1890,
+  "processing_time_seconds": 2.288470572000051,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-05T10:26:29.331559+00:00"
+}
