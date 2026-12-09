@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X4DD92",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a detailed update to the IP Australia webpage on how to respond to accusations of IP infringement, including practical advice, examples, and legal context. However, the IPFR page 'Assert your rights, as a response to an accusation' is a general overview aimed at helping rights holders consider enforcement options when accused of infringement. The IPFR page does not contain specific legal thresholds, statutory references, or procedural steps that are contradicted or outdated by the updated IP Australia content. The IPFR page remains accurate as a high-level guide and does not require changes based on the detailed procedural and advisory content added upstream.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3791,
+  "completion_tokens": 157,
+  "total_tokens": 3948,
+  "processing_time_seconds": 3.3746918299999606,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447702+00:00"
+}

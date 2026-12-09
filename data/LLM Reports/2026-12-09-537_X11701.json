@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to a different IP Australia webpage focused on how to respond if you are accused of infringing someone else's IP. The IPFR page in question is about what to do if someone infringes your IP. While both pages deal with IP infringement, the changes do not affect the accuracy or currency of the guidance on what to do if someone infringes your IP rights. The new content adds detailed advice for accused infringers, including the defence of innocent infringement and responding to empty threats, which is not covered in the IPFR page. However, none of these details contradict or update any specific statements, dates, or procedures in the IPFR page about responding to infringement of your own IP. Therefore, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 9121,
+  "completion_tokens": 185,
+  "total_tokens": 9306,
+  "processing_time_seconds": 6.6075036830000045,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447250+00:00"
+}

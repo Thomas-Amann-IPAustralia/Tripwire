@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a substantial update to the IP Australia webpage on how to respond to accusations of IP infringement, including detailed guidance on searches, ownership, permissions, legal advice, and handling empty threats. However, the IPFR page in question focuses specifically on considerations when responding to international accusations of IP infringement, emphasizing jurisdictional differences, the importance of local legal advice, and the variability of laws and enforcement overseas. The updated upstream content does not contradict or update any specific factual or procedural information in the IPFR page, nor does it provide new or changed legal thresholds, timeframes, or costs that would require amending the IPFR page. The IPFR page remains accurate and current in its general guidance about international considerations and the need for jurisdiction-specific advice. Therefore, no change to the IPFR page is required based on this upstream update.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3833,
+  "completion_tokens": 201,
+  "total_tokens": 4034,
+  "processing_time_seconds": 6.469777019000048,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447893+00:00"
+}

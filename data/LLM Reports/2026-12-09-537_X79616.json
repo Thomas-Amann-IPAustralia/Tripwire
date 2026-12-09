@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X79616",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a different IP Australia webpage focused on how to respond to accusations of IP infringement, primarily from the perspective of an alleged infringer rather than the IP rights holder initiating informal contact. The IPFR page in question provides guidance for IP rights holders considering informal contact with suspected infringers. Although both pages deal with IP infringement and informal communications, the updated content does not contradict or update any specific factual information, legal thresholds, or procedural steps described in the IPFR page. There are no changes to statutory references, timeframes, or costs that would require updating the IPFR page. The change adds more detail and examples for alleged infringers but does not affect the accuracy or currency of the IPFR page content aimed at rights holders.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4658,
+  "completion_tokens": 182,
+  "total_tokens": 4840,
+  "processing_time_seconds": 5.071500989000015,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447641+00:00"
+}

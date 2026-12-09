@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to a detailed guidance page on how to respond to accusations of IP infringement, including practical steps and an example case. The IPFR page 'Infringement 101' provides a broad overview of infringement concepts, types of IP, and trade mark registration and enforcement basics. The changes do not update or contradict any specific factual information, legal thresholds, or procedural details currently stated in the IPFR page. Instead, they add practical advice and examples on responding to infringement accusations, which is a more advanced and specific topic than the general infringement introduction provided. Therefore, no direct amendments to the IPFR page content are necessary to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7945,
+  "completion_tokens": 166,
+  "total_tokens": 8111,
+  "processing_time_seconds": 4.014305145000094,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447574+00:00"
+}

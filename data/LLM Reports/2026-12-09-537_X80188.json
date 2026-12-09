@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X80188",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage on how to respond to accusations of IP infringement provide detailed practical advice and examples about responding to infringement claims, including stopping infringing conduct, seeking legal advice, and dealing with unjustified threats. However, the IPFR page 'Infringement 101' is a general overview and educational article about understanding IP infringement and does not contain specific procedural steps, legal thresholds, or detailed guidance that would be contradicted or outdated by the updated webpage content. The IPFR page remains accurate and relevant as an introductory resource for small businesses and creators. Therefore, no specific amendments are required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5217,
+  "completion_tokens": 161,
+  "total_tokens": 5378,
+  "processing_time_seconds": 4.678548884000065,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447429+00:00"
+}

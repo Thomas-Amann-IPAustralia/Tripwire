@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-09-537",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage on how to respond to accusations of IP infringement provide detailed guidance and examples about responding to infringement allegations, including the importance of ownership records, innocent infringement defense, and responding to empty threats. However, the IPFR page 'What does IP protection mean for my business?' provides a broad overview of IP protection concepts for small businesses without specific procedural or legal detail about responding to infringement accusations. The new content does not contradict or update any specific factual or procedural information in the IPFR page. Therefore, while related in subject matter, the IPFR page remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7150,
+  "completion_tokens": 160,
+  "total_tokens": 7310,
+  "processing_time_seconds": 3.281042354999954,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-09T14:31:20.447504+00:00"
+}
