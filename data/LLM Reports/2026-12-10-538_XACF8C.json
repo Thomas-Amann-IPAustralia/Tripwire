@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to content on how to respond to accusations of IP infringement, focusing on steps to take if accused, such as searching, identifying IP, obtaining permission, providing ownership records, and seeking legal advice. The IPFR page in question deals specifically with common scams impersonating IP Australia and warning signs to identify such scams. There is no direct overlap or conflict between the updated content and the scam-related guidance. The scam page does not include procedural or legal advice on responding to infringement accusations that would be affected by the changes. Therefore, the accuracy and currency of the scam page content remain unaffected.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6489,
+  "completion_tokens": 152,
+  "total_tokens": 6641,
+  "processing_time_seconds": 3.219387821000055,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920774+00:00"
+}

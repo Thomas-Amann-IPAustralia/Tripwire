@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to the IP Australia webpage on how to respond to accusations of IP infringement, focusing on guidance for alleged infringers, including steps to take if accused, such as stopping infringing conduct and seeking legal advice. The IPFR page in question addresses reporting IP infringement that poses risks to public interest, including criminal matters, counterfeit goods, and scams. There is no direct overlap or contradiction between the updated content and the IPFR page's guidance. The IPFR page does not contain specific factual details or procedural steps that are contradicted or outdated by the changes. Therefore, no amendment to the IPFR page is required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 9443,
+  "completion_tokens": 163,
+  "total_tokens": 9606,
+  "processing_time_seconds": 4.012627905000045,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920679+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes in the upstream sources relate primarily to guidance on responding to accusations of IP infringement and a broader overview of Australian business regulations including IP laws. The IPFR page 'What to check before getting registered IP' focuses on preparatory steps before registration, such as matching IP types, timing considerations, basic registration requirements, ownership, and search checks. None of the changes introduce new or updated specific requirements, timeframes, fees, or procedural steps that would render the existing content inaccurate or outdated. The infringement response guidance and expanded business regulation information do not conflict with or necessitate updates to the pre-registration advice given on the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5379,
+  "completion_tokens": 160,
+  "total_tokens": 5539,
+  "processing_time_seconds": 2.2487230110000382,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.921239+00:00"
+}

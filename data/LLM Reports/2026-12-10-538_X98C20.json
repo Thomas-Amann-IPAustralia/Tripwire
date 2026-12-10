@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Austrade webpage add detailed information about intellectual property laws and related business regulations, including expanded references and links to IP Australia and other agencies. However, these changes do not contradict or update any specific factual content, figures, or procedural details currently presented on the IPFR page. The IPFR page provides a high-level comparison of IP Australia with other government agencies and general guidance on IP protection, which remains accurate and unaffected by the added details in the Austrade content. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3834,
+  "completion_tokens": 141,
+  "total_tokens": 3975,
+  "processing_time_seconds": 1.905209179999929,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919707+00:00"
+}

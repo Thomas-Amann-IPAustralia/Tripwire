@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X5E7DD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a related IP Australia webpage about how to respond to accusations of IP infringement, which is a broader topic than unjustified threats. The IPFR page on 'Respond to an unjustified threat' focuses specifically on unjustified threats and the legal options and risks involved. The change document does not indicate any updates or amendments to the laws, procedures, or specific guidance on unjustified threats that would affect the accuracy or currency of the IPFR page content. The IPFR page does not contain specific dates, dollar amounts, or procedural steps contradicted or updated by the change. Therefore, the IPFR page remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4799,
+  "completion_tokens": 165,
+  "total_tokens": 4964,
+  "processing_time_seconds": 5.0164373420000175,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920395+00:00"
+}

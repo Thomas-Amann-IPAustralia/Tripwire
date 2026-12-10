@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X0BDD9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general Australian business regulations webpage that includes a section on intellectual property laws, summarizing types of IP rights and related protections. However, it does not introduce any new information or amendments that conflict with or update the specific content on the IPFR page about the absence of a worldwide IP right, the territorial nature of IP, or the international systems (PCT, Madrid, Hague) described. The IPFR page's content remains accurate and current based on the change document.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2436,
+  "completion_tokens": 134,
+  "total_tokens": 2570,
+  "processing_time_seconds": 1.8930546760000198,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919403+00:00"
+}

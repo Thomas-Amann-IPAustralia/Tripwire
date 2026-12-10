@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X7DC66",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes are updates to a general informational webpage about Australian business regulations, including intellectual property laws, with added external links and expanded descriptions of various IP protections and business laws. However, these changes do not alter any specific legal requirements, definitions, or procedural details related to business names or trade marks that are directly discussed in the IPFR page. The IPFR page content remains accurate and current regarding the distinction between ABNs, registered business names, and trade marks, as well as the benefits of trade mark registration. The changes do not necessitate updates to the IPFR page's guidance or factual content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4374,
+  "completion_tokens": 154,
+  "total_tokens": 4528,
+  "processing_time_seconds": 2.8592121629999383,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919799+00:00"
+}

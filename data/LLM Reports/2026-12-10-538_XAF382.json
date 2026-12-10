@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XAF382",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general Australian business regulations webpage that includes a section on intellectual property laws. The changes mainly add links and slightly expand descriptions of IP types and related business laws, but do not alter any specific legal definitions, timeframes, or procedural details about IP infringement. The IPFR page 'What is IP infringement?' already provides a comprehensive and accurate explanation of infringement concepts, types of IP, and infringement elements. Since the upstream change does not modify any substantive legal content or introduce new rules that conflict with or update the IPFR page's content, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3781,
+  "completion_tokens": 157,
+  "total_tokens": 3938,
+  "processing_time_seconds": 3.328942164999944,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919046+00:00"
+}

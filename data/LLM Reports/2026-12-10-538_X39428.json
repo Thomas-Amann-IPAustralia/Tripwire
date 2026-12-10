@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X39428",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an expansion and update of a general Australian business regulations webpage that includes sections on intellectual property laws, patent protection, trade mark protection, design protection, copyright protection, and other business-related laws. However, the IPFR page 'How to avoid infringing others' intellectual property' is focused on practical guidance for small business owners on avoiding IP infringement, including steps like conducting searches, creating original work, understanding fair use, and obtaining permissions. The upstream change does not provide new or updated specific procedural details, statutory references, or thresholds that would directly affect the accuracy or currency of the IPFR page content. It mainly adds links and elaborates on general regulatory frameworks without contradicting or updating any specific advice or facts in the IPFR page. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3187,
+  "completion_tokens": 196,
+  "total_tokens": 3383,
+  "processing_time_seconds": 2.7900958660000015,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.918847+00:00"
+}

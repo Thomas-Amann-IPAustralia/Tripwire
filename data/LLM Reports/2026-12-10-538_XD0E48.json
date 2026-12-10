@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XD0E48",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IPAustralia webpage concern guidance on how to respond to accusations of IP infringement, focusing on steps for alleged infringers such as conducting searches, identifying IP, obtaining permissions, and seeking legal advice. The IPFR page in question is about notifying online marketplaces of infringement on their platform, aimed at rights owners seeking to enforce their IP rights by requesting takedown of infringing content. The upstream changes do not affect any specific factual details, procedures, or legal thresholds described in the IPFR page about notifying online marketplaces. They are related but address a different perspective (responding to accusations rather than reporting infringement). Therefore, the IPFR page content remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7533,
+  "completion_tokens": 177,
+  "total_tokens": 7710,
+  "processing_time_seconds": 3.1229901879999034,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920579+00:00"
+}

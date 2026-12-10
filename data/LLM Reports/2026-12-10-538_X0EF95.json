@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X0EF95",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about how to respond to accusations of IP infringement, focusing on general advice about infringement, legal defenses, and steps to take if accused. The IPFR page in question is about registering design rights and the registration process, including certification and renewal. The change does not update or contradict any specific factual information, dates, fees, or procedural steps described in the IPFR page. Therefore, the IPFR page content remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4386,
+  "completion_tokens": 133,
+  "total_tokens": 4519,
+  "processing_time_seconds": 1.6955568240000503,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.921662+00:00"
+}

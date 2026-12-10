@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds a detailed overview of various Australian business regulations, including intellectual property laws such as patents, trade marks, designs, and copyright, as well as other business-related laws. However, the IPFR page already provides a comprehensive and accurate summary of IP protection for small businesses, covering the same key points about types of IP, registration, enforcement, and practical business considerations. The new content does not introduce any changes to legal thresholds, procedures, or definitions that would render the IPFR page inaccurate or outdated. Instead, it supplements with additional regulatory context that does not conflict with or require updates to the existing IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2759,
+  "completion_tokens": 159,
+  "total_tokens": 2918,
+  "processing_time_seconds": 2.4083124320000024,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920073+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an expanded informational webpage about Australian business regulations, including sections on intellectual property laws and protections such as patents, trade marks, designs, and copyright. However, it does not provide any new or updated specific details that contradict or require changes to the IPFR page content. The IPFR page already accurately describes the value of registering IP, the types of IP rights, and the distinction between registered and unregistered protections. The upstream change mainly adds links and elaborates on related business regulations without altering the fundamental facts or guidance presented in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2432,
+  "completion_tokens": 146,
+  "total_tokens": 2578,
+  "processing_time_seconds": 2.049581336000074,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920168+00:00"
+}

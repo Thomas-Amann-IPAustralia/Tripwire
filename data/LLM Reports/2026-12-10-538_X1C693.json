@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X1C693",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Austrade webpage add detailed descriptions of various Australian business regulations, including intellectual property laws and protections such as patents, trademarks, designs, and copyright. However, these changes do not alter or update any specific information about the territorial scope of Australian IP rights or the process for protecting IP overseas. The IPFR page content about Australian IP protection applying only within Australia and the option to apply internationally remains accurate and unaffected by these upstream content additions.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3451,
+  "completion_tokens": 123,
+  "total_tokens": 3574,
+  "processing_time_seconds": 1.7242469569998775,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919252+00:00"
+}

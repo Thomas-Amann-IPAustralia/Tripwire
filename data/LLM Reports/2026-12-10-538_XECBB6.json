@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes primarily involve updates to external webpages that provide guidance on responding to accusations of IP infringement and general Australian business regulations including IP protections. However, the IPFR page 'Infringement 101' contains foundational and general information about IP infringement, trade marks, and related concepts without specific procedural details, dates, fees, or legal thresholds that have been altered in the source documents. The changes do not indicate any amendments to the core definitions, legal principles, or statutory references presented in the IPFR page. Therefore, the page remains accurate and current for its intended audience.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 12749,
+  "completion_tokens": 148,
+  "total_tokens": 12897,
+  "processing_time_seconds": 4.790245450999919,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.918305+00:00"
+}

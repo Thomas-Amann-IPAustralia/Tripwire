@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the two external sources provide additional or alternative information related to intellectual property and business regulations but do not contradict or update any specific factual or procedural content currently presented in the IPFR page 'What to do if someone infringes your IP'. The IPFR page focuses on guiding IP owners on steps to take if their IP is infringed, including gathering information, evaluating options, and seeking professional advice. The first change relates to how to respond if you have infringed someone else's IP, which is a different perspective and does not affect the accuracy of the IPFR page. The second change is a broader overview of Australian business regulations including IP laws, but it does not alter any specific guidance or legal thresholds mentioned in the IPFR page. Therefore, no update to the IPFR page content is required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5624,
+  "completion_tokens": 198,
+  "total_tokens": 5822,
+  "processing_time_seconds": 3.3201984209999864,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.918600+00:00"
+}

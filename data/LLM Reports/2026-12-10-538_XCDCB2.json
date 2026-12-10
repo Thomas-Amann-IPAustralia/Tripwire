@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general Australian business regulations webpage that adds more detailed descriptions and links related to intellectual property and other business laws. However, it does not contain any specific changes to trade mark registration fees, procedures, timeframes, or legal rights that would affect the accuracy of the IPFR page content. The IPFR page contains detailed and specific information about trade mark registration costs, benefits, risks, and processes that remain accurate and are not contradicted or updated by the upstream change. The change is more of an informational expansion and does not alter any factual details presented in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3133,
+  "completion_tokens": 155,
+  "total_tokens": 3288,
+  "processing_time_seconds": 2.218503984000108,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.920953+00:00"
+}

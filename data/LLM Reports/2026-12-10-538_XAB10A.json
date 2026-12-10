@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "XAB10A",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document is an expanded informational webpage about Australian business regulations, including intellectual property laws, but it does not provide any new or updated specific details that conflict with or supersede the IPFR page content. The IPFR page focuses on explaining the differences between legal names, business names, domain names, and trade marks for small business owners, and the upstream changes do not alter any of the definitions, legal effects, or procedural steps described. The changes mainly add links and broaden the scope to other business regulation topics without affecting the accuracy of the IPFR page's core content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3673,
+  "completion_tokens": 149,
+  "total_tokens": 3822,
+  "processing_time_seconds": 2.036462191000055,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.919979+00:00"
+}

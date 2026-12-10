@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-10-538",
+  "ipfr_page_id": "X6257F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general Australian business regulations webpage that includes a section on intellectual property laws. The update adds more detailed descriptions and links about IP rights such as patents, trade marks, designs, and copyright, but does not change any substantive legal provisions or specific details about trade mark infringement. The IPFR page on trade mark infringement contains detailed, specific legal explanations and statutory references that remain accurate and unaffected by this general informational update. There is no indication of changes to the Trade Marks Act 1995 or to the legal tests for infringement that would require updating the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4819,
+  "completion_tokens": 152,
+  "total_tokens": 4971,
+  "processing_time_seconds": 2.912191469000163,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-10T16:43:48.921042+00:00"
+}
