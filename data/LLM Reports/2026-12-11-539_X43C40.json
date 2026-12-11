@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document relates to the removal of specific procedural references and detailed guidance about the UDRP (Uniform Domain-Name Dispute-Resolution Policy) process from a WIPO webpage. While the IPFR page discusses considerations when responding to international IP infringement accusations generally, it does not mention domain name disputes, the UDRP, or specific procedural steps for domain name dispute resolution. The change is an indirect signal with low final relevance score and does not affect the accuracy or currency of the IPFR page content, which remains a high-level overview without procedural detail. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2552,
+  "completion_tokens": 161,
+  "total_tokens": 2713,
+  "processing_time_seconds": 2.0275830250000126,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519655+00:00"
+}

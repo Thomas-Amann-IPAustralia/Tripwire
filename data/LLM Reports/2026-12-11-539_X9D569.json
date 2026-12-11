@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X9D569",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Plant Breeder's Rights (PBR) manual, specifically about the Qualified Person Portal and related submission workflows. The IPFR page focuses on obtaining legal advice on enforcement options generally and does not contain specific procedural details or references to the PBR portal or workflows. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3202,
+  "completion_tokens": 111,
+  "total_tokens": 3313,
+  "processing_time_seconds": 1.3029039479999938,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520275+00:00"
+}

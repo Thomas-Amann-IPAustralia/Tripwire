@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X922F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the upstream sources relate primarily to updates and clarifications in the patent and trademark manuals, including minor formatting changes, typographical fixes, clarifications on top-up searching, and updates to classification procedures and annexes. None of these changes specifically address or alter the opposition process for patents, the timelines, fees, procedural steps, or outcomes described in the IPFR page. The IPFR page content about challenging a new or amended patent remains accurate and current based on the provided upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5072,
+  "completion_tokens": 132,
+  "total_tokens": 5204,
+  "processing_time_seconds": 1.646882321000021,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519220+00:00"
+}

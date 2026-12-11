@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the design manual pages of IP Australia, specifically formatting updates, archiving of certain pages, and updates to applicant name categories. These changes are indirect and pertain to design registrations rather than trade marks. The IPFR page content focuses on trade mark registration, fees, benefits, risks, and procedures, none of which are directly affected by the updates to the design manual. There is no indication of changes to trade mark fees, timeframes, or processes that would require updating the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3479,
+  "completion_tokens": 136,
+  "total_tokens": 3615,
+  "processing_time_seconds": 1.6298683919999348,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520058+00:00"
+}

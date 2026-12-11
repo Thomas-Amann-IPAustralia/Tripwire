@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X00159",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns a corporate declaration of office closure dates for 2027 and some notices about design rights surrender requests. The IPFR page 'Can I buy, sell or license IP?' provides general guidance on IP ownership, licensing, and commercial arrangements, without specific references to office closure dates, procedural deadlines, or statutory references that would be affected by this change. The change does not impact the accuracy or currency of the content on buying, selling, or licensing IP rights as described in the page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1688,
+  "completion_tokens": 133,
+  "total_tokens": 1821,
+  "processing_time_seconds": 1.7523147089999611,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520574+00:00"
+}

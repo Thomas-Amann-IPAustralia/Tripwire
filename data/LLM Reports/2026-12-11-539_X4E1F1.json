@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to a corporate declaration of office closure dates for IP Australia in 2027 and some administrative notices about design rights surrender. These changes do not affect the substantive content of the IPFR page about using IP that is not yours, which focuses on infringement, ownership, permissions, and legal advice. There is no update to legal thresholds, procedures, or definitions that would require amending the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1664,
+  "completion_tokens": 118,
+  "total_tokens": 1782,
+  "processing_time_seconds": 1.7885854980000886,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520638+00:00"
+}

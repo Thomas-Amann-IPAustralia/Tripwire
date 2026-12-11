@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XE69D4",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change involves the removal of several detailed procedural references and links related to the UDRP process from the WIPO domain dispute resolution webpage. However, the IPFR page content already provides a high-level overview of the UDRP and related dispute resolution processes without relying on those specific procedural details or references. The removed items are more technical and detailed guidance that do not contradict or invalidate any specific statements in the IPFR page. Therefore, the IPFR page remains accurate and current despite these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3206,
+  "completion_tokens": 134,
+  "total_tokens": 3340,
+  "processing_time_seconds": 1.800250396000024,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519620+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X976CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the removal of references to the UDRP, UDRP Rules, WIPO Supplemental Rules, and related procedural details from the WIPO domain name dispute resolution webpage. The IPFR page in question focuses on the WIPO Clause Generator for drafting contract clauses for IP dispute resolution via ADR methods such as mediation and arbitration, particularly in international contracts. There is no mention or discussion of domain name dispute resolution, UDRP, or related procedural rules in the IPFR page content. Therefore, the removal of these references from the WIPO domain name dispute resolution page does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4785,
+  "completion_tokens": 163,
+  "total_tokens": 4948,
+  "processing_time_seconds": 2.3628300340000123,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519295+00:00"
+}

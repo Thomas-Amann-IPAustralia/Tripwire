@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page primarily concern administrative updates such as office closure dates for 2027 and design registration surrenders, which do not affect the substantive guidance on checking products against existing designs. The trademark manual updates relate to classification procedures and do not impact design clearance or freedom to operate content. The design manual updates are mostly formatting and page archiving changes without substantive content changes relevant to the IPFR page. None of the changes alter specific factual statements, procedural steps, or legal thresholds described in the IPFR page content. Therefore, no amendments to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4529,
+  "completion_tokens": 154,
+  "total_tokens": 4683,
+  "processing_time_seconds": 2.2992321030000085,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519753+00:00"
+}

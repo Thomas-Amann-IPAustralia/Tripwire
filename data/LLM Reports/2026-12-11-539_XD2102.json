@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XD2102",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Plant Breeder's Rights (PBR) manual, specifically new guidance content for the Qualified Person (QP) Portal and related workflows. The IPFR page XD2102 focuses on when to seek legal advice for IP issues generally and does not contain specific procedural details or references to PBR application processes or portals. Therefore, the changes to the PBR manual do not affect the accuracy or currency of the guidance provided in this IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1886,
+  "completion_tokens": 129,
+  "total_tokens": 2015,
+  "processing_time_seconds": 1.6237566170000264,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520201+00:00"
+}

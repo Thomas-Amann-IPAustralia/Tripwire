@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X6F04B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change involves removal of references to the UDRP, WIPO Overview, and related procedural details from a WIPO webpage. The IPFR page focuses specifically on the .au Dispute Resolution Policy (auDRP) administered by auDA for .au domain names, not on the UDRP or WIPO procedures. Although both concern domain name disputes, the IPFR page content remains accurate and specific to the Australian .au domain dispute process. The removed WIPO references do not affect the accuracy or currency of the IPFR page's information about the auDRP process, fees, timelines, or outcomes. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2683,
+  "completion_tokens": 170,
+  "total_tokens": 2853,
+  "processing_time_seconds": 2.2423070229999666,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519689+00:00"
+}

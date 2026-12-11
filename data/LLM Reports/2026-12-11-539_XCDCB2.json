@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a minor update and formatting amendments to the IP Australia design manual pages, including application registration and applicant name details for designs. The IPFR page concerns registering unregistered trade marks and provides general guidance on trade mark registration, fees, and processes. There is no indication that the changes affect trade mark registration procedures, fees, timeframes, or legal rights described in the IPFR page. The change is indirectly related and does not impact the accuracy or currency of the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2716,
+  "completion_tokens": 132,
+  "total_tokens": 2848,
+  "processing_time_seconds": 1.8206288000000086,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520019+00:00"
+}

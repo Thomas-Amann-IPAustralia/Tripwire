@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X14C12",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO domain name dispute resolution webpage involve removal of detailed procedural references and guidance related to the UDRP process, such as consultation of UDRP rules, WIPO Overview, and supplemental rules. However, the IPFR page in question focuses broadly on Alternative Dispute Resolution (ADR) methods like mediation, arbitration, and expert determination, without delving into specific domain name dispute procedures or the UDRP. The removed content is very specific to domain name disputes and the UDRP, which is not explicitly covered in the IPFR page. Therefore, the IPFR page content remains accurate and does not require amendment based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3636,
+  "completion_tokens": 167,
+  "total_tokens": 3803,
+  "processing_time_seconds": 2.353705601999991,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519377+00:00"
+}

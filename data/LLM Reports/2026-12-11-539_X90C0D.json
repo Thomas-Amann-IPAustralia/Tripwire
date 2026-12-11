@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, annexes, and formatting updates. The IPFR page 'What does IP protection mean for my business?' provides general information about IP protection for small businesses and does not include specific procedural details, classification references, or technical manual content that would be affected by these updates. Therefore, the changes do not impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2747,
+  "completion_tokens": 124,
+  "total_tokens": 2871,
+  "processing_time_seconds": 1.5682464169999548,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519892+00:00"
+}

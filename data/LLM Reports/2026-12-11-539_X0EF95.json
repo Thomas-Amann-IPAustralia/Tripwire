@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X0EF95",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a corporate declaration of office closure dates for 2027 and notices of surrender of specific design registrations. These changes do not affect the substantive content of the IPFR page regarding the process, benefits, risks, costs, or timelines of registering a design. The IPFR page does not mention office closure dates or specific design registration numbers, so the accuracy and currency of the page remain unaffected.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2250,
+  "completion_tokens": 114,
+  "total_tokens": 2364,
+  "processing_time_seconds": 1.3898402099999885,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520344+00:00"
+}

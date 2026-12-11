@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X99E90",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes primarily relate to procedural notices about IP Australia office closure dates and the removal of detailed procedural references related to domain name dispute resolution on the WIPO website. The IPFR page 'Is there a global IP office?' provides a general overview of the role of WIPO and national IP offices, focusing on the conceptual distinction between WIPO as an international coordinating body and national offices as the entities granting IP rights. None of the changes affect the accuracy of this explanation or require updates to specific factual content such as dates, dollar amounts, or legal thresholds in the IPFR page. The removal of detailed procedural references on the WIPO domain name dispute resolution page does not impact the general description of WIPO's role in the IPFR page. Similarly, the notice about IP Australia office closure dates is operational and does not affect the conceptual content of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3857,
+  "completion_tokens": 205,
+  "total_tokens": 4062,
+  "processing_time_seconds": 2.5792852260000245,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519257+00:00"
+}

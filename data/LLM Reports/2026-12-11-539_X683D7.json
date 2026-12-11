@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X683D7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate primarily to corporate office closure dates for 2027, surrender of specific design registrations, and updates to the Trade Marks Manual classification procedures. None of these changes affect the substantive content of the IPFR page about requesting confirmation of the validity of someone else's registered design. The IPFR page does not mention specific design registration numbers, office closure dates, or trademark classification details. Therefore, the accuracy and currency of the IPFR page content remain unaffected.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3820,
+  "completion_tokens": 124,
+  "total_tokens": 3944,
+  "processing_time_seconds": 1.650480004999963,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519825+00:00"
+}

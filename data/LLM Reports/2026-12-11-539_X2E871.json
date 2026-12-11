@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the removal of references to specific UDRP procedural documents and rules from the WIPO domain name dispute resolution webpage. The IPFR page on international arbitration and mediation services does not mention these UDRP procedural details or the specific documents that were removed. It focuses broadly on WIPO ADR services, benefits, risks, outcomes, costs, and how to proceed with WIPO mediation and arbitration. Therefore, the removal of these references does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5221,
+  "completion_tokens": 136,
+  "total_tokens": 5357,
+  "processing_time_seconds": 2.0757148540000117,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519332+00:00"
+}

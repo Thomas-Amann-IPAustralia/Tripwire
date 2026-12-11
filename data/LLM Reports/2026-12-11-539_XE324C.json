@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XE324C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the IP Australia Plant Breeder's Rights (PBR) manual, specifically new guidance pages and updated links concerning the Qualified Person (QP) Portal and application processes. The IPFR page XE324C includes a general description of the role and functions of Qualified Persons for PBR but does not provide detailed procedural or portal-specific instructions. Since the changes are about internal workflows and portal guidance rather than altering the fundamental role, qualifications, or responsibilities of QPs as described in the IPFR content, the existing page remains accurate and current for its intended audience. Therefore, no update is required to maintain the accuracy or relevance of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4692,
+  "completion_tokens": 168,
+  "total_tokens": 4860,
+  "processing_time_seconds": 2.1773104860000103,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520094+00:00"
+}

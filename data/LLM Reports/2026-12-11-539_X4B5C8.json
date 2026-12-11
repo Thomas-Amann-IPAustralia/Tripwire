@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X4B5C8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates and reorganization of the Plant Breeders Rights (PBR) manual, specifically about the QP Portal and related guidance pages. The IPFR page 'Obtain advice to help manage your IP' provides general guidance on engaging IP professionals and does not contain specific procedural details or references to the PBR manual or QP Portal workflows. There is no direct impact on the accuracy or currency of the IPFR content based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3442,
+  "completion_tokens": 126,
+  "total_tokens": 3568,
+  "processing_time_seconds": 1.9606977149999238,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520132+00:00"
+}

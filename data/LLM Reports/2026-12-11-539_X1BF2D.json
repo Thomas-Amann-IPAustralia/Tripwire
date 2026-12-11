@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X1BF2D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document relates to the removal of specific procedural references and detailed guidance about the UDRP (Uniform Domain-Name Dispute-Resolution Policy) process from a WIPO webpage. The IPFR page 'Using mediation to resolve IP disputes' focuses on the general benefits and nature of mediation as an alternative to litigation in IP disputes, without detailing domain name dispute procedures or the UDRP. There is no specific mention of domain name disputes, UDRP rules, or procedural steps that would be affected by the removal of these references. Therefore, the IPFR page content remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2957,
+  "completion_tokens": 160,
+  "total_tokens": 3117,
+  "processing_time_seconds": 2.014078341999948,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520504+00:00"
+}

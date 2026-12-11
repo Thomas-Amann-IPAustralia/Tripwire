@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to a corporate declaration of office closure dates for IP Australia in 2027 and some administrative notices about design rights surrender and trade mark notifications. The IPFR page content focuses on explaining the value and considerations of registering IP rights for small businesses, without mentioning office closures, procedural dates, or specific administrative details. Therefore, the change does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1687,
+  "completion_tokens": 116,
+  "total_tokens": 1803,
+  "processing_time_seconds": 1.7905669249998937,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520382+00:00"
+}

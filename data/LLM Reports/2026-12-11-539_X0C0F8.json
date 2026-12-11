@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X0C0F8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates primarily to amendments in social security, family assistance, tax system, and related administrative acts, including the Administrative Review Tribunal Act 2024. However, these changes concern automation of payments, cross-referencing corrections, and review arrangements specific to social services and tax-related decisions. There is no indication that these amendments affect the general explanation of the Administrative Review Tribunal's role in merits review of IP Australia decisions or the appeal pathways described in the IPFR page. The IPFR content about challenging IP Australia decisions remains accurate and unaffected by these legislative changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1636,
+  "completion_tokens": 145,
+  "total_tokens": 1781,
+  "processing_time_seconds": 1.6861254520000557,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520670+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XA148B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the upstream sources relate primarily to updates and minor formatting changes in the patent, trade mark, and design manuals, including classification procedures, annex updates, and formatting clarifications. None of the changes specifically address or alter the opposition process timelines, procedures, costs, or outcomes described in the IPFR page. The IPFR page content about responding to a trade mark opposition remains accurate and current based on the provided changes. There is no indication of amendments to the opposition process, deadlines, fees, or procedural steps that would require updating the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5847,
+  "completion_tokens": 145,
+  "total_tokens": 5992,
+  "processing_time_seconds": 2.172087282000007,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519134+00:00"
+}

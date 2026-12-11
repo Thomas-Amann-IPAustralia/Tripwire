@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XEA2F9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document pertains to the removal of references and guidance related to the Uniform Domain-Name Dispute-Resolution Policy (UDRP) and related procedural details on the WIPO domain name dispute resolution webpage. The IPFR page 'Exploring the WIPO Good Offices Program' focuses on the WIPO Arbitration and Mediation Center's Good Offices Program as an alternative to IP litigation, describing its services, benefits, and procedures. There is no mention of domain name disputes, UDRP, or related procedural rules in the IPFR page content. Therefore, the removal of UDRP-related content from the WIPO domain name dispute resolution page does not affect the accuracy or currency of the IPFR page content about the Good Offices Program.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2449,
+  "completion_tokens": 180,
+  "total_tokens": 2629,
+  "processing_time_seconds": 3.0312156470000673,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520420+00:00"
+}

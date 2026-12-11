@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document announces the Corporate Declaration of office closure dates for 2027 by IP Australia, which is an operational update about office closures. The IPFR page content is a general overview of Australian IP laws, their sources, benefits, risks, and involved parties, without specific references to office hours or closure dates. There is no mention of office closure dates or operational schedules in the IPFR page that would be affected by this update. Therefore, the change does not impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2579,
+  "completion_tokens": 138,
+  "total_tokens": 2717,
+  "processing_time_seconds": 1.7174836730000607,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520538+00:00"
+}

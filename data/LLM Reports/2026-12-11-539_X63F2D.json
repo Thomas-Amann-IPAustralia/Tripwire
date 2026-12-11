@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X63F2D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the official notices page primarily relate to office closure dates for 2027 and notifications about design registration surrenders, which do not affect the procedural or substantive content of the IPFR page about requesting certification of a registered design. The changes to the Trade Marks Manual concern classification procedures and updates unrelated to design rights or certification processes. There are no updates to fees, timeframes, legal thresholds, or procedural steps for design certification that would require amending the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3941,
+  "completion_tokens": 131,
+  "total_tokens": 4072,
+  "processing_time_seconds": 1.7167428959999143,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519789+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XFF7CD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to official notices about office closure dates for 2027, updates to surrender of design registrations, and updates to the Trade Marks Manual of Practice and Procedure including classification procedures and formatting changes. The IPFR page 'Free IP tools you can use' provides general information about free IP tools and lists common tools available for IP searches and monitoring. None of the changes affect the accuracy or currency of the descriptions of these tools, their functions, or the general guidance provided. There are no specific dates, procedural steps, or statutory references in the IPFR page that are contradicted or outdated by these changes. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3417,
+  "completion_tokens": 168,
+  "total_tokens": 3585,
+  "processing_time_seconds": 1.73306172599996,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519857+00:00"
+}

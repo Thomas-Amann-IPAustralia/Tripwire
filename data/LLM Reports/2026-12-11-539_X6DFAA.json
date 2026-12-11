@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X6DFAA",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO domain name dispute resolution webpage involve removal of detailed procedural references and guidance related to the UDRP process, such as consulting specific rules, panel views, and filing specifications. However, the IPFR page 'How can I deal with IP issues without going to court?' does not mention domain name disputes or the UDRP process specifically, nor does it provide detailed procedural steps that would be affected by these removals. The IPFR page focuses on general informal and administrative approaches to IP disputes, including letters of demand, online takedown mechanisms, Australian Border Force notices, administrative actions at IP Australia, and alternative dispute resolution methods. Since the changes do not impact the accuracy or currency of the IPFR page's content, no amendment is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2472,
+  "completion_tokens": 188,
+  "total_tokens": 2660,
+  "processing_time_seconds": 2.134306612000046,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519413+00:00"
+}

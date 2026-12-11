@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "XC6CD2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia manuals relate primarily to patent examination procedures and updates to classification and annexes in the trade mark manual, including new INN stems and reorganization of revocation content. None of these changes directly affect the procedural details, timeframes, costs, or substantive grounds for opposing a trade mark registration as described in the IPFR page. The IPFR content remains accurate and current regarding opposition processes, timelines, and risks. Therefore, no update to the IPFR page is required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4237,
+  "completion_tokens": 138,
+  "total_tokens": 4375,
+  "processing_time_seconds": 2.0348940840000296,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519450+00:00"
+}

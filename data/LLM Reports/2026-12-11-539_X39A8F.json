@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page primarily add information about office closure dates for 2027 and some design registration surrenders, which do not affect the content of the IPFR page about what to check before getting registered IP. The design manual updates are mostly formatting changes and page reviews without substantive changes to the legal requirements or guidance that would impact the IPFR page content. There are no updates to statutory requirements, timeframes, or procedures that would require amending the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3187,
+  "completion_tokens": 133,
+  "total_tokens": 3320,
+  "processing_time_seconds": 2.1714464179999595,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.520309+00:00"
+}

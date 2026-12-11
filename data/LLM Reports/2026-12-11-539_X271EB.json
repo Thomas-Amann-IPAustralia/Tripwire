@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-11-539",
+  "ipfr_page_id": "X271EB",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate primarily to updates in the IP Australia Trade Marks Manual of Practice and Procedure, specifically classification procedures and annexes, and formatting and minor updates in the Design Manual. There is no indication that these changes affect the substantive content of the IPFR page regarding the process, timing, fees, or procedural steps for requesting removal of a trade mark for non-use. The IPFR page content about removal for non-use remains accurate and current based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4179,
+  "completion_tokens": 127,
+  "total_tokens": 4306,
+  "processing_time_seconds": 1.5383779100000083,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-11T17:55:57.519576+00:00"
+}
