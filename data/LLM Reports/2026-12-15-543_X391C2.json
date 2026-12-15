@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes in the upstream IP Australia news page primarily update publication dates and article counts, reflecting new content and minor metadata updates. There are no substantive changes to the legal or procedural information about IP registration, protection, or enforcement that would affect the accuracy or currency of the IPFR page content. The IPFR page provides general guidance on whether it is worth registering IP, without specific references to dates, fees, or procedural details that have changed. Therefore, no amendments to the IPFR page are required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4207,
+  "completion_tokens": 138,
+  "total_tokens": 4345,
+  "processing_time_seconds": 2.119464968999978,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775343+00:00"
+}

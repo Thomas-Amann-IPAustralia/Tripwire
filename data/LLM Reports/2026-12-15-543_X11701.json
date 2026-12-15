@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes to the IPAustralia 'someone is using my IP' webpage add detailed procedural information about how to stop infringement, including lodging Notices of Objection with the Australian Border Force, providing information about brands, lodging Deeds of Undertaking, and steps for online infringement and international infringement. However, the IPFR page 'What to do if someone infringes your IP' already provides a broad overview of steps to take, including gathering information, reviewing rights, considering options, alternative dispute resolution, and getting professional advice. The changes do not contradict or invalidate any specific factual statements or procedural guidance in the IPFR page. Instead, they provide more detailed procedural steps that could be linked or referenced but do not require amending the existing content to maintain accuracy or currency. The IPFR page remains accurate and appropriate for its small business audience as a high-level guide.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 10062,
+  "completion_tokens": 206,
+  "total_tokens": 10268,
+  "processing_time_seconds": 3.7562653929999215,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774273+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change consists primarily of updated publication dates on IP Australia's news and community webpage, reflecting new or revised article dates in late 2026. The IPFR page content is a general overview comparing IP Australia to other government agencies and does not include any specific dates, procedural details, or factual statements that are contradicted or rendered outdated by these date changes. The changes do not affect the accuracy or currency of the IPFR page's descriptions or advice.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2353,
+  "completion_tokens": 123,
+  "total_tokens": 2476,
+  "processing_time_seconds": 1.940369670999985,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775512+00:00"
+}

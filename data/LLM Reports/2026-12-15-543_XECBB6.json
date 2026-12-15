@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage 'someone-is-using-my-ip' provide detailed practical guidance on what constitutes IP infringement, steps to take, and enforcement options including border force actions and online infringement. However, the IPFR page 'Infringement 101' already covers the basics of infringement, types of IP rights, and general enforcement considerations in clear, accessible language for small business owners. The updated external content does not contradict or render any specific factual statement in the IPFR page inaccurate or outdated. Instead, it offers more detailed procedural information and examples that complement but do not require changes to the existing IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8614,
+  "completion_tokens": 159,
+  "total_tokens": 8773,
+  "processing_time_seconds": 3.7493457260000014,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774467+00:00"
+}

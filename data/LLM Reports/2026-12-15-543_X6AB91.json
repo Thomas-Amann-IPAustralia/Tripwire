@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to the IP Australia webpage about 'someone is using my IP', which covers general guidance on IP infringement and enforcement options, including border force actions and online infringement. The IPFR page 'Prevent risks to public interest' focuses on reporting serious IP crime, counterfeit goods, consumer harm, and scams to relevant authorities. The updated source does not provide new or corrected information that directly affects the specific content or advice given in the IPFR page. There are no changes to legal thresholds, procedures, or contact details that would require updating the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3697,
+  "completion_tokens": 148,
+  "total_tokens": 3845,
+  "processing_time_seconds": 2.3731174219999502,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774943+00:00"
+}

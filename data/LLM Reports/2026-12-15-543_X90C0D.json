@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes identified are primarily updates to news article dates and publication timestamps on the IP Australia news webpage, and a large update to the 'someone is using my IP' page that appears to be a technical or security-related update (TLS certificate info) rather than substantive content changes about IP protection or enforcement. The IPFR page content is a general overview of IP protection for businesses and does not contain specific dates, procedural details, or legal thresholds that are contradicted or outdated by these upstream changes. The news updates do not affect the accuracy or currency of the IPFR page's guidance. The 'someone is using my IP' page changes do not provide new or corrected information that would require updating the IPFR page's general content on infringement or enforcement options.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 12898,
+  "completion_tokens": 183,
+  "total_tokens": 13081,
+  "processing_time_seconds": 4.529328324000062,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.773967+00:00"
+}

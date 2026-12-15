@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes from the IP Australia news page primarily update publication dates and add new news items, including references to the Regulatory Reform Omnibus Act 2026 and other news articles. However, these changes do not alter any substantive information about what intellectual property is, the types of IP rights, or how IP protects rights holders as described in the IPFR page. There are no updates to definitions, legal thresholds, registration requirements, or enforcement procedures that would affect the accuracy or currency of the IPFR content. The changes are mostly editorial and do not impact the foundational explanatory content of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4206,
+  "completion_tokens": 152,
+  "total_tokens": 4358,
+  "processing_time_seconds": 2.4333401180000465,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775065+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X39428",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage 'someone-is-using-my-ip' primarily add detailed procedural information about how to respond to IP infringement, including steps to stop infringement, how to challenge IP applications, and how to deal with online and international infringement. The IPFR page 'How to avoid infringing others\u2019 intellectual property' focuses on preventive measures for small businesses to avoid infringing others' IP, such as conducting searches, creating original work, understanding permitted uses, obtaining permissions, and being cautious with online content. There is no direct conflict or outdated information in the IPFR page caused by the updated content. The IPFR page does not currently include detailed enforcement or response procedures that would require updating based on the new procedural details. Therefore, no change is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8161,
+  "completion_tokens": 191,
+  "total_tokens": 8352,
+  "processing_time_seconds": 3.45455868800002,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774395+00:00"
+}

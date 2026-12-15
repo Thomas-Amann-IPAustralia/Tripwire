@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X00159",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes are updates to news article dates and publication timestamps on the IP Australia news webpage, reflecting new publication dates in late 2026. There are no substantive changes to the content or legal information about buying, selling, or licensing IP. The IPFR page content remains accurate and does not contain any specific dates, fees, or procedural details that are contradicted or outdated by these news updates.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5197,
+  "completion_tokens": 112,
+  "total_tokens": 5309,
+  "processing_time_seconds": 2.0480475519999572,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775288+00:00"
+}

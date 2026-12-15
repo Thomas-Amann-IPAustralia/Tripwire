@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "XAEFF3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to an IP Australia webpage about general IP infringement and enforcement options, including trade marks, patents, designs, and plant varieties. The change mostly adds detail about stopping infringement, such as lodging Notices of Objection with Australian Border Force, online infringement takedown mechanisms, and international enforcement. However, the IPFR page 'XAEFF3 \u2014 Patent infringement' focuses specifically on the definition, scope, and examples of patent infringement under Australian law, including statutory references and case law. The updated upstream page does not alter any legal definitions, statutory provisions, or procedural rules specific to patent infringement that would affect the accuracy or currency of the IPFR page content. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4227,
+  "completion_tokens": 184,
+  "total_tokens": 4411,
+  "processing_time_seconds": 3.934941790000039,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774333+00:00"
+}

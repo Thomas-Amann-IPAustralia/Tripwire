@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X84E79",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a general update to the IPAustralia webpage about someone using your IP, including information on infringement, options to stop infringement, and related topics. While it mentions the Notice of Objection scheme with the Australian Border Force, the IPFR page already contains detailed, specific, and accurate information about the Notice of Objection process, requirements, timelines, and risks. The upstream change does not provide new or corrected statutory references, timeframes, or procedural details that contradict or update the IPFR page content. Therefore, the IPFR page remains accurate and current regarding the Notice of Objection scheme and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4408,
+  "completion_tokens": 160,
+  "total_tokens": 4568,
+  "processing_time_seconds": 3.2157412669999985,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774651+00:00"
+}

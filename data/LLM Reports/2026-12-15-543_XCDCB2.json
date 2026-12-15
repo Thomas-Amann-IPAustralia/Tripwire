@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document is from an IP Australia webpage about what to do if someone is using your IP without permission, focusing on infringement and enforcement options. The IPFR page 'XCDCB2 \u2014 Register your unregistered trade mark' primarily provides guidance on the benefits, costs, and process of registering a trade mark. While both relate to trade marks and IP enforcement, the change document does not provide new or updated specific information that contradicts or updates any factual detail in the IPFR page, such as fees, timeframes, or procedural steps for registration. The IPFR page's content about enforcement options and the benefits of registration remains accurate and unaffected by the infringement-focused content update. Therefore, no amendment to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4032,
+  "completion_tokens": 186,
+  "total_tokens": 4218,
+  "processing_time_seconds": 3.095581756999991,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774858+00:00"
+}

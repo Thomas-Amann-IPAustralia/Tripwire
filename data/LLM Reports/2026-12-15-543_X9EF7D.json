@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change consists primarily of updated publication dates and minor text adjustments in news headlines on the IP Australia news webpage. These changes do not affect any specific legal provisions, statutory references, procedural steps, or substantive content related to Australian IP laws as described in the IPFR page. The IPFR page provides a general overview of IP laws, their sources, and the roles of agencies, none of which are contradicted or outdated by the news update. Therefore, no amendments to the IPFR page content are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3121,
+  "completion_tokens": 135,
+  "total_tokens": 3256,
+  "processing_time_seconds": 2.6874548639999603,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775452+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "X80188",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the external IP Australia webpage 'someone-is-using-my-ip' primarily add detailed procedural information about stopping infringement, such as lodging Notices of Objection with the Australian Border Force, providing information about brands, lodging Deeds of Undertaking, and steps to address online and international infringement. The IPFR page 'Infringement 101' is a general introductory guide focused on explaining the concept of IP infringement and the mindset of small businesses and creators, without specific procedural or statutory details. Since the IPFR page does not contain specific procedural steps, legal thresholds, or detailed enforcement mechanisms that are contradicted or outdated by the changes, no update is required to maintain its accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7768,
+  "completion_tokens": 173,
+  "total_tokens": 7941,
+  "processing_time_seconds": 3.054755421999971,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.774207+00:00"
+}

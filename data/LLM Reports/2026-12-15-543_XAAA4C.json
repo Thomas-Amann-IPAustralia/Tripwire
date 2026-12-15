@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-15-543",
+  "ipfr_page_id": "XAAA4C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change consists of updated publication dates and minor content refreshes on the IP Australia news webpage, including news about reforms and IP-related stories. The IPFR page in question is a contributor guideline document focused on how to write and submit posts for the IP First Response blog. It does not contain any specific dates, procedural steps, or legal references that are affected by these news updates. Therefore, the changes do not impact the accuracy or currency of the contributor guidelines.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2817,
+  "completion_tokens": 126,
+  "total_tokens": 2943,
+  "processing_time_seconds": 2.1464283589999695,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-15T21:27:24.775398+00:00"
+}
