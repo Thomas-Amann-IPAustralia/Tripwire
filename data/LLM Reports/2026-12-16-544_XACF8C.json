@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document updates the content of the IP Australia webpage about 'someone is using my IP', focusing on defining IP infringement, steps to consider before taking legal action, and enforcement options including Australian Border Force involvement. However, the IPFR page 'Common scams' primarily provides guidance on recognizing and avoiding scams related to IP, such as fake renewal invoices and fraudulent emails pretending to be from IP Australia. There is no specific factual or procedural information in the IPFR page that conflicts with or is outdated due to the upstream changes. The changes do not affect the scam warning signs, official email domains, or reporting advice given in the IPFR page. Therefore, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3828,
+  "completion_tokens": 174,
+  "total_tokens": 4002,
+  "processing_time_seconds": 4.175076415000035,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.281835+00:00"
+}

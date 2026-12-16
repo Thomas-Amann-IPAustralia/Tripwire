@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X7F52E",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage about 'someone is using my IP' with general guidance on IP infringement and enforcement options, including the Notice of Objection scheme with the Australian Border Force. However, the IPFR page on Toyota's approach to counterfeit products already accurately describes the use of the Notice of Objection scheme, the role of IP enforcement, and the collaboration with ABF. The updated upstream content does not provide new or corrected specific details that would affect the accuracy or currency of the Toyota story page. The IPFR page does not contain any outdated statutory references, procedural steps, or factual inaccuracies that the upstream change corrects or modifies. Therefore, no amendment is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4653,
+  "completion_tokens": 173,
+  "total_tokens": 4826,
+  "processing_time_seconds": 2.9124138910000283,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.282676+00:00"
+}

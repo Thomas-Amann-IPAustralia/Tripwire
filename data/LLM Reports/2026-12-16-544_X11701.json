@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The updated IP Australia webpage provides additional details and examples about what constitutes IP infringement and outlines various enforcement options, including border force actions. However, the IPFR page already covers the general approach to dealing with IP infringement, including gathering information, evaluating infringement, considering options, alternative dispute resolution, court action, and seeking professional advice. The new details do not contradict or render any specific statements in the IPFR page inaccurate or outdated. Instead, they offer more granular procedural information that complements but does not require changes to the existing IPFR guidance aimed at small business owners.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4354,
+  "completion_tokens": 145,
+  "total_tokens": 4499,
+  "processing_time_seconds": 3.3041916129999436,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.283078+00:00"
+}

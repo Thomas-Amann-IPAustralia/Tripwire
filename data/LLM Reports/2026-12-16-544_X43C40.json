@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the 'someone is using my IP' page on IP Australia primarily update general information about what constitutes IP infringement and how to respond within Australia, including procedural details like lodging a Notice of Objection with Australian Border Force. The IPFR page 'Considerations when responding to international accusations' focuses on considerations specific to overseas infringement accusations, emphasizing jurisdictional differences and the need for local legal advice. The updated source does not provide new or changed information that directly affects the accuracy or currency of the IPFR page's content about international infringement considerations. Therefore, no specific amendments to the IPFR page are required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7219,
+  "completion_tokens": 159,
+  "total_tokens": 7378,
+  "processing_time_seconds": 3.278415468999924,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.282156+00:00"
+}

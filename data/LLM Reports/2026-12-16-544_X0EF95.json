@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X0EF95",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about managing IP infringement and enforcement options, which is related to IP rights generally but does not provide any updated or conflicting information about the design registration process, certification, fees, timeframes, or legal requirements described in the IPFR page. The IPFR page focuses on registering and certifying designs, including procedural and cost details, none of which are contradicted or amended by the infringement guidance content. Therefore, no specific factual update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4394,
+  "completion_tokens": 137,
+  "total_tokens": 4531,
+  "processing_time_seconds": 2.4081959999999754,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.283136+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about what to do if someone is using your IP without permission, focusing on infringement and enforcement options. The IPFR page 'What to check before getting registered IP' is about preliminary considerations before applying for IP registration, including types of IP, basic requirements, timing, ownership, and checks. There is no specific information in the IPFR page that is contradicted or outdated by the infringement-related content added or changed in the upstream source. The change does not affect any dates, fees, legal thresholds, or procedural steps described in the IPFR page. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4109,
+  "completion_tokens": 162,
+  "total_tokens": 4271,
+  "processing_time_seconds": 2.3315656869999657,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.283009+00:00"
+}

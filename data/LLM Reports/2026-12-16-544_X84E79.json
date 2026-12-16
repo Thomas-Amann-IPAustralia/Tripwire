@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X84E79",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the IP Australia webpage content related to managing IP infringement, including general guidance on what constitutes infringement and options for enforcement. While it mentions the Notice of Objection scheme with the Australian Border Force and the requirement to lodge a Deed of Undertaking, it does not provide any new or changed specific procedural details, timeframes, or costs that would affect the detailed and specific content of the IPFR page about stopping infringing goods entering the country. The IPFR page already accurately reflects the Notice of Objection process, legal timeframes, and costs. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4887,
+  "completion_tokens": 162,
+  "total_tokens": 5049,
+  "processing_time_seconds": 3.101868176999915,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.282427+00:00"
+}

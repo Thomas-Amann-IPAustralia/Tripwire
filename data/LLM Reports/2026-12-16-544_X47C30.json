@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-16-544",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a content update to the 'Someone is using my IP' page on IP Australia's website, which provides detailed guidance on IP infringement and enforcement options. However, the IPFR page in question is a general disclaimer page that does not contain specific legal, procedural, or factual details about IP infringement or enforcement. The disclaimer page's content about the nature of the website, lack of professional advice, and liability disclaimers remains accurate and unaffected by changes to substantive IP infringement guidance on other pages. Therefore, no update to the disclaimer page is required based on this upstream change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3878,
+  "completion_tokens": 149,
+  "total_tokens": 4027,
+  "processing_time_seconds": 2.8375607819999686,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-16T13:25:23.282290+00:00"
+}
