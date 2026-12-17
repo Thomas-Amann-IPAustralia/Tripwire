@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XD77D5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content on the TTIPAB website about how to find and engage an attorney, including details on costs, considerations, and preparation for meetings. The IPFR page references the TTIPAB website as a source for finding registered attorneys but does not quote or rely on any specific details about attorney costs, qualifications, or procedures that have changed. The IPFR page's advice remains accurate and does not conflict with or require updating based on the upstream change. Therefore, no amendment to the IPFR page is necessary.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5445,
+  "completion_tokens": 139,
+  "total_tokens": 5584,
+  "processing_time_seconds": 3.287914661000059,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167530+00:00"
+}

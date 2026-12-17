@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X142D5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to the Australian Competition and Consumer Commission (ACCC) consultation hub webpage, specifically about closed consultations on topics such as mobile services, child restraint systems, e-bike safety, and water charge rules. These changes do not pertain to the Australian Copyright Council (ACC) or copyright law, nor do they affect any specific information, services, or advice described on the IPFR page about ACC's copyright-related offerings. Therefore, the IPFR page content remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2280,
+  "completion_tokens": 134,
+  "total_tokens": 2414,
+  "processing_time_seconds": 2.2177730119999524,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168476+00:00"
+}

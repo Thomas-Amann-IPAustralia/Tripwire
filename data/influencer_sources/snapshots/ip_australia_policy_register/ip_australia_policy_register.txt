@@ -9,11 +9,11 @@ x
 - 
 Policy Id: 106 A fee incentive for narrowing the scope of registrations of trade marks Status: On hold Priority: LowThe Productivity Commission's Inquiry into Australia's Intellectual Property Arrangements (“PC Review”) discussed the potential use of higher fees per trade mark class of goods and/or services to discourage overclaiming of goods and/or services.
 - 
-Policy Id: 123 Accreditation and revocation of qualified persons/approved persons under the PBR Act Status: Identified for action Priority: HighThe PBR legislation is silent on the requirements and processes for accrediting a PBR Qualified Person (QP), resulting in uncertainty.
+Policy Id: 123 Accreditation and revocation of qualified persons/approved persons under the PBR Act Status: On hold Priority: LowThe PBR legislation is silent on the requirements and processes for accrediting a PBR Qualified Person (QP), resulting in uncertainty.
 - 
 Policy Id: 45 ACIP Designs Review Recommendations 18(a), 18(c) and 18(f) (technical issues) Status: Completed Priority: MediumIn its 2015 'Review of the Designs System' in Australia, the former Advisory Council on Intellectual Property (ACIP) recommended a number of legislative amendments to address technical issues identified by stakeholders.
 - 
-Policy Id: 116 ACIP Designs Review Recommendations 18(b), 18(d), 18(e) and 18(g) (technical issues) Status: On hold Priority: LowIn its 2015 Review of the Designs System in Australia, the former Advisory Council on Intellectual Property (ACIP) recommended a number of legislative amendments to address technical issues identified by stakeholders.
+Policy Id: 116 ACIP Designs Review recommendations 18(b), 18(d), 18(e) and 18(g) (technical issues) Status: Closed Priority: No priority assignedIn its 2015 Review of the Designs System in Australia, the former Advisory Council on Intellectual Property (ACIP) recommended a number of legislative amendments to address technical issues identified by stakeholders.
 - 
 Policy Id: 101 Act change to improve refund power for Trade marks and PBR Status: Closed Priority: HighWhile the Patents Regulations 1991 and Designs Regulations 2004 permit the refund of the whole application fee or part of it on the basis of a wide range of circumstances, the Trade Marks Regulations 1995 and Plant Breeder Rights Regulations 1994 only allow a refund of fees in narrowly prescribed circumstances.
 - 

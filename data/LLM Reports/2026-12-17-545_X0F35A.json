@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X0F35A",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a webpage about how to find and engage an IP attorney, including details on costs, considerations, and preparation for meetings. The IPFR page 'Obtain advice to help manage your IP' discusses the benefits of developing an IP strategy and mentions engaging IP professionals such as attorneys as an optional step. However, the IPFR page does not include specific details about attorney fees, procedures, or how to find an attorney that would be affected by the updated content on the external webpage. The change is relevant in subject matter but does not render any specific statement in the IPFR page inaccurate or outdated.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4042,
+  "completion_tokens": 156,
+  "total_tokens": 4198,
+  "processing_time_seconds": 2.4587481529999877,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167318+00:00"
+}

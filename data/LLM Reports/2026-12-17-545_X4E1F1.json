@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the status updates of various IP policy items on the IP Australia policy register, such as the accreditation of qualified persons under the PBR Act and ACIP Designs Review recommendations. These are internal policy status updates and do not affect the factual content or guidance provided on the IPFR page about using IP that is not yours, infringement risks, or licensing. There are no changes to legal thresholds, definitions, or procedural advice that would require updating the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3164,
+  "completion_tokens": 129,
+  "total_tokens": 3293,
+  "processing_time_seconds": 2.328268256000001,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167488+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X72EB3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document indicates a change in the status of a policy related to the accreditation and revocation of Qualified Persons (QPs) under the Plant Breeder Rights (PBR) Act, moving from 'Identified for action' with high priority to 'On hold' with low priority. This reflects a policy status update rather than a change in the substantive requirements, processes, fees, or procedures for QP accreditation described in the IPFR page. The IPFR page content focuses on explaining the role, benefits, risks, costs, and procedures related to QPs, none of which are contradicted or rendered outdated by the policy status update. There is no indication of changes to fees, accreditation criteria, or procedural steps that would require updating the IPFR page. Therefore, no change to the IPFR page content is necessary based on this upstream change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2476,
+  "completion_tokens": 205,
+  "total_tokens": 2681,
+  "processing_time_seconds": 27.478050208000013,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168104+00:00"
+}

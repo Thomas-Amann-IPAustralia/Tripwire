@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X84026",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change to the external source is a notice about a cyber incident and temporary system outages related to the Attorney-General's Department, specifically affecting the Family Dispute Resolution Register and other systems. This does not affect the content of the IPFR page, which provides guidance on how to complain about IP Australia services and does not reference or rely on the Family Dispute Resolution Register or the Attorney-General's Department systems. The IPFR page content remains accurate and unaffected by this external change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1507,
+  "completion_tokens": 128,
+  "total_tokens": 1635,
+  "processing_time_seconds": 1.9962453900000128,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168164+00:00"
+}

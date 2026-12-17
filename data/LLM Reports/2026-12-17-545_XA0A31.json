@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XA0A31",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a notice about a cyber incident affecting the Attorney-General's Department's Family Dispute Resolution Register and related systems, with no changes to substantive content about dispute resolution processes or guidance. The IPFR page content focuses on the Australian Small Business and Family Enterprise Ombudsman (ASBFEO) dispute resolution services and does not reference or rely on the affected Family Dispute Resolution Register or the Attorney-General's Department's materials. Therefore, the change does not impact the accuracy or currency of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2069,
+  "completion_tokens": 136,
+  "total_tokens": 2205,
+  "processing_time_seconds": 2.0206026740002017,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168133+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X611E8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to the status updates of various IP policy items on the IP Australia policy register, specifically concerning trade marks, plant breeder rights, and designs. There is no mention or indication of changes to the patent opposition process, fees, timeframes, or procedural details that would affect the content of the IPFR page about responding to a patent opposition. The IPFR page content remains accurate and current based on the provided change document.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2469,
+  "completion_tokens": 120,
+  "total_tokens": 2589,
+  "processing_time_seconds": 1.8846757119999893,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167990+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X4B5C8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the external webpage at the Trans-Tasman IP Attorneys Board site primarily clarify and update detailed guidance on how to find and engage an IP attorney, including considerations about fees, preparation for meetings, and attorney obligations. The IPFR page already contains comprehensive and accurate information about engaging IP professionals, including similar advice on finding attorneys, expected costs, and preparation for meetings. The updated external content does not contradict or materially change any specific factual statements or figures in the IPFR page. Therefore, no amendment to the IPFR page is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 10197,
+  "completion_tokens": 147,
+  "total_tokens": 10344,
+  "processing_time_seconds": 2.51693064899996,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167285+00:00"
+}

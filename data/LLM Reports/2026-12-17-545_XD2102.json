@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XD2102",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes provide detailed guidance on how to find and engage an IP attorney, including considerations about costs, experience, and preparation for meetings. However, the IPFR page XD2102 already provides general advice about when to seek legal help, the difference between IP attorneys and lawyers, and the benefits of early consultation. The changes do not contradict or update any specific factual claims, thresholds, or procedural steps in the IPFR page. Instead, they add more granular detail that could be linked or referenced but do not require amending the existing content to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 11085,
+  "completion_tokens": 147,
+  "total_tokens": 11232,
+  "processing_time_seconds": 3.071217961000002,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167140+00:00"
+}

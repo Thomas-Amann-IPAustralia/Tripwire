@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the status updates of various IP policy items on the IP Australia policy register, such as the status of accreditation under the PBR Act changing from 'Identified for action' to 'On hold', and the status of certain ACIP Designs Review recommendations changing from 'On hold' to 'Closed'. These are administrative or procedural updates to policy development status and do not affect the fundamental definitions, descriptions, or explanations of IP types, rights, or enforcement options presented in the IPFR page. The IPFR page content remains accurate and current for its intended audience of small business owners seeking basic understanding of IP.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2537,
+  "completion_tokens": 157,
+  "total_tokens": 2694,
+  "processing_time_seconds": 2.6531087280000065,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167421+00:00"
+}

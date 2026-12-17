@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X99E90",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO IP Diagnostics webpage consist solely of the addition of the phrase 'Industry-specific adaptations' and some event information. These changes do not affect any factual statements, legal references, or procedural details in the IPFR page about the global IP office or WIPO's role. The IPFR page content remains accurate and up to date regarding WIPO's functions and the absence of a global IP office.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2007,
+  "completion_tokens": 116,
+  "total_tokens": 2123,
+  "processing_time_seconds": 2.0367991449998044,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167753+00:00"
+}

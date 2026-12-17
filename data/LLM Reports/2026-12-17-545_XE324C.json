@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XE324C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document updates the 'How to find an attorney' section on the Trans-Tasman IP Attorneys Board website, providing more detailed guidance on selecting and engaging an IP attorney, including considerations of experience, cost, and preparation for meetings. However, the IPFR page XE324C already contains comprehensive and accurate information about the roles of IP attorneys and lawyers, where to find them, and what to consider when choosing an IP professional. The new details in the change document do not contradict or render any specific statements in the IPFR page inaccurate or outdated. They provide additional practical advice that could be useful but are not essential to maintain the accuracy or currency of the existing IPFR content. Therefore, no amendment to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6580,
+  "completion_tokens": 186,
+  "total_tokens": 6766,
+  "processing_time_seconds": 3.012050154999997,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167685+00:00"
+}

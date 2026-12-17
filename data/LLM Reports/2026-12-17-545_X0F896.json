@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X0F896",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes update the information on the Trans-Tasman IP Attorney Board website about how to find and engage an IP attorney, including updated average fees for patent attorneys ($400-700 per hour) and trade marks attorneys ($1,000-2,000 total for filing and registration of a single trade mark in one or two classes). The IPFR page currently states higher average fees for patent attorneys ($500-1,000 per hour) and similar fees for trade marks attorneys ($1,000-2,000 total). Since the IPFR page provides specific fee ranges and guidance on finding attorneys from the Trans-Tasman IP Attorney Board register, these fee figures and possibly some guidance details should be updated to reflect the new authoritative source. This will ensure the IPFR page remains accurate and current for small business owners seeking cost expectations and attorney engagement advice.",
+  "suggested_changes": [
+    "Update the average fee range for patent attorneys from '$500-1,000 per hour' to '$400-700 per hour' to align with the latest data from the Trans-Tasman IP Attorney Board.",
+    "Confirm and update the description of how to find an IP attorney by referencing the current Trans-Tasman IP Attorney Board directory and the factors to consider when choosing an attorney, as detailed in the updated source.",
+    "Review and update any procedural or preparatory advice for meeting an IP attorney to reflect the latest recommendations from the Trans-Tasman IP Attorney Board webpage."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 14334,
+  "completion_tokens": 326,
+  "total_tokens": 14660,
+  "processing_time_seconds": 7.507084323999834,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.166901+00:00"
+}

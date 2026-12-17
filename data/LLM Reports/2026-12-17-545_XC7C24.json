@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to the status updates of various IP policy items on the IP Australia policy register, specifically regarding trade marks, plant breeder rights, and design system review recommendations. These changes reflect administrative status updates (e.g., 'On hold' to 'Closed') and priority adjustments but do not alter substantive legal provisions, procedural steps, or factual information about design searches or freedom to operate analyses. The IPFR page content focuses on practical guidance for checking products against existing designs, including how to conduct searches and interpret results, without referencing the specific policy statuses or legislative amendments mentioned. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2371,
+  "completion_tokens": 166,
+  "total_tokens": 2537,
+  "processing_time_seconds": 2.641553122000005,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168357+00:00"
+}

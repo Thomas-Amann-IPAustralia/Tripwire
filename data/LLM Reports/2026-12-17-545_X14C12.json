@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X14C12",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Attorney-General's Department 'Your Guide to Dispute Resolution' page relate to a temporary cyber incident notice and do not affect the substantive content about ADR processes. The WIPO IP Diagnostics page changes add a mention of 'Industry-specific adaptations' but do not impact the content or guidance on ADR or dispute resolution relevant to this IPFR page. None of the changes affect the accuracy or currency of the IPFR page's detailed explanations of ADR types, benefits, risks, or procedural advice.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3226,
+  "completion_tokens": 133,
+  "total_tokens": 3359,
+  "processing_time_seconds": 1.8877554410000812,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167582+00:00"
+}

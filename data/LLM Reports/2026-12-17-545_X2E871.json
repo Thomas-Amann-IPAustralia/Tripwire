@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes to the WIPO IP Diagnostics webpage only add a new phrase 'Industry-specific adaptations' and mention an event launch in 2021. These changes do not affect any specific information, procedures, costs, or guidance related to the WIPO Arbitration and Mediation Center or international arbitration and mediation services described in the IPFR page. The IPFR page content remains accurate and current with respect to the WIPO ADR services.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3441,
+  "completion_tokens": 118,
+  "total_tokens": 3559,
+  "processing_time_seconds": 2.3043086010000025,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167782+00:00"
+}

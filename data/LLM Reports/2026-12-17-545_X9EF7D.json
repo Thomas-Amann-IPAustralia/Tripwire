@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document reflects updates to the status and priority of various IP policy items on the IP Australia policy register, including changes from 'On hold' to 'Closed' or 'No priority assigned' for some items. These changes relate to internal policy development and administrative statuses rather than substantive amendments to the IP legislation or procedural rules described in the IPFR page. The IPFR page content focuses on explaining the framework of IP laws, the relevant Acts, and general guidance for users, without detailing specific policy statuses or fee refund rules. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2781,
+  "completion_tokens": 157,
+  "total_tokens": 2938,
+  "processing_time_seconds": 3.4679790809998394,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168234+00:00"
+}

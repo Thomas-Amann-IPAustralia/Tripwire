@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X976CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO IP Diagnostics webpage only add a mention of 'Industry-specific adaptations' and some event information. These updates do not affect the content or accuracy of the IPFR page about the WIPO Clause Generator for IP dispute resolution clauses. The IPFR page focuses on contract clauses and dispute resolution options, while the changes relate to a different WIPO tool (IP Diagnostics) and do not impact the guidance or details provided in the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3005,
+  "completion_tokens": 125,
+  "total_tokens": 3130,
+  "processing_time_seconds": 2.28154504500003,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167724+00:00"
+}

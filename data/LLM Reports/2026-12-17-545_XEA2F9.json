@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "XEA2F9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document relates to the addition of 'Industry-specific adaptations' in the WIPO IP Diagnostics webpage, which is unrelated to the content of the IPFR page about the WIPO Good Offices Program. The IPFR page focuses on alternative dispute resolution services offered by WIPO, specifically the Good Offices Program and related ADR procedures. There is no mention or discussion of WIPO IP Diagnostics or industry-specific adaptations in the IPFR page content. Therefore, the change does not affect the accuracy or currency of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2093,
+  "completion_tokens": 137,
+  "total_tokens": 2230,
+  "processing_time_seconds": 2.6986841789998834,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168389+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The ACCC consultation hub page update reflects changes to the status of various consultations, all of which are unrelated to intellectual property enforcement or public interest risks related to IP infringement. The IPFR page content focuses on reporting IP crime, counterfeit goods, consumer harm, and scams, with references to ACCC for consumer harm reporting. The ACCC consultation changes do not affect any specific statements, procedures, or references in the IPFR page. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2426,
+  "completion_tokens": 131,
+  "total_tokens": 2557,
+  "processing_time_seconds": 2.3535587769999893,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168447+00:00"
+}

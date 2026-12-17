@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X5B5CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change to the Attorney-General's Department webpage 'Your Guide to Dispute Resolution' is a temporary notice about a cyber incident and system downtime, not a substantive update to the content about dispute resolution processes. The IPFR page content about mediation and dispute resolution remains accurate and unaffected by this operational notice. There is no change to legal information, procedures, or guidance that would require updating the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3135,
+  "completion_tokens": 114,
+  "total_tokens": 3249,
+  "processing_time_seconds": 2.191416261999848,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168075+00:00"
+}

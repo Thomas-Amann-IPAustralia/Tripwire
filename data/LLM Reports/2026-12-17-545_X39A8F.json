@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to the status updates of various policy items in the IP Australia policy register, specifically regarding accreditation of qualified persons under the PBR Act, ACIP Designs Review recommendations, and refund powers for trade marks and PBR. These are administrative or procedural policy status updates and do not affect the substantive content of the IPFR page, which provides general guidance on what to check before getting registered IP. There are no changes to legal requirements, timeframes, fees, or procedural steps described in the IPFR page that would require updating based on these policy status changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3465,
+  "completion_tokens": 146,
+  "total_tokens": 3611,
+  "processing_time_seconds": 3.9610752070000217,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167351+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X3B183",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes provide detailed, updated information about how to find and engage a trade marks or patent attorney, including specific average fee ranges ($400-700 per hour for patent attorneys and $1,000-2,000 total for trade marks attorneys to file and register a single trade mark in one or two classes), considerations when choosing an attorney, and preparation tips for meetings. The current IPFR page mentions that costs vary and that some professionals charge fixed fees or hourly rates but does not provide any specific cost ranges or detailed guidance on selecting or preparing to engage an attorney. Including this updated, concrete cost information and practical advice would improve the accuracy and usefulness of the IPFR page for small business owners seeking to understand what to expect from a lawyer or attorney. Therefore, the IPFR page requires amendment to incorporate these specific cost figures and guidance.",
+  "suggested_changes": [
+    "Add information about typical attorney fees, including that patent attorneys charge approximately $400-700 per hour and trade marks attorneys charge around $1,000-2,000 total to file and register a single trade mark in one or two classes.",
+    "Include guidance on factors to consider when choosing an attorney, such as areas of expertise, experience, cost and fee structure, communication, and professional indemnity insurance.",
+    "Add advice on how to prepare for a meeting with an attorney, including preparing an explanation of your business, commercialization plans, market, competitors, licensing intentions, and detailed information about your invention or brand if applicable.",
+    "Mention that some attorneys offer free consultations to assess services and provide cost estimates, and that you should ask about this before agreeing to meet."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 13355,
+  "completion_tokens": 360,
+  "total_tokens": 13715,
+  "processing_time_seconds": 6.3096253129999695,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.167199+00:00"
+}

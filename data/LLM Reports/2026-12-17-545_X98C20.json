@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-17-545",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change document indicates that the Attorney-General's Department webpage 'Your Guide to Dispute Resolution' is currently offline due to a cyber incident and security measures. This does not affect the content or accuracy of the IPFR page, which provides a general overview of IP Australia and other government services. There is no specific information in the IPFR page that references or depends on the current availability or content of the dispute resolution guide. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1708,
+  "completion_tokens": 129,
+  "total_tokens": 1837,
+  "processing_time_seconds": 2.540531764999969,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-17T08:27:48.168191+00:00"
+}
