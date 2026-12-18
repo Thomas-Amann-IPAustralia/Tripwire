@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily consist of administrative updates to official notices, such as office closure dates, surrender of design registrations, and consolidation of guidance on revocation of trade mark acceptance and registration in the IP Australia manual. These changes do not affect the fundamental explanations or practical guidance on infringement, trade mark registration, or enforcement as presented in the IPFR page. There are no updates to legal thresholds, definitions, or procedural steps that would require amending the IPFR content. The IPFR page remains accurate and current for its intended audience.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5578,
+  "completion_tokens": 139,
+  "total_tokens": 5717,
+  "processing_time_seconds": 3.492177139999967,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.192879+00:00"
+}

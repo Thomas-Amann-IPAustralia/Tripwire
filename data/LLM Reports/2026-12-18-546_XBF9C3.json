@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XBF9C3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The first change relates to amendments to the High Court Rules 2004, primarily concerning procedural rules, fees, filing recesses, and publication of court decisions. These procedural amendments do not affect the substantive content about enforcing a 'filed' patent in Australia as described on the IPFR page. The second change involves updates to the IP Australia patent manual reflecting recent High Court decisions on pharmaceutical substances and classification principles. While these updates are significant for patent examination and classification, they do not alter the fundamental explanation on the IPFR page about the enforceability of a 'filed' patent versus a granted patent, the rights arising from grant, or the general patent application process. There is no indication that the legal status or enforcement rights of a filed patent have changed. Therefore, the IPFR page content remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3359,
+  "completion_tokens": 200,
+  "total_tokens": 3559,
+  "processing_time_seconds": 3.673346964000075,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196532+00:00"
+}

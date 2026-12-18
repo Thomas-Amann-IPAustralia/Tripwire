@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X39AC5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes are to the IP Australia design manual pages, which are related to design registration processes and applicant names. The IPFR page concerns revocation of trade mark registrations, which is a distinct subject area. The changes do not mention any amendments to trade mark revocation procedures, timelines, costs, or legal thresholds. The relevance scores are low and the changes are indirect and unrelated to trade mark revocation. Therefore, the IPFR page content remains accurate and no update is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3814,
+  "completion_tokens": 129,
+  "total_tokens": 3943,
+  "processing_time_seconds": 2.476371790999906,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194985+00:00"
+}

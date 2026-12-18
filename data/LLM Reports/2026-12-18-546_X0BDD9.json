@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X0BDD9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change document consists of administrative updates and notices about office closure dates, publication dates for trade mark signs under Article 6ter of the Paris Convention, and design registration surrenders. None of these updates affect the substantive content of the IPFR page, which explains the concept of worldwide IP rights and international filing systems. There are no changes to the legal principles, procedural timeframes, or membership of international systems mentioned on the IPFR page. Therefore, the page content remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2278,
+  "completion_tokens": 136,
+  "total_tokens": 2414,
+  "processing_time_seconds": 2.6018131320001885,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195811+00:00"
+}

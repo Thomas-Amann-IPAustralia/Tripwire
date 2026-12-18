@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X96F16",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page primarily update dates and procedural notices about design registration surrenders and office closures, which do not affect the substantive content about design infringement on the IPFR page. The design manual updates mention minor wording clarifications and updates to application and applicant name guidance, but do not indicate any changes to the legal principles or definitions of design infringement, scope of protection, or infringement criteria as described in the IPFR page. Therefore, the IPFR page content remains accurate and current with respect to design infringement.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4385,
+  "completion_tokens": 140,
+  "total_tokens": 4525,
+  "processing_time_seconds": 2.813541081999915,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193198+00:00"
+}

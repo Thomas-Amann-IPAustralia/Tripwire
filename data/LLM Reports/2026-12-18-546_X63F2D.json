@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X63F2D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes from the IP Australia official notices page primarily update dates of notices and surrender requests for specific design registrations, which do not affect the general procedural or substantive content of the IPFR page about requesting design certification. The changes to the design manual reflect updates and clarifications to various sections but do not specifically address or alter the process, fees, timelines, or legal implications of requesting examination to certify a registered design as described in the IPFR page. There are no changes to fees, timeframes, or procedural steps that would require updating the IPFR content. Therefore, the IPFR page remains accurate and current.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6040,
+  "completion_tokens": 155,
+  "total_tokens": 6195,
+  "processing_time_seconds": 3.0148603690000755,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.192677+00:00"
+}

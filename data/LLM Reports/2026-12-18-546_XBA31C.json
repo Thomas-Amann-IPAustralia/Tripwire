@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XBA31C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns amendments to the High Court Rules 2004, including procedural rules, filing recess periods, access to documents, publication of judgments, and fees related to High Court proceedings. The IPFR page focuses on arbitration as an alternative dispute resolution method for IP disputes, describing its nature, benefits, risks, costs, and procedural considerations. There is no specific mention or detailed discussion of High Court Rules or procedures in the IPFR page content. The changes to High Court Rules do not directly affect the accuracy or currency of the arbitration-related information presented. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4063,
+  "completion_tokens": 160,
+  "total_tokens": 4223,
+  "processing_time_seconds": 3.0900075020001623,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196886+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X976CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily relate to updates on IP Australia official notices and detailed procedural guidance on domain name dispute resolution under the UDRP at WIPO. The IPFR page focuses on the WIPO Clause Generator tool for drafting contract clauses to handle IP disputes via ADR, including mediation and arbitration, but does not cover domain name disputes or UDRP procedures specifically. The changes do not affect any specific factual content, dates, procedures, or legal references in the IPFR page about the Clause Generator or its use. Therefore, no update to the IPFR page is required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5508,
+  "completion_tokens": 151,
+  "total_tokens": 5659,
+  "processing_time_seconds": 5.069082825999999,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194362+00:00"
+}

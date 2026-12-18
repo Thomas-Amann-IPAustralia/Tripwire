@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XD7FA7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate primarily to High Court procedural rules, fees, and publication practices, as well as updates to the Trade Marks Manual of Practice and Procedure and the Designs Manual. None of these changes directly affect the specific procedural details, timeframes, fees, or outcomes described in the IPFR page about opposing trade mark registrations with IP Australia. The IPFR page content remains accurate and current for its intended audience, and no specific statutory references, fees, or time periods mentioned in the page have been altered by the upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8645,
+  "completion_tokens": 137,
+  "total_tokens": 8782,
+  "processing_time_seconds": 3.0995859410001003,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193493+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia official notices page primarily update dates and administrative details about office closures and design registration surrenders, which do not affect the content or advice given in the IPFR page about enforcing IP overseas. The changes to the WIPO domain name dispute resolution page add more detailed procedural guidance and references related to UDRP complaints, but the IPFR page does not specifically discuss domain name disputes or the UDRP process in detail. Therefore, these changes do not impact the accuracy or currency of the IPFR page content, which provides a general overview of considerations before enforcing IP overseas.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3751,
+  "completion_tokens": 153,
+  "total_tokens": 3904,
+  "processing_time_seconds": 2.763481054999943,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194038+00:00"
+}

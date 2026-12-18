@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XD77D5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Trade Marks Manual and Design Manual primarily involve updates to classification procedures, formatting, and minor clarifications or additions of guidance. There is no indication of changes to fundamental legal thresholds, procedural steps, or specific statutory references that would affect the advice or checklist provided in the IPFR page about responding to AI-generated IP infringement allegations. The IPFR page focuses on practical advice for SMEs about assessing and responding to allegations, emphasizing the need for proper substantiation and legal advice, which remains accurate despite the upstream manual updates.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4876,
+  "completion_tokens": 138,
+  "total_tokens": 5014,
+  "processing_time_seconds": 2.4371359700000994,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195977+00:00"
+}

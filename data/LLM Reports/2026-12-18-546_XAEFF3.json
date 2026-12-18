@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XAEFF3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the IPAustralia patent manual concerning pharmaceutical substances and related classification principles, including references to recent court decisions and clarifications. However, the IPFR page on patent infringement provides a general overview of patent infringement concepts, examples, and exceptions without specific details on pharmaceutical patent terms, classification, or recent case law. The changes do not affect the accuracy or currency of the IPFR page's content, which remains broadly applicable and correct.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2714,
+  "completion_tokens": 125,
+  "total_tokens": 2839,
+  "processing_time_seconds": 2.3217969110000922,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196797+00:00"
+}

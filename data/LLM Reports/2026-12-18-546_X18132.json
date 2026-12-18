@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X18132",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate primarily to procedural updates, fee corrections, and online service guidance for PBR applicants and qualified persons, including updates to forms and portal workflows. There is no indication that these changes affect the legal process, court proceedings, or dispute resolution content described in the IPFR page. The IPFR page focuses on court proceedings, legal risks, outcomes, and costs related to PBR disputes, none of which are contradicted or outdated by the procedural and administrative updates in the upstream change documents.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3933,
+  "completion_tokens": 133,
+  "total_tokens": 4066,
+  "processing_time_seconds": 2.3632324740000286,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195459+00:00"
+}

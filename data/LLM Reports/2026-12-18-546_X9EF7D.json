@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X9EF7D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updates in the Plant Breeder's Rights (PBR) Manual of Practice and Procedure, including corrections to fees, updates to application forms and workflows, and new guidance content for the QP Portal. However, the IPFR page 'Familiarise yourself with IP laws' provides a high-level overview of IP legislation and does not include specific procedural details, fees, or application processes for PBR. Therefore, these detailed procedural updates do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3825,
+  "completion_tokens": 137,
+  "total_tokens": 3962,
+  "processing_time_seconds": 2.9410291030000053,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195366+00:00"
+}

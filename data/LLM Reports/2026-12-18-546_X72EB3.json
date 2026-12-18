@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X72EB3",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes indicate an update to the 'Qualified Person' section (4.2.4) of the PBR manual, specifically reflecting new Part 1 Forms and related workflows. Additionally, there is a correction to the triennial accreditation fee in section 8.2 'How to Become a QP'. The IPFR page currently states the accreditation fee as $350, renewable every three years, and mentions the accreditation process and forms. Since the official source has updated the fee and the forms/workflows, the IPFR page's fee information and procedural descriptions are likely outdated and should be updated to maintain accuracy and currency for small business users relying on this guidance.",
+  "suggested_changes": [
+    "Update the accreditation fee from '$350, renewable every three years' to the corrected triennial accreditation fee as per the latest PBR manual section 8.2.",
+    "Revise the description of the accreditation process to reflect the new Part 1 Forms and related workflows as indicated in the updated PBR manual section 4.2.4.",
+    "Verify and update any references or links to the Qualified Persons Directory and accreditation training materials to align with the new workflows and forms."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3499,
+  "completion_tokens": 272,
+  "total_tokens": 3771,
+  "processing_time_seconds": 4.362819183000056,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195179+00:00"
+}

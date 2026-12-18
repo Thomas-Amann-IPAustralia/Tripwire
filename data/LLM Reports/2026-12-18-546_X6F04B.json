@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X6F04B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to additional guidance and resources provided by WIPO regarding the Uniform Domain-Name Dispute-Resolution Policy (UDRP), including references to supplemental rules, panel views, and consolidation worksheets. However, the IPFR page specifically addresses the .au Dispute Resolution Policy (auDRP) administered by auDA, which is a distinct process for .au domain names. The change does not update or alter any specific procedural details, fees, timeframes, or criteria related to the auDRP described in the IPFR page. Therefore, the IPFR page content remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2659,
+  "completion_tokens": 161,
+  "total_tokens": 2820,
+  "processing_time_seconds": 2.553163165000001,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194541+00:00"
+}

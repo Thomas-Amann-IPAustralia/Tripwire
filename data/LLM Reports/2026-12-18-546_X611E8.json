@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X611E8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes primarily concern amendments to the High Court Rules 2004, including procedural rules, fees, filing recesses, and publication of judgments, which do not directly affect the patent opposition process as described in the IPFR page. The changes to the patent manual relate to pharmaceutical substance definitions and classification updates, which do not impact the procedural or substantive content of responding to a patent opposition. Similarly, changes to the trademark manual concern classification and revocation procedures unrelated to patent oppositions. There are no updates to timeframes, fees, procedural steps, or legal thresholds specific to patent oppositions in the provided changes. Therefore, the IPFR page content remains accurate and current.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8695,
+  "completion_tokens": 167,
+  "total_tokens": 8862,
+  "processing_time_seconds": 11.559508488000006,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193852+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X0E307",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily relate to administrative updates on IP Australia official notices, including dates of office closures, surrender of design registrations, and consolidation of guidance on revocation of trade mark acceptance and registration. Additionally, there are updates to the Trade Marks Manual concerning classification procedures and revocation chapters. None of these changes affect the substantive content of the IPFR page on addressing overseas infringement, which focuses on the territorial nature of IP rights, challenges of enforcement overseas, and practical advice for businesses. There are no changes to the legal principles, procedures, or enforcement options described in the IPFR page that would require updating.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5183,
+  "completion_tokens": 154,
+  "total_tokens": 5337,
+  "processing_time_seconds": 2.586887420000039,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193069+00:00"
+}

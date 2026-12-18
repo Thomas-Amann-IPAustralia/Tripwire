@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XC6CD2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the High Court Rules 2004 primarily concern procedural rules for the High Court, including the introduction of a Summer Filing Recess, amendments to document filing and publication rules, and fee schedules. These changes do not directly affect the opposition process for trade marks before IP Australia as described in the IPFR page. The changes to the IP Australia Trade Marks Manual relate to classification procedures and internal manual updates, which do not impact the opposition process content or timelines described in the IPFR page. There is no indication that the opposition period, fees, procedural steps, or outcomes described in the IPFR page have changed as a result of these upstream amendments.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8640,
+  "completion_tokens": 164,
+  "total_tokens": 8804,
+  "processing_time_seconds": 3.516228356000056,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193401+00:00"
+}

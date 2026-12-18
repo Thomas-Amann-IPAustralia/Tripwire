@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XE69D4",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The changes to the WIPO domain name dispute resolution webpage include the addition of references to the latest WIPO Overview 3.1, the Legal Index of WIPO UDRP Panel Decisions, file size and format specifications for complaints, and the WIPO UDRP consolidation worksheet for multiple domain name complaints. These are substantive updates that enhance the guidance on how to proceed with UDRP complaints and consolidate multiple complaints, which are directly relevant to the IPFR page content that advises users on filing complaints and consolidating multiple domain names. The IPFR page currently references WIPO Overview 3.0 and provides some guidance on consolidation but does not mention these updated resources or the latest version. Incorporating these updates will improve accuracy and currency for small business owners relying on the IPFR page for domain name dispute guidance.",
+  "suggested_changes": [
+    "Update references from 'WIPO Overview 3.0' to 'WIPO Overview 3.1' to reflect the latest consensus views of UDRP panelists.",
+    "Add mention of the Legal Index of WIPO UDRP Panel Decisions as a resource for researching case law.",
+    "Include information about file size and format specifications for complaints as set out in the WIPO Supplemental Rules.",
+    "Add guidance on the WIPO UDRP consolidation worksheet for complaints involving multiple domain names, referencing WIPO Overview 3.1 section 4.11."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6165,
+  "completion_tokens": 315,
+  "total_tokens": 6480,
+  "processing_time_seconds": 4.626864750000095,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194260+00:00"
+}

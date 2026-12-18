@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XAF382",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Trade Marks Manual and Plant Breeders' Rights Manual primarily concern procedural updates, formatting changes, new guidance pages, fee corrections, and internal manual restructuring. There are no specific amendments to the definitions, legal thresholds, or descriptions of infringement that would affect the accuracy or currency of the IPFR page content on 'What is IP infringement?'. The IPFR page provides a general overview suitable for small business owners and does not include detailed procedural or fee information that has changed. Therefore, no update to the IPFR page is required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4379,
+  "completion_tokens": 147,
+  "total_tokens": 4526,
+  "processing_time_seconds": 2.834386959999847,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195638+00:00"
+}

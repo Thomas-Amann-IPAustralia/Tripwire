@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X0EF95",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily consist of updates to official notices about office closure dates, surrender of specific design registrations, and minor updates or clarifications in the IP Australia design manual pages. None of these changes provide new or amended information that directly affects the factual content of the IPFR page on registering design rights, such as fees, timeframes, legal requirements, or procedural steps. The IPFR page content remains accurate and current based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5955,
+  "completion_tokens": 122,
+  "total_tokens": 6077,
+  "processing_time_seconds": 2.4619872110000642,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.192547+00:00"
+}

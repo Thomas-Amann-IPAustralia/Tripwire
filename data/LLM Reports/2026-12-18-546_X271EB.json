@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X271EB",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes pertain to updates and clarifications in the IP Australia design manual, including application registration processes and applicant name categories. These changes are related to design registrations and do not directly affect the content of the IPFR page about removal of trade marks for non-use. The IPFR page focuses on trade mark removal procedures, timelines, and risks, which are not impacted by the design manual updates. Therefore, no amendments to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3957,
+  "completion_tokens": 124,
+  "total_tokens": 4081,
+  "processing_time_seconds": 2.4645762229999946,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195073+00:00"
+}

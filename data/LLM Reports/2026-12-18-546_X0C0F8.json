@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X0C0F8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns amendments to the High Court Rules 2004, including procedural rules such as the introduction of a Summer Filing Recess, changes to document formatting requirements, access to court records, publication of reasons for judgment, and fee schedules. The IPFR page discusses options for challenging IP Australia examination decisions, including appeals to the Federal Court and other tribunals, but does not provide specific procedural details about High Court rules or fees. The changes do not affect the accuracy of the IPFR page's content regarding appeal pathways or procedural options for disagreeing with IP Australia's decisions. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2600,
+  "completion_tokens": 160,
+  "total_tokens": 2760,
+  "processing_time_seconds": 3.287978010000188,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196355+00:00"
+}

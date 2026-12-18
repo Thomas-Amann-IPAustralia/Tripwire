@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XC4891",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate primarily to procedural updates in the PBR manual, including corrections to accreditation fees, updates to online services, form workflows, and portal guidance. There is a deletion of a statement about reciprocity of essentially derived varieties under the 1991 UPOV Convention, but this does not directly affect the infringement definitions or examples given in the IPFR page. The IPFR page focuses on explaining what constitutes PBR infringement, including the types of protected material and activities that infringe rights, which remain accurate and unchanged by these procedural and administrative updates. There are no changes to statutory definitions, infringement criteria, or legal thresholds that would require updating the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4081,
+  "completion_tokens": 168,
+  "total_tokens": 4249,
+  "processing_time_seconds": 3.105256959000144,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195549+00:00"
+}

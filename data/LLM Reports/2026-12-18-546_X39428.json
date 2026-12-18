@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X39428",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the IP Australia's Trade Marks Manual of Practice and Procedure, specifically classification procedures, wording of specifications, and revocation processes. The IPFR page 'How to avoid infringing others' intellectual property' provides general guidance on avoiding IP infringement for small businesses and does not contain specific procedural details, classification rules, or references to the Trade Marks Manual. Therefore, the changes to the manual do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2906,
+  "completion_tokens": 129,
+  "total_tokens": 3035,
+  "processing_time_seconds": 2.6615181549998397,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196172+00:00"
+}

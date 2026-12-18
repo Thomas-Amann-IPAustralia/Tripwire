@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes primarily involve updates to official notices such as office closure dates, surrender of design registrations, and minor updates to manuals related to designs and plant breeders' rights (PBRs). These updates do not affect the fundamental guidance provided in the IPFR page about what to check before getting registered IP. The IPFR page content focuses on general advice for small business owners about IP types, timing, ownership, and preliminary checks, none of which are contradicted or require updating based on the upstream changes. There are no changes to statutory requirements, timeframes, or definitions that would necessitate amendments to the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6350,
+  "completion_tokens": 157,
+  "total_tokens": 6507,
+  "processing_time_seconds": 3.5221647250000387,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.192781+00:00"
+}

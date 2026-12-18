@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X80188",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, wording of specifications, and consolidation of revocation-related content. The IPFR page 'Infringement 101' provides a general overview of IP infringement aimed at small businesses and creators, focusing on understanding infringement concepts rather than detailed procedural or classification rules. There are no specific references to classification procedures, wording of specifications, or revocation processes in the IPFR page content that would be rendered inaccurate or outdated by these manual updates. Therefore, the changes do not affect the accuracy or currency of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3489,
+  "completion_tokens": 156,
+  "total_tokens": 3645,
+  "processing_time_seconds": 2.7155529789999946,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.196066+00:00"
+}

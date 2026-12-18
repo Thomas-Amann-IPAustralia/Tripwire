@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate primarily to updates on WIPO's domain name dispute resolution webpage, including additional references to UDRP rules, supplemental rules, and consolidation worksheets, as well as minor date corrections and administrative updates on IP Australia notices. The IPFR page focuses on general international arbitration and mediation services offered by WIPO, with no specific mention of domain name dispute resolution procedures or UDRP details. There are no specific factual inaccuracies or outdated information in the IPFR page content that are impacted by these changes. Therefore, no amendments are required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5944,
+  "completion_tokens": 146,
+  "total_tokens": 6090,
+  "processing_time_seconds": 2.5751738300000397,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194454+00:00"
+}

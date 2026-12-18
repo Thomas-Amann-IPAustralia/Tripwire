@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X99E90",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The changes relate to updates on IP Australia official notices and detailed procedural guidance on WIPO domain name dispute resolution (UDRP) processes. The IPFR page 'Is there a global IP office?' provides a high-level overview of the global IP system, focusing on the role of national IP offices and WIPO as an international coordinating body. None of the changes affect the accuracy or currency of the page's content, which does not include procedural details, specific dates, or references to domain name dispute resolution. Therefore, no amendments to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4113,
+  "completion_tokens": 145,
+  "total_tokens": 4258,
+  "processing_time_seconds": 2.693050294999921,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194630+00:00"
+}

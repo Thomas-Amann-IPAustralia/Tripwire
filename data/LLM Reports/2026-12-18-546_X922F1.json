@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X922F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily relate to amendments to the High Court Rules 2004, including procedural rules, fees, filing recesses, and publication of judgments, which do not directly impact the specific procedural details, timeframes, costs, or substantive grounds for opposing a patent as described in the IPFR page. The changes to the patent manual and trademark manual are either minor updates, formatting changes, or relate to other IP areas (pharmaceutical substance definitions, trademark classification) that do not affect the patent opposition process described. There is no indication that the 3-month opposition window, fees, evidence stages, or outcomes described in the IPFR page have changed. Therefore, the IPFR page content remains accurate and current.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 10336,
+  "completion_tokens": 176,
+  "total_tokens": 10512,
+  "processing_time_seconds": 3.0494398820000015,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193942+00:00"
+}

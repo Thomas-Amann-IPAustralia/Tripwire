@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "XE324C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Plant Breeder's Rights (PBR) manual, specifically about Qualified Persons (QPs), including updates to forms, workflows, portal guidance, fees, and procedural details. The IPFR page XE324C includes a general description of QPs for PBR, their role, qualifications, and what they do, but does not provide detailed procedural or fee information. The changes do not affect the accuracy of the IPFR page's high-level content about QPs or their role. Therefore, no update to the IPFR page is required based on the provided upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4954,
+  "completion_tokens": 155,
+  "total_tokens": 5109,
+  "processing_time_seconds": 3.2517626890000884,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195274+00:00"
+}

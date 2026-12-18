@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X7E272",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate primarily to amendments to the High Court Rules 2004, including procedural rules about filing, publication of reasons, and introduction of a Summer Filing Recess, as well as updates to the Trade Marks Manual of Practice and Procedure concerning classification and revocation procedures. The IPFR page 'What happens in an IP Australia hearing?' focuses on the administrative hearing process at IP Australia for IP disputes, including steps like filing oppositions, requesting hearings, and outcomes. None of the changes directly affect the procedural steps, timelines, or substantive content described in the IPFR page. The High Court procedural amendments do not impact IP Australia hearings, which are administrative and not High Court proceedings. The Trade Marks Manual updates concern classification and revocation, which do not alter the hearing process description. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7522,
+  "completion_tokens": 202,
+  "total_tokens": 7724,
+  "processing_time_seconds": 3.7635517810000465,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.193758+00:00"
+}

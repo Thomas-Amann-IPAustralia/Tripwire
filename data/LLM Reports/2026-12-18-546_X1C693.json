@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X1C693",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a routine update of official notices from IP Australia, including office closure dates and administrative updates about design registrations and trade mark notices. There is no change to the substantive content regarding the territorial scope of Australian IP rights or the process for obtaining protection overseas. The IPFR page content about Australian IP protection applying only within Australia and the option to apply in other countries or use international filing systems remains accurate and unaffected.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2015,
+  "completion_tokens": 117,
+  "total_tokens": 2132,
+  "processing_time_seconds": 3.9274328000001333,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.195724+00:00"
+}

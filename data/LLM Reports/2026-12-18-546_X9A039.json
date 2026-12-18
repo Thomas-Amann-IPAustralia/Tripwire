@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updates and clarifications in the design registration manual, including application processes, applicant names, and prior publication exceptions. However, the IPFR page is specifically about registering trade marks, not designs. The changes do not affect any specific information, fees, timeframes, or procedural steps related to trade mark registration presented in the IPFR page. Therefore, no update to the trade mark registration content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3641,
+  "completion_tokens": 117,
+  "total_tokens": 3758,
+  "processing_time_seconds": 2.1896469569999226,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194896+00:00"
+}

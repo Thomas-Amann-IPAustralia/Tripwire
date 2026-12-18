@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-18-546",
+  "ipfr_page_id": "X61162",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates and clarifications on the IP Australia design manual, including application processes and applicant names, with some references to hearing decisions. However, the IPFR page concerns trade mark usage and brand consistency, focusing on practical guidance for trade mark owners rather than procedural or design registration details. There is no specific information in the IPFR page that conflicts with or is outdated due to the changes in the design manual. The changes do not affect the accuracy or currency of the trade mark usage advice provided.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2468,
+  "completion_tokens": 135,
+  "total_tokens": 2603,
+  "processing_time_seconds": 2.421853079000016,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-18T08:05:08.194808+00:00"
+}
