@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "XFF7CD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds detailed information about Australia's international IP cooperation, including WIPO treaties, the Single Economic Market arrangement with New Zealand, and Australia's participation in the TRIPS Agreement. However, the IPFR page 'Free IP tools you can use' focuses on listing free IP search and monitoring tools for users, without discussing international treaties, trade agreements, or regulatory frameworks. There is no specific information in the IPFR page that is factually incorrect or outdated due to these changes. Therefore, no amendment to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2093,
+  "completion_tokens": 141,
+  "total_tokens": 2234,
+  "processing_time_seconds": 1.9408908450000126,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.858099+00:00"
+}

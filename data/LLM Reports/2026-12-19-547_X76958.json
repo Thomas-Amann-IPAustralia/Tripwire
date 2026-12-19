@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds detail about Australia's international IP cooperation, including the Single Economic Market arrangement with New Zealand and Australia's participation in the TRIPS Agreement under the WTO. However, the IPFR page already broadly covers the need to consider international treaties and FTAs when enforcing IP overseas, without specifying these agreements. The added details do not contradict or update any specific facts or instructions in the IPFR page, which remains accurate and appropriate for its small business audience. Therefore, no specific amendment to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2846,
+  "completion_tokens": 137,
+  "total_tokens": 2983,
+  "processing_time_seconds": 2.1044386990000703,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.858009+00:00"
+}

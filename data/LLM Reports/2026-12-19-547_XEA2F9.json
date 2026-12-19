@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "XEA2F9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change document pertains to updates on Australia's international cooperation in IP, including details about treaties, free trade agreements, and bilateral arrangements such as the Single Economic Market with New Zealand. It also mentions Australia's participation in the TRIPS Agreement. However, the IPFR page focuses specifically on the WIPO Good Offices Program and its alternative dispute resolution services. The changes do not affect any specific factual information, procedural details, or descriptions about the WIPO Good Offices Program or the WIPO Arbitration and Mediation Center presented in the IPFR page. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2661,
+  "completion_tokens": 153,
+  "total_tokens": 2814,
+  "processing_time_seconds": 2.5593724660000134,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.854975+00:00"
+}

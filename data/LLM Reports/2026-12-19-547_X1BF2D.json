@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X1BF2D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the IP Australia international cooperation webpage with additional details about Australia's involvement in international IP treaties, free trade agreements, and the trans-Tasman patent attorney regime. However, the IPFR page 'Using mediation to resolve IP disputes' focuses on explaining mediation as an alternative dispute resolution method for IP conflicts and does not contain specific information about international cooperation, treaties, or trade agreements. There is no direct impact on the accuracy or currency of the mediation content from the changes to the international cooperation page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3169,
+  "completion_tokens": 134,
+  "total_tokens": 3303,
+  "processing_time_seconds": 2.0075159120000308,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.857292+00:00"
+}

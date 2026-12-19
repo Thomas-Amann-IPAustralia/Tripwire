@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia international cooperation webpage primarily add or clarify information about Australia's participation in WIPO treaties, free trade agreements, the Single Economic Market arrangement with New Zealand, and the TRIPS Agreement. These changes relate to international IP cooperation and treaty participation but do not directly affect the specific content of the IPFR page on accessing international arbitration and mediation services via the WIPO Center. The IPFR page focuses on ADR processes, benefits, risks, procedures, and practical guidance for users, none of which are contradicted or outdated by the updated information about Australia's international IP treaty commitments or trade negotiations. Therefore, no specific factual update or correction to the IPFR page content is required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4739,
+  "completion_tokens": 175,
+  "total_tokens": 4914,
+  "processing_time_seconds": 2.8115129789999855,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.854867+00:00"
+}

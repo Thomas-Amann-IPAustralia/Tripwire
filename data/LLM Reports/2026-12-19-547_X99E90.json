@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X99E90",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia international cooperation webpage add details about Australia's participation in WIPO treaties, free trade agreements, the Single Economic Market with New Zealand, and the TRIPS Agreement. However, the IPFR page content already accurately describes WIPO's role as an international treaty administrator and clarifies that national IP offices retain control over granting and enforcing IP rights. The added details about Australia's bilateral and multilateral arrangements do not contradict or update any specific factual claims or figures in the IPFR page. Therefore, no amendment is required to maintain accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3508,
+  "completion_tokens": 150,
+  "total_tokens": 3658,
+  "processing_time_seconds": 3.7365897700000232,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.854558+00:00"
+}

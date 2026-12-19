@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X3E05B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns amendments to the Privacy Act 1988, including new privacy codes, a statutory tort for serious invasions of privacy, and new civil penalties related to privacy breaches. While privacy and data protection are relevant to scams and fraud, the IPFR page focuses specifically on reporting IP-related scams and fraud, providing guidance on where to report and what to expect. The changes to the Privacy Act do not directly affect the accuracy or currency of the IPFR page's content, which does not discuss privacy legislation or specific privacy obligations. Therefore, no update to the IPFR page is required based on this legislative amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2643,
+  "completion_tokens": 157,
+  "total_tokens": 2800,
+  "processing_time_seconds": 2.7039846729999226,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.857632+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The IPFR page 'Disclaimers' provides general disclaimers about the nature of the website content, liability, and advice disclaimers. The upstream change relates to amendments to the Privacy Act 1988, including new privacy codes, statutory torts, and penalties. However, the IPFR page does not specifically mention the Privacy Act, privacy obligations, or privacy-related content that would be affected by these legislative changes. The changes do not impact the accuracy or currency of the disclaimers as currently stated, which are broad and general in nature. Therefore, no update to the disclaimers page is required based on this Privacy Act amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1683,
+  "completion_tokens": 160,
+  "total_tokens": 1843,
+  "processing_time_seconds": 2.675554218000002,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.857533+00:00"
+}

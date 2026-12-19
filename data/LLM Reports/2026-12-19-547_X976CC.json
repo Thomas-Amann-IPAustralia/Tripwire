@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X976CC",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia international cooperation webpage primarily add information about Australia's participation in WIPO treaties, the Single Economic Market arrangement with New Zealand, and Australia's membership in the TRIPS Agreement. While these updates relate to international IP cooperation and dispute resolution frameworks, they do not affect the specific content of the IPFR page about the WIPO Clause Generator tool, its usage, benefits, risks, or procedural details. The IPFR page focuses on practical contract clause drafting for IP disputes via WIPO ADR services, and the upstream changes do not alter any factual or procedural information presented there.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4324,
+  "completion_tokens": 149,
+  "total_tokens": 4473,
+  "processing_time_seconds": 2.8156004969999913,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.854761+00:00"
+}

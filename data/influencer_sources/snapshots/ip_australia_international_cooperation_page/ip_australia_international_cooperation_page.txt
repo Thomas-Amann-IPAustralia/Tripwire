@@ -32,6 +32,7 @@ How it works
 - Once we receive the request, we'll create a certified copy of the priority document and electronically transfer it to WIPO’s secure database via a secure data exchange.
 - WIPO will acknowledge receipt of the document by supplying you with a unique access code via an email.
 - You can use your unique access code to authorise participating offices to access your priority document.
+Access the DAS
 WIPO treaties
 Australia is a signatory on many WIPO treaties that aim to promote the worldwide protection of IP rights.
 Australia is a signatory to many of the multilateral treaties that WIPO administers.
@@ -86,12 +87,26 @@ These include:
 The Australian Department of Foreign Affairs and Trade is negotiating free trade agreements (FTAs) with several of Australia's major trading partners.
 We advise the Department on IP issues relating to trade marks, patents, designs and plant breeder's rights as part of these negotiations.
 These FTAs facilitate trade and investment by reducing and/or eliminating tariffs and other barriers to trade.
+Department of Foreign Affairs and Trade
+The Australian Department of Foreign Affairs and Trade is negotiating free trade agreements (FTAs) with several of Australia's major trading partners.
+We advise the Department on IP issues relating to trade marks, patents, designs and plant breeder's rights as part of these negotiations.
+These FTAs facilitate trade and investment by reducing and/or eliminating tariffs and other barriers to trade.
 Australia and New Zealand signed a bilateral arrangement to support the trans-Tasman patent attorney regime. Known as the Single Economic Market (SEM), this arrangement sets out how the regime is to be implemented in both countries.
 The aim of the SEM is to:
 - Remove regulatory barriers to firms operating in both New Zealand and Australian markets
 - Create a more seamless trans-Tasman business environment
 - Provide a single regulatory framework for patent attorneys in Australia and New Zealand
 - Provide the same accreditation and professional standards in both countries, saving time, money and effort for the profession as a whole.
+Australia and New Zealand signed a bilateral arrangement to support the trans-Tasman patent attorney regime. Known as the Single Economic Market (SEM), this arrangement sets out how the regime is to be implemented in both countries.
+The aim of the SEM is to:
+- Remove regulatory barriers to firms operating in both New Zealand and Australian markets
+- Create a more seamless trans-Tasman business environment
+- Provide a single regulatory framework for patent attorneys in Australia and New Zealand
+- Provide the same accreditation and professional standards in both countries, saving time, money and effort for the profession as a whole.
+As a World Trade Organization member, Australia is a party to the Trade-Related Aspects of Intellectual Property Rights TRIPS Agreement which:
+- Facilitates trade in knowledge and creativity
+- Resolves trade disputes over IP
+- Sets standards for the IP system in terms of innovation, technology transfer and public welfare.
 As a World Trade Organization member, Australia is a party to the Trade-Related Aspects of Intellectual Property Rights TRIPS Agreement which:
 - Facilitates trade in knowledge and creativity
 - Resolves trade disputes over IP

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-19-547",
+  "ipfr_page_id": "X14C12",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document updates the IP Australia international cooperation webpage with additional details about Australia's involvement in international IP treaties, trade agreements, and the trans-Tasman patent attorney regime. However, the IPFR page 'Resolve conflicts with the help of experienced facilitators' focuses on explaining Alternative Dispute Resolution (ADR) methods for IP disputes, including mediation, arbitration, and expert determination. The changes do not affect any specific ADR processes, procedures, or guidance provided on the IPFR page. There is no direct impact on the accuracy or currency of the ADR content or advice given to small business owners regarding dispute resolution options. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3289,
+  "completion_tokens": 168,
+  "total_tokens": 3457,
+  "processing_time_seconds": 3.122347882000099,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-19T07:40:59.855077+00:00"
+}
