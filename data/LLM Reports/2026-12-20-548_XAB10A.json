@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-20-548",
+  "ipfr_page_id": "XAB10A",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The change document indicates that the ASBFEO dispute support webpage is currently unreachable due to a connection timeout error. There is no change to the substantive content or legal information related to names, business names, or trade marks. The IPFR page content about names and trade marks remains accurate and unaffected by this technical issue with the external webpage.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2657,
+  "completion_tokens": 100,
+  "total_tokens": 2757,
+  "processing_time_seconds": 3.2656384249999064,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-20T08:05:07.996212+00:00"
+}
