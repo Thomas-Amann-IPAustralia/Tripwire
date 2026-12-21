@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-21-549",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a news update from IP Australia highlighting the Indigenous Knowledge Panel's progress and reflections on IP topics, including trade marks, patents, design rights, and plant breeders rights. The IPFR page content is a general guide on what to check before getting registered IP, focusing on basic requirements, timing, ownership, and practical steps. The news update does not introduce any changes to legal requirements, procedures, fees, or definitions that would affect the accuracy or currency of the IPFR page content. Therefore, no amendment is needed.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1965,
+  "completion_tokens": 140,
+  "total_tokens": 2105,
+  "processing_time_seconds": 2.49026741900002,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-21T08:48:51.736258+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-21-549",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a news update listing various IP topics and reflections on the Indigenous Knowledge Panel's progress. It does not contain any specific amendments or updates to the Australian Designs Act, design search procedures, or any factual details directly relevant to the 'Check your product against existing designs' page. The IPFR page's content about design searches, infringement, and procedures remains accurate and unaffected by this news content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2169,
+  "completion_tokens": 114,
+  "total_tokens": 2283,
+  "processing_time_seconds": 3.1051366990000133,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-21T08:48:51.736345+00:00"
+}

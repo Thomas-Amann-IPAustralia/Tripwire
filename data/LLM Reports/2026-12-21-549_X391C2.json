@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-21-549",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a news webpage update from IP Australia highlighting various IP-related stories and reflections on the Indigenous Knowledge Panel. The content added does not provide new or updated factual information about the process, benefits, or considerations of registering IP rights that would affect the accuracy or currency of the IPFR page 'Is it worth registering my IP?'. The IPFR page remains accurate and relevant as it stands, focusing on general guidance for small businesses about IP registration and protection options.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1666,
+  "completion_tokens": 127,
+  "total_tokens": 1793,
+  "processing_time_seconds": 3.506661267000027,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-21T08:48:51.736411+00:00"
+}
