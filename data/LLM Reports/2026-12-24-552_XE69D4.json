@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "XE69D4",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general guide on dispute resolution published by the Attorney-General's Department, providing basic information about Alternative Dispute Resolution (ADR) processes. The change does not contain any specific amendments or new information related to domain name dispute resolution policies, procedures, costs, timelines, or legal references that would affect the accuracy or currency of the IPFR page content on challenging the use of international domain names. The IPFR page focuses on domain name dispute resolution under policies like the UDRP and auDRP, with detailed procedural and cost information, none of which is contradicted or updated by the general ADR guide content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2904,
+  "completion_tokens": 161,
+  "total_tokens": 3065,
+  "processing_time_seconds": 2.2620433200002026,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394436+00:00"
+}

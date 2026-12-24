@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "XA0A31",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds introductory text about the 'Your Guide to Dispute Resolution' publication, describing its purpose and audience. It does not alter any substantive information about dispute resolution processes, procedures, or specific details relevant to the ASBFEO services described in the IPFR page. Therefore, the IPFR page content remains accurate and up to date.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1982,
+  "completion_tokens": 102,
+  "total_tokens": 2084,
+  "processing_time_seconds": 2.117444234000004,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394729+00:00"
+}

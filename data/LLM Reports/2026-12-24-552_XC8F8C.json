@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "XC8F8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the 'Your Guide to Dispute Resolution' webpage add a brief introductory description about the publication and its purpose, but do not alter any substantive information about dispute resolution processes, costs, or procedures. The IPFR page already references ADR and mediation options, including WIPO and the Federal Court, and the new content does not contradict or update any specific details in the IPFR page. Therefore, no amendment to the IPFR page is required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1923,
+  "completion_tokens": 129,
+  "total_tokens": 2052,
+  "processing_time_seconds": 2.141838818999986,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394547+00:00"
+}

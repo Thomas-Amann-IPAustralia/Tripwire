@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "X893F7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to a general guide on dispute resolution by the Attorney-General's Department, adding introductory text about the guide's purpose and audience. It does not contain any specific changes to legal procedures, timeframes, costs, or outcomes related to patent litigation or court proceedings in Australia. The IPFR page content on seeking binding, authoritative decisions in patent disputes remains accurate and unaffected by this general update to a dispute resolution guide. Therefore, no amendments to the IPFR page are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2930,
+  "completion_tokens": 132,
+  "total_tokens": 3062,
+  "processing_time_seconds": 2.3493155779999597,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394593+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "XA50BE",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Attorney-General's Department webpage 'Your Guide to Dispute Resolution' only add a brief introductory description about the publication and do not alter any substantive content related to dispute resolution processes. The IPFR page on seeking binding, authoritative decisions in design disputes already covers court proceedings and alternative dispute resolution considerations in detail. There is no specific update or correction needed to the IPFR page based on these upstream changes, as they do not affect any factual or procedural information presented.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3166,
+  "completion_tokens": 128,
+  "total_tokens": 3294,
+  "processing_time_seconds": 3.1462525330000517,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394640+00:00"
+}

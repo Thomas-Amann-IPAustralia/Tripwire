@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-24-552",
+  "ipfr_page_id": "X14C12",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Attorney-General's Department 'Your Guide to Dispute Resolution' webpage consist solely of removing a notice about a cyber incident and adding a brief introductory description of the guide. There are no substantive changes to the content about ADR processes, procedures, or guidance that would affect the accuracy or currency of the IPFR page. The IPFR page's detailed explanations of mediation, arbitration, expert determination, benefits, risks, and procedural aspects remain accurate and unaffected by these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3377,
+  "completion_tokens": 130,
+  "total_tokens": 3507,
+  "processing_time_seconds": 3.0622919520001233,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-24T08:47:11.394134+00:00"
+}
