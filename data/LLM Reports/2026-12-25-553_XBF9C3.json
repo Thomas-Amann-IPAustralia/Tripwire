@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XBF9C3",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a general update to the IP Australia patent manual, including amendments to sections on amendments, acceptance, grant, refusal of applications, and classification systems. However, there is no indication that these changes affect the fundamental explanation of what a 'filed' patent is, the enforceability of patents, or the key procedural information presented in the IPFR page. The IPFR page content remains accurate and consistent with the current legal framework and procedural context for filed patents in Australia.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2192,
+  "completion_tokens": 130,
+  "total_tokens": 2322,
+  "processing_time_seconds": 1.9551758149998477,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252658+00:00"
+}

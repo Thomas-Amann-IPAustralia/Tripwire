@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X271EB",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, wording of specifications, and consolidation of revocation-related chapters. However, the IPFR page focuses on the process and practical guidance for requesting removal of a trade mark for non-use, including timelines, costs, risks, and outcomes. The changes do not indicate any amendments to the non-use removal process, timelines, fees, or procedural steps described in the IPFR page. Therefore, the IPFR content remains accurate and current.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3364,
+  "completion_tokens": 138,
+  "total_tokens": 3502,
+  "processing_time_seconds": 2.0248923159999777,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252124+00:00"
+}

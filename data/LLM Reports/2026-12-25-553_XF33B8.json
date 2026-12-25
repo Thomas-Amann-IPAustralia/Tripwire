@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XF33B8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document relates to updates in the IPAustralia patent manual, including classification systems, legal decisions, and procedural clarifications. However, the IPFR page 'Discover where you are in your IP journey' provides a high-level overview of the stages in an IP journey for business owners, without specific procedural details or references to patent manual sections. The changes do not affect the accuracy or currency of the general guidance on IP journey stages presented on the page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2348,
+  "completion_tokens": 124,
+  "total_tokens": 2472,
+  "processing_time_seconds": 2.8299729539999134,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252556+00:00"
+}

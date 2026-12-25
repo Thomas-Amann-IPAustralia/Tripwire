@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X0C0F8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The Federal Court Amendment (Filing) Rules 2026 introduce procedural changes regarding the filing of documents in the Federal Court, specifically empowering Registrars to seek directions from Judges about document acceptance and clarifying administrative powers. However, the IPFR page content focuses on the general options available to challenge IP Australia examination decisions, including appeals to the Federal Court and other tribunals. It does not detail Federal Court procedural rules or filing requirements. Therefore, while related to the Federal Court, the amendment does not affect the accuracy or currency of the IPFR page's guidance on challenging IP Australia decisions.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2608,
+  "completion_tokens": 150,
+  "total_tokens": 2758,
+  "processing_time_seconds": 2.1043630150002173,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252690+00:00"
+}

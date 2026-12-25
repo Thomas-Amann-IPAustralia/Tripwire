@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X6DFAA",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Trade Marks Manual primarily concern updates to classification procedures, wording of specifications, and consolidation of revocation-related chapters. These are technical updates to trademark classification and procedural manuals that do not affect the general guidance on resolving IP issues without going to court as presented on the IPFR page. The addition of 'New WIPO Services' on the WIPO domain dispute resolution page is a minor content update that does not impact the IPFR page's content about alternative dispute resolution or informal enforcement options. The IPFR page provides general advice on non-court dispute resolution methods and does not include specific procedural details or classifications that would be affected by these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2662,
+  "completion_tokens": 165,
+  "total_tokens": 2827,
+  "processing_time_seconds": 2.0355690369999593,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.251907+00:00"
+}

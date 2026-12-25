@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XA148B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily concern procedural amendments to the Federal Court Rules related to filing documents, clarifications on administrative powers of Registrars and Judges, and updates to manuals for patents, trademarks, and designs. The IPFR page 'Respond to an opposition filed against your trade mark' provides general guidance on the opposition process, timelines, risks, and outcomes but does not include detailed procedural rules or specific references to Federal Court filing rules or amendments. There are no direct changes to the opposition process timelines, fees, or procedural steps described in the IPFR page that would require updating. The changes to the Federal Court Rules are procedural and administrative in nature and do not affect the content accuracy of the IPFR page aimed at small business owners. Similarly, updates to the patent and trademark manuals do not impact the opposition process content presented in this IPFR page. Therefore, no amendment to the IPFR page is necessary based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 11998,
+  "completion_tokens": 217,
+  "total_tokens": 12215,
+  "processing_time_seconds": 3.8243168910000804,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.251591+00:00"
+}

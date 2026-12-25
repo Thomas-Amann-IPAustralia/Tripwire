@@ -1,20 +1,36 @@
-Federal Court Amendment (2026 Measures no. 1) Rules 2026
-EXPLANATORY STATEMENT
-Federal Court Amendment (2026 Measures no. 1) Rules 2026
+Federal Court Amendment (FILING) Rules 2026
 EXPLANATORY STATEMENT
 Issued by the authority of the Judges of the Federal Court of Australia
 Section 59(1) of the Federal Court of Australia Act 1976 (Cth) (‘the Act’) provides that the Judges of the Court or a majority of them may make Rules of Court, not inconsistent with the Act, making provision for or in relation to the practice and procedure to be followed in the Court (including the practice and procedure to be followed in Registries of the Court) and for or in relation to all matters and things incidental to any such practice or procedure, or necessary or convenient to be prescribed for the conduct of any business of the Court.
-The Judges of the Court or a majority of them have previously made the Federal Court Rules 2011. These amending rules, the Federal Court Amendment (2026 Measures No.1) Rules 2026 (‘the amendments’), have now been made by a majority of the Judges of the Court to amend those Rules.
+The Judges of the Court or a majority of them have previously made the Federal Court Rules 2011. These amending rules, the Federal Court Amendment (Filing) Rules 2026 (‘the amendments’), have now been made by a majority of the Judges of the Court to amend those Rules.
 Subsection 59(4) of the Act provides that the Legislation Act 2003 (Cth) (other than sections 8, 9, 10, 16 and Part 4 of Chapter 3) applies to rules of court. In this application, a reference to a legislative instrument in the Legislation Act 2003 (Cth) is to be read as a reference to a rule of court and a reference to a rule-maker as a reference to the Chief Justice acting on behalf of the Judges of the Court, subject to such further modification or adaptations as are provided for in regulations made under section 59A of the Act.
 The Court holds the view that a statement of compatibility with human rights is not required to be included in an explanatory statement to rules of court, as whilst the Act applies the Legislation Act 2003 (Cth) to rules of court, it does not expressly translate a reference to a legislative instrument in legislation other than the Legislation Act 2003 (Cth) into a reference to rules of court, such as in the Human Rights (Parliamentary Scrutiny) Act 2011 (Cth).
 The Court notes that different views are held as to whether a statement of compatibility with human rights is formally required to be included in an explanatory statement to rules of court. However, for the avoidance of doubt, a statement of compatibility with human rights is included below.
 The amendments are exempt from sunsetting under paragraph 8(8)(d) of the Legislation Act 2003 (Cth).
 Statement of Compatibility with Human Rights
-Federal Court Amendment (2026 Measures No.1) Rules 2026
+Federal Court Amendment (Filing) Rules 2026
 This legislative instrument is compatible with the human rights and freedoms recognised or declared in the international instruments listed in section 3 of the Human Rights (Parliamentary Scrutiny) Act 2011 (Cth).
 Human rights implications
 This legislative instrument engages the following applicable human rights or freedoms:
-These amendments aid in achieving the right to a fair and timely hearing in several ways. The amendments regulate applications for leave to institute proceedings by litigants in person where there is a direction that an application is not filed without the Court’s leave. They make express provision for livestreaming of proceedings and replace the definition of “recording device” with “recording tool”. The amendments harmonise the requirements for appeals from the Administrative Review Tribunal in relation to the filing of appeal books and other materials. They update the Rules to reflect the provisions of the Administrative Review Tribunal Act 2024 (Cth) and increase the monetary amounts for costs specified in Schedule 3.
+- Equality before courts and tribunals: Article 14 of the International Covenant on Civil and Political Rights provides for equality of all persons before courts and tribunals, and the right to a fair and public hearing before a competent, independent and impartial decision maker established by law.
+These amendments aid in achieving the right to a fair and timely hearing in several ways. The amendments relate to the procedure adopted by the Court when documents are rejected for filing. They provide a mechanism for a Registrar to seek the direction of a judge of the Court that a document not be accepted for filing or not be accepted for filing without the leave of the Court sought by formal application. The intent is to provide administrative discipline over what is filed whilst ensuring that the issue can ultimately be determined by the Court.
 Otherwise, as these amendments are minor and generally procedural only, they do not have any significant effect on human rights or freedoms.
 Conclusion
 This legislative instrument is therefore compatible with human rights as it does not raise any human rights issues.
+Rules 2.27(e) and (f) were introduced in the Rules by the Federal Court Amendment (2026 Measures No.1) Rules 2026 (Cth). As inserted by that rule they refer to a direction being made by the Court that a document not be accepted (subrule (e)) or a direction being made by the Court that a document not be accepted for filing without the Court’s leave (subrule (f)).
+The power to make such a direction is administrative in nature and the amendments to r 2.27(e) and (f) clarify that the power is to be exercised by a Judge of the Court rather than by the Court itself.
+As the rules presently stand, no power is conferred on a Registrar to seek a direction from a Judge that a document not be accepted for filing or not be accepted for filing without the leave of the Court. The amendments introduce a new rule, r 2.26A, that empowers a Registrar to seek such a direction if the Registrar considers that the document which is sought to be filed may be an abuse of process, or frivolous or vexatious. This rule operates in parallel with the current r 2.26 which permits a Registrar to refuse to accept a document for filing if satisfied that the document is an abuse of process or is frivolous or vexatious.
+Where a direction is made by a Judge that a document not be accepted for filing without the Court’s leave being obtained, this engages r 2.27A which empowers the Court to grant leave if an application for it is sought by the person seeking to file the document and the person complies with the procedural requirements of the rule.
+The current form of r 2.27A includes inconsistent references to the direction made under r 2.27(f) as having made by the Court or by a Judge. The amendments to r 2.27A resolve these matters by clarifying that the power being exercised is the power of a Judge rather than the Court.
+The Legislation Act 2003 (Cth) provides for certain consultation obligations when rules are made.
+The Court consults regularly with the legal profession, both nationally and locally, about practice and procedure generally and in its different practice areas.
+Internally, the Court consulted with judges.
+In respect of other amendments, external consultation was not considered necessary due to their very limited impact on parties to proceedings and the fact that they are administrative or internal in nature.
+[1] Name
+The name of the rules is the Federal Court Amendment (Filing) Rules 2026.
+[2] Commencement
+Each provision of these Rules specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+[3] Authority
+The Federal Court Amendment (Filing) Rules 2026 are made under the Federal Court of Australia Act 1976 (Cth).
+[4] Schedules
+Indicates that each instrument that is specified in a Schedule to these Federal Court Amendment (Filing) Rules 2026 is amended or repealed as set out in the applicable items in the Schedule concerned, and any other item in a Schedule to these Rules has effect according to its terms.

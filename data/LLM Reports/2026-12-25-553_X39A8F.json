@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The first change relates to procedural amendments in the Federal Court Rules concerning filing documents and judicial directions, which is a procedural and administrative update not directly impacting the content of the IPFR page about what to check before getting registered IP. The second change involves updates to the IP Australia design manual, including formatting and guidance updates, but does not specify any changes to the fundamental requirements or advice about designs or other IP types that would affect the IPFR page content. The IPFR page provides general guidance on IP registration considerations, and none of the changes indicate a need to update the basic requirements, timing, ownership, or search advice presented. Therefore, no amendment to the IPFR page is required based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3794,
+  "completion_tokens": 174,
+  "total_tokens": 3968,
+  "processing_time_seconds": 2.576634783000145,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252749+00:00"
+}

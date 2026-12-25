@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change to the WIPO domain name dispute resolution page adds a new section titled 'New WIPO Services' but does not provide any specific details or procedural changes that would affect the content of the IPFR page on considerations when responding to international accusations. The IPFR page discusses general considerations for overseas IP infringement accusations and does not specifically address domain name dispute resolution or WIPO's procedural updates. Therefore, the change does not impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2182,
+  "completion_tokens": 129,
+  "total_tokens": 2311,
+  "processing_time_seconds": 1.7773906359998364,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252027+00:00"
+}

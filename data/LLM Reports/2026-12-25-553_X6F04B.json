@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X6F04B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document adds a mention of 'New WIPO Services' to a list of resources on the WIPO domain name dispute resolution page. This is an addition to the resource list and does not alter any substantive information about the .au Dispute Resolution Policy (auDRP), procedures, fees, timelines, or outcomes described on the IPFR page. The IPFR page content is focused specifically on the .au domain dispute process under auDA and does not reference or rely on WIPO's UDRP or other services in a way that would be affected by this update. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2313,
+  "completion_tokens": 161,
+  "total_tokens": 2474,
+  "processing_time_seconds": 2.0266446869998163,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252093+00:00"
+}

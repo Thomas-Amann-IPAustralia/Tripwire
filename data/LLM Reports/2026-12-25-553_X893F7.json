@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X893F7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Federal Court Rules 2011 concern procedural amendments related to filing documents and administrative powers of Registrars and Judges in the Federal Court. These procedural details do not affect the substantive content of the IPFR page regarding seeking binding, authoritative decisions, which focuses on the general process, benefits, risks, outcomes, costs, and timelines of patent litigation. The changes to the Trade Marks Manual relate to trademark classification and revocation procedures, which are unrelated to the patent litigation content of the IPFR page. Therefore, no specific statements or guidance in the IPFR page are rendered inaccurate or outdated by these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5219,
+  "completion_tokens": 156,
+  "total_tokens": 5375,
+  "processing_time_seconds": 2.8490252060000785,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252373+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X2E871",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change adds a new section titled 'New WIPO Services' to the WIPO domain name dispute resolution webpage, but does not provide any specific details or substantive content that would affect the existing IPFR page content. The IPFR page already provides comprehensive information about WIPO arbitration and mediation services, including procedural assistance, benefits, risks, and how to proceed. Since the change is an addition of a heading without further elaboration or modification of existing procedures, fees, or processes, there is no direct impact on the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2636,
+  "completion_tokens": 147,
+  "total_tokens": 2783,
+  "processing_time_seconds": 1.867116360999944,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252060+00:00"
+}

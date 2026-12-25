@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The Federal Court Amendment (Filing) Rules 2026 relate to procedural rules about filing documents in the Federal Court, specifically empowering Registrars to seek directions from Judges regarding document acceptance. The IPFR page 'Can I get in trouble for using IP that is not mine?' provides general guidance on IP infringement risks and options for permission and legal advice. There is no specific procedural detail about Federal Court filing rules or document acceptance processes in the IPFR page content that would be affected by these amendments. Therefore, the changes do not impact the accuracy or currency of the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2623,
+  "completion_tokens": 149,
+  "total_tokens": 2772,
+  "processing_time_seconds": 2.146399857000006,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252909+00:00"
+}

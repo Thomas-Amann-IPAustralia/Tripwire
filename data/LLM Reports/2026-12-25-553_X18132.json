@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X18132",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, wording of specifications, and revocation of acceptance and registration for trade marks. The IPFR page X18132 focuses exclusively on Plant Breeder's Rights (PBR) enforcement and court proceedings, with no mention or discussion of trade marks classification or related procedural details. Therefore, the changes to the trade marks manual do not affect the accuracy or currency of the content on this PBR-focused page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3359,
+  "completion_tokens": 132,
+  "total_tokens": 3491,
+  "processing_time_seconds": 2.0027089620000424,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252401+00:00"
+}

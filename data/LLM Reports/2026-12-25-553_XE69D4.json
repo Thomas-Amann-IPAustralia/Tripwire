@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XE69D4",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change to the WIPO webpage adds a new menu item 'New WIPO Services' but does not alter any substantive information about the domain name dispute resolution process, procedures, costs, timelines, or outcomes described on the IPFR page. The IPFR content remains accurate and current based on the provided change. There is no indication that any specific detail in the IPFR page is outdated or incorrect due to this addition.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2836,
+  "completion_tokens": 117,
+  "total_tokens": 2953,
+  "processing_time_seconds": 1.7753838859998723,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.251950+00:00"
+}

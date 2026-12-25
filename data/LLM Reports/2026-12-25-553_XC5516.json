@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XC5516",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change relates to updates in the Trade Marks Manual of Practice and Procedure, specifically classification procedures, wording of specifications, and other trademark classification details. The IPFR page XC5516 focuses on seeking urgent court orders such as interim injunctions and Anton Piller orders in IP infringement enforcement, which is a procedural and enforcement topic rather than trademark classification or examination. There is no direct impact on the content about court orders, injunctions, or enforcement procedures described in the IPFR page. Therefore, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3227,
+  "completion_tokens": 142,
+  "total_tokens": 3369,
+  "processing_time_seconds": 4.098478944999897,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252436+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X611E8",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily relate to procedural amendments in the Federal Court Rules regarding filing documents, clarifications and updates in the IP Australia patent and trademark manuals, including classification systems and minor typographical fixes. None of these changes directly affect the specific content of the IPFR page on responding to a patent opposition, which focuses on the opposition process, timelines, costs, parties involved, and possible outcomes. There are no updates to the opposition process, fees, timeframes, or procedural steps described on the IPFR page. The Federal Court amendments concern court filing procedures that do not impact the administrative opposition process before IP Australia described here. The patent manual updates relate to classification and patent examination details, not opposition procedures. Similarly, trademark manual updates are unrelated to patent oppositions. Therefore, no amendments to the IPFR page content are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 9502,
+  "completion_tokens": 198,
+  "total_tokens": 9700,
+  "processing_time_seconds": 4.204291513000044,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.251645+00:00"
+}

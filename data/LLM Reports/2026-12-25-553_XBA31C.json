@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XBA31C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The Federal Court Amendment (Filing) Rules 2026 introduce procedural changes regarding the filing of documents in the Federal Court, specifically empowering Registrars to seek directions from Judges about document acceptance. These changes are administrative and procedural in nature and do not directly affect the substantive content of the IPFR page on arbitration, which focuses on arbitration as an alternative dispute resolution method, its benefits, risks, costs, and processes. The IPFR page does not discuss Federal Court filing procedures or rules of court practice that would be impacted by these amendments. Therefore, no update to the IPFR page content is necessary based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4092,
+  "completion_tokens": 157,
+  "total_tokens": 4249,
+  "processing_time_seconds": 2.362663588000032,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252807+00:00"
+}

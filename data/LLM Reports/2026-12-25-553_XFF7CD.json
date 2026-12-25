@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XFF7CD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns procedural amendments to the Federal Court Rules regarding the filing of documents, specifically empowering Registrars to seek directions from Judges about document acceptance. The IPFR page 'Free IP tools you can use' focuses on describing free online IP search and monitoring tools for IP rights holders, with no mention of court procedures, filing rules, or litigation processes. Therefore, the procedural amendments to Federal Court filing rules do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2749,
+  "completion_tokens": 128,
+  "total_tokens": 2877,
+  "processing_time_seconds": 1.9167120320000777,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252864+00:00"
+}

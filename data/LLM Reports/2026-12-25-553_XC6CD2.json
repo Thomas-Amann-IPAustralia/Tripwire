@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XC6CD2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate primarily to updates in the Patent Manual and Trade Marks Manual of Practice and Procedure, including classification systems, formatting changes, and consolidation of revocation-related chapters. None of the changes specifically address or alter the opposition process timelines, fees, procedural steps, or legal grounds for opposing trade marks as described in the IPFR page. The IPFR page content about opposing trade marks remains accurate and current based on the provided changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6488,
+  "completion_tokens": 120,
+  "total_tokens": 6608,
+  "processing_time_seconds": 2.5524112890000197,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.251808+00:00"
+}

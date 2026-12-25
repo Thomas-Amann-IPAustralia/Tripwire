@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X84026",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change concerns amendments to the Federal Court Rules 2011, specifically procedural rules about filing documents and the administrative powers of Registrars and Judges in the Federal Court. The IPFR page 'I am not happy with IP Australia - what can I do?' provides guidance on how to make complaints about IP Australia service and clarifies that complaints are separate from formal review or appeal processes. The changes to Federal Court filing rules do not affect the accuracy or currency of the information on this page, which focuses on complaint mechanisms and does not detail Federal Court procedures or rules. Therefore, no update to the IPFR page content is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2590,
+  "completion_tokens": 159,
+  "total_tokens": 2749,
+  "processing_time_seconds": 2.274669716000062,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252720+00:00"
+}

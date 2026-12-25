@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change relates to updates and formatting changes in the IP Australia design manual, including sections on application registration and applicant names, as well as prior publication exceptions. However, the IPFR page 'Check your product against existing designs' focuses on guidance for conducting design clearance or freedom to operate searches and does not contain specific procedural details or statutory references that were updated in the design manual. There is no indication that the changes affect the accuracy of the IPFR page content, which is general and advisory in nature.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2592,
+  "completion_tokens": 134,
+  "total_tokens": 2726,
+  "processing_time_seconds": 2.214605587000051,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252779+00:00"
+}

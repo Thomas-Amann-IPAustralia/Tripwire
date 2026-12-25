@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XBECD6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document indicates updates and additions to various sections of the IP Australia patent manual, including classification systems, pharmaceutical substance definitions, and amendments procedures. However, there is no specific mention of changes to the rules, timeframes, or procedures related to lodging a section 27 notice or third party notifications during patent examination. The IPFR page content about section 27 notices, their timing, and procedural details remains accurate and unaffected by these broader manual updates. Therefore, no amendment to the IPFR page is required based on the provided change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2527,
+  "completion_tokens": 141,
+  "total_tokens": 2668,
+  "processing_time_seconds": 1.9756409679998796,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252628+00:00"
+}

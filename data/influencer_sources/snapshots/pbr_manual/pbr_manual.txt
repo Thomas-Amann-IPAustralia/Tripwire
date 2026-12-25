@@ -20,4 +20,4 @@ Recent updates
 | 10.2.3 Submitting PETAs and Detailed Descriptions | | New page created containing additional guidance content for QP Portal | 
 | 10.2.5 Application Data and Supporting Tools | | New page created containing additional guidance content for QP Portal | 
 | 10.2.1 Accessing the QP Portal | | New page created containing additional guidance content for QP Portal | 
-| 5.3.3 Part 2 Forms and ACRA, GRC Submission | | Updated chapter link to read '5.3.1 QP Portal Submissions' |
+| 5.3.4 Ceasing of Provisional Protection | | Updated chapter link to read '5.3.1 QP Portal Submissions' |

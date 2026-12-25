@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XA50BE",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The first change relates to procedural amendments in the Federal Court Rules concerning filing documents and administrative processes within the Federal Court of Australia. While this is relevant to court proceedings generally, the IPFR page does not provide detailed procedural rules or filing requirements that would be affected by these amendments. The page focuses on general guidance about seeking binding decisions in design disputes, risks, benefits, and timeframes, without specific procedural details that have changed. The second change concerns updates to the Trade Marks Manual of Practice and Procedure, specifically classification and revocation parts, which are unrelated to design infringement court proceedings discussed in the IPFR page. Therefore, neither change directly impacts the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5133,
+  "completion_tokens": 172,
+  "total_tokens": 5305,
+  "processing_time_seconds": 2.7053941429999213,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252343+00:00"
+}

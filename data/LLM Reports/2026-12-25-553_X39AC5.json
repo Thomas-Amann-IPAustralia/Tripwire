@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "X39AC5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to the IP Australia Design Manual, specifically sections related to design applications and applicant names. The IPFR page concerns revocation of trade mark registrations, which is a different IP right and procedural area. There is no indication in the change document that trade mark revocation procedures, timeframes, or legal standards have been altered. The change is an indirect signal with low lexical relevance and does not affect any specific factual or procedural content in the IPFR page about trade mark revocation. Therefore, no update to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2972,
+  "completion_tokens": 146,
+  "total_tokens": 3118,
+  "processing_time_seconds": 2.3489326880001045,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252186+00:00"
+}

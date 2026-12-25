@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-25-553",
+  "ipfr_page_id": "XEB5B5",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a general update to the IP Australia patent manual, including additions and clarifications related to classification systems, pharmaceutical substances, and minor typographical fixes. There is no indication that these updates affect the fundamental procedural or substantive information about applying for a patent as presented in the IPFR page. The IPFR page content focuses on basic patent application steps, benefits, risks, costs, and timelines for small business owners, none of which are contradicted or rendered outdated by the manual updates. The changes do not specify any amendments to fees, timeframes, or procedural requirements that would necessitate updating the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2746,
+  "completion_tokens": 158,
+  "total_tokens": 2904,
+  "processing_time_seconds": 2.065094082000087,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-25T09:03:24.252528+00:00"
+}
