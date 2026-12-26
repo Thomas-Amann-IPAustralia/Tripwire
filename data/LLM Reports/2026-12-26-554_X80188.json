@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X80188",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is an update to the IP Australia webpage 'Someone is using my IP', which provides practical guidance on identifying and responding to IP infringement. While the IPFR page 'Infringement 101' covers general concepts and practical advice about IP infringement, it does not contain specific procedural details, statutory references, or exact steps that have been changed or added in the updated webpage. The IPFR page remains accurate as it focuses on broad understanding and general advice rather than detailed procedural instructions or specific enforcement mechanisms. Therefore, the update to the external webpage does not directly affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3586,
+  "completion_tokens": 159,
+  "total_tokens": 3745,
+  "processing_time_seconds": 2.644579944000043,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551417+00:00"
+}

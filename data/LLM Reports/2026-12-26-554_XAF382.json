@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "XAF382",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage 'Someone is using my IP' provide detailed guidance on enforcement options, stopping infringement, and procedural steps such as lodging Notices of Objection and Deeds of Undertaking with the Australian Border Force. However, the IPFR page 'What is IP infringement?' focuses on explaining the concept, key elements, and examples of infringement rather than enforcement procedures or specific actions to take after infringement is suspected. There is no specific factual or legal information in the IPFR page that is contradicted or outdated by the changes. The IPFR page remains accurate as a general introduction to infringement. Therefore, no update is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8755,
+  "completion_tokens": 166,
+  "total_tokens": 8921,
+  "processing_time_seconds": 3.787998737999942,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.550712+00:00"
+}

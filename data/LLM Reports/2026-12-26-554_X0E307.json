@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X0E307",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the IP Australia webpage 'someone-is-using-my-ip' primarily add introductory and security-related information (such as TLS certificate details) and do not alter substantive content about addressing overseas infringement or enforcement options. The IPFR page 'Addressing overseas infringement' already covers key points about territorial nature of IP rights, enforcement challenges, and practical tips consistent with the upstream source. There is no specific update to legal thresholds, procedures, or factual details in the changes that would require amending the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6128,
+  "completion_tokens": 137,
+  "total_tokens": 6265,
+  "processing_time_seconds": 2.421398401000033,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551361+00:00"
+}

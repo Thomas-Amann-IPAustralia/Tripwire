@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a webpage update from IP Australia about managing IP infringement, including definitions, steps to stop infringement, and international considerations. However, the IPFR page 'Prevent risks to public interest' focuses on reporting IP infringement when it involves public safety risks, criminal matters, counterfeit medicines, consumer harm, scams, and fraud. The updated IP Australia content does not provide new or changed information that directly affects the specific guidance or factual statements in the IPFR page, such as reporting contacts, types of criminal offences, or agencies to notify. Therefore, no specific factual or procedural content in the IPFR page is outdated or inaccurate due to this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3590,
+  "completion_tokens": 163,
+  "total_tokens": 3753,
+  "processing_time_seconds": 2.5621209519999866,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551750+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X0BDD9",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is to a different IP Australia webpage about managing IP infringement, including steps to stop infringement and enforcement options. The IPFR page in question explains the territorial nature of IP rights and international filing options, but does not contain specific procedural or legal details about infringement or enforcement that have changed. There is no indication that the infringement-related content affects the accuracy of the IPFR page's explanation of international IP protection mechanisms. Therefore, no update to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3249,
+  "completion_tokens": 133,
+  "total_tokens": 3382,
+  "processing_time_seconds": 2.232277200999988,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551530+00:00"
+}

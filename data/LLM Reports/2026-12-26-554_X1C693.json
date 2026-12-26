@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X1C693",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the 'someone is using my IP' page provide detailed guidance on IP infringement and enforcement options, including actions within Australia and some mention of international infringement. However, the IPFR page 'Does my Australian IP work overseas?' focuses on the territorial scope of Australian IP rights and options for obtaining protection overseas. The upstream changes do not alter or update any specific facts, dates, or procedural steps related to the territorial scope or international filing systems described in the IPFR page. Therefore, the IPFR page content remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5077,
+  "completion_tokens": 148,
+  "total_tokens": 5225,
+  "processing_time_seconds": 2.312062461000096,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551067+00:00"
+}

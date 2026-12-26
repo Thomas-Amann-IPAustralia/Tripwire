@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the IPAustralia webpage on 'someone is using my IP' with more detailed information about infringement, enforcement options, and international infringement. However, the IPFR page 'Considerations before enforcing your IP overseas' already provides a broad overview of enforcement considerations overseas, including informal enforcement, ADR, legal options, and the need for local legal advice. The new upstream content does not contradict or update any specific factual detail, statutory reference, or procedural step in the IPFR page. It rather complements and expands on enforcement options and practical steps, which are already generally covered. Therefore, no specific amendment to the IPFR page is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4101,
+  "completion_tokens": 168,
+  "total_tokens": 4269,
+  "processing_time_seconds": 2.4330268040000647,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551583+00:00"
+}

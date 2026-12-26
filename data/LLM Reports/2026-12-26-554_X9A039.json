@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document is from an IP Australia webpage about 'someone is using my IP', focusing on IP infringement and enforcement options. The IPFR page 'Register your trade mark' provides general guidance on registering trade marks, including benefits, risks, costs, and procedures. The change document does not update or alter any specific factual information, fees, timeframes, or procedural steps related to trade mark registration presented in the IPFR page. It mainly adds content about infringement strategies and enforcement, which is related but does not affect the accuracy or currency of the registration guidance. Therefore, no amendment to the IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3934,
+  "completion_tokens": 162,
+  "total_tokens": 4096,
+  "processing_time_seconds": 2.32929500299997,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551698+00:00"
+}

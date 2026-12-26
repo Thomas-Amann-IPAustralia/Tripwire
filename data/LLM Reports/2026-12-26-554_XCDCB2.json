@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document updates the IP Australia webpage about managing IP infringement, including detailed guidance on what constitutes infringement, how to stop infringement, and specific enforcement options such as lodging a Notice of Objection with the Australian Border Force. However, the IPFR page 'Register your unregistered trade mark' focuses primarily on the benefits, costs, and process of registering a trade mark, rather than enforcement actions or infringement management. While the topics are related, the IPFR page does not contain specific procedural or legal details that are contradicted or outdated by the changes in the infringement guidance. Therefore, no update to the registration-focused IPFR page is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3925,
+  "completion_tokens": 166,
+  "total_tokens": 4091,
+  "processing_time_seconds": 2.421115215999862,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551648+00:00"
+}

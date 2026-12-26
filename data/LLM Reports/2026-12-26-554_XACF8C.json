@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-26-554",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document is from an IP Australia webpage about 'someone is using my IP', focusing on infringement definitions, enforcement options, and border force actions. The IPFR page is about common scams impersonating IP Australia or threatening IP infringement claims. While both relate to IP infringement, the upstream change does not update or correct any specific factual information, warnings, or procedural details about scams or impersonation that appear in the IPFR page. There is no indication that the scam warning content, such as official email domains, red flags, or reporting advice, is affected by the upstream change. Therefore, the IPFR page content remains accurate and does not require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3284,
+  "completion_tokens": 165,
+  "total_tokens": 3449,
+  "processing_time_seconds": 10.942641750999883,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-26T08:35:45.551802+00:00"
+}
