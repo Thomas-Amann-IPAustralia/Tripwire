@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-27-555",
+  "ipfr_page_id": "X3E05B",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor update to the TLS certificate expiry date on the IP Australia webpage 'someone-is-using-my-ip'. This change does not affect any substantive content related to reporting scams, fraud, or risks to public interest. The IPFR page content remains accurate and up to date with respect to the information about reporting scams and fraud involving IP rights. There is no change to legal references, procedures, or factual data that would require updating the IPFR page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2483,
+  "completion_tokens": 127,
+  "total_tokens": 2610,
+  "processing_time_seconds": 1.7534466360000351,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-27T08:43:01.852365+00:00"
+}

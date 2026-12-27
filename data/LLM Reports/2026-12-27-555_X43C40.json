@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-27-555",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor update to the TLS certificate date on the IP Australia webpage 'someone-is-using-my-ip', which does not affect any substantive content related to international IP infringement considerations. The IPFR page content remains accurate and does not reference any specific dates, procedural steps, or legal thresholds that have changed. Therefore, no amendment to the IPFR page is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2294,
+  "completion_tokens": 109,
+  "total_tokens": 2403,
+  "processing_time_seconds": 1.9137446839999939,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-27T08:43:01.852321+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-27-555",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor update to the TLS certificate expiry date on an unrelated IP Australia webpage. It does not affect any substantive content, legal information, or disclaimers on the IPFR page. The IPFR page's disclaimers about legal advice, liability, and website security remain accurate and unaffected by this certificate update.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1523,
+  "completion_tokens": 98,
+  "total_tokens": 1621,
+  "processing_time_seconds": 1.8275749910001196,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-27T08:43:01.852226+00:00"
+}

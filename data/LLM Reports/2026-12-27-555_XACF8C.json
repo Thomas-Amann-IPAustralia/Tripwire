@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-27-555",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor update to the TLS certificate details of the IP Australia website, specifically the current date and certificate issuer information. This technical update does not affect any substantive content related to common scams, IP infringement, or enforcement procedures described in the IPFR page. There are no changes to warnings, procedures, or official contact details that would require updating the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 1559,
+  "completion_tokens": 110,
+  "total_tokens": 1669,
+  "processing_time_seconds": 2.954551711000022,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-27T08:43:01.851944+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-27-555",
+  "ipfr_page_id": "X5E7DD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a minor update to the TLS certificate expiration date on the IP Australia webpage, which does not affect any substantive content related to unjustified threats of IP infringement. There is no change to legal provisions, procedures, or guidance that would impact the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2538,
+  "completion_tokens": 94,
+  "total_tokens": 2632,
+  "processing_time_seconds": 2.088539598999887,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-27T08:43:01.852154+00:00"
+}
