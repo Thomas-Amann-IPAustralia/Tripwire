@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X76412",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content on the IP Australia webpage about general IP infringement and enforcement options, including advice on evidence, legal action, and border enforcement. However, the IPFR page 'Ask your suppliers and sellers to help protect your IP' focuses specifically on the informal, voluntary approach of contacting intermediaries in the supply chain to stop infringement. The change does not contradict or update any specific procedural detail, timeframe, cost, or legal threshold mentioned in the IPFR page. The IPFR page remains accurate and current in describing this informal enforcement option. Therefore, no amendment is required based on the provided change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4262,
+  "completion_tokens": 155,
+  "total_tokens": 4417,
+  "processing_time_seconds": 2.19594863500015,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938562+00:00"
+}

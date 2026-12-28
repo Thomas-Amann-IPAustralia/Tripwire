@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage about someone using your IP, focusing on infringement definitions, considerations before legal action, and enforcement options such as lodging a Notice of Objection with the Australian Border Force. While this is related to trade mark enforcement, the IPFR page 'Register your unregistered trade mark' primarily covers the registration process, costs, benefits, and risks, without detailing enforcement procedures or infringement responses. There is no specific factual information in the IPFR page that is contradicted or outdated by the upstream change. The IPFR page's mention of enforcement options and the Notice of Objection scheme remains accurate and consistent with the updated source. Therefore, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4505,
+  "completion_tokens": 178,
+  "total_tokens": 4683,
+  "processing_time_seconds": 2.7843156149999686,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938630+00:00"
+}

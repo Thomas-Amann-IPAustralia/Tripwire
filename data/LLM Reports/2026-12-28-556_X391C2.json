@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X391C2",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage 'Someone is using my IP' with detailed guidance on what constitutes IP infringement and possible actions to take. However, the IPFR page 'Is it worth registering my IP?' provides general advice on the value of registering IP and the contexts in which registration is beneficial. There are no specific factual statements, dates, procedures, or thresholds in the IPFR page that are contradicted or rendered outdated by the upstream change. The IPFR page does not currently include detailed infringement procedures or enforcement options that would require updating to reflect the new content. Therefore, while the topics are related, the IPFR page remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3804,
+  "completion_tokens": 175,
+  "total_tokens": 3979,
+  "processing_time_seconds": 2.7420488769998883,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939185+00:00"
+}

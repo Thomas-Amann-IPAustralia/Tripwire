@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X7DC66",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage about 'someone is using my IP' to provide general guidance on IP infringement and enforcement options. However, the IPFR page in question focuses specifically on the difference between having an ABN and registered business name versus registering a trade mark, explaining the benefits of trade mark registration. The change does not alter any specific facts, legal references, or procedural details mentioned in the IPFR page. There is no conflicting or outdated information in the IPFR page as a result of the upstream change. Therefore, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4468,
+  "completion_tokens": 153,
+  "total_tokens": 4621,
+  "processing_time_seconds": 2.4876834839999447,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939066+00:00"
+}

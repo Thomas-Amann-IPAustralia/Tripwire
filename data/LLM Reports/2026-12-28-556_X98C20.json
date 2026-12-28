@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X98C20",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage about 'someone is using my IP' to provide detailed guidance on IP infringement, how to stop it, and enforcement options. However, the IPFR page 'How does IP Australia compare to other government services?' is a high-level overview comparing IP Australia with other agencies and does not contain specific procedural details, legal thresholds, or enforcement steps that are affected by this change. The IPFR page remains accurate in describing IP Australia's role and how it differs from other government services. Therefore, no update is needed to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3928,
+  "completion_tokens": 150,
+  "total_tokens": 4078,
+  "processing_time_seconds": 2.8637145710001732,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938755+00:00"
+}

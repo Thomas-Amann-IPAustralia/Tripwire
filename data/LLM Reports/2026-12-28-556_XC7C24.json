@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XC7C24",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a substantial update to the 'Someone is using my IP' page on IP Australia, focusing on IP infringement, how to identify it, and enforcement options. However, the IPFR page 'Check your product against existing designs' primarily discusses conducting freedom to operate searches and checking for existing registered designs to avoid infringement. The change does not alter any specific factual information, procedures, or legal thresholds related to conducting design searches or interpreting design infringement as presented in the IPFR page. Therefore, the IPFR page content remains accurate and current despite the upstream change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4286,
+  "completion_tokens": 147,
+  "total_tokens": 4433,
+  "processing_time_seconds": 2.2618942869999046,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939245+00:00"
+}

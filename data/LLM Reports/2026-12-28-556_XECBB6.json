@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XECBB6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content on the IP Australia webpage about what constitutes IP infringement and outlines practical steps and considerations for dealing with infringement, including legal actions and border enforcement. However, the IPFR page 'Infringement 101' provides a broad, foundational overview of infringement concepts, types of IP, and trade mark registration and enforcement basics without specific procedural details or legal thresholds that have changed. The new content does not contradict or update any specific facts, dates, or legal references in the IPFR page. It rather complements the general guidance already provided. Therefore, no direct amendment to the IPFR page content is required based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5012,
+  "completion_tokens": 163,
+  "total_tokens": 5175,
+  "processing_time_seconds": 2.798429072999852,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939304+00:00"
+}

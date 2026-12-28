@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X39A8F",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a substantial update to the 'someone is using my IP' page on IP Australia, focusing on infringement definitions, actions to take, and enforcement options. However, the IPFR page 'What to check before getting registered IP' primarily provides guidance on preliminary considerations before applying for IP registration, such as matching IP types, timing, ownership, and availability checks. There is no specific information in the IPFR page that conflicts with or is directly affected by the new content about infringement handling, legal actions, or border enforcement. The IPFR page does not discuss infringement processes or enforcement steps that would require updating based on this change. Therefore, no amendment is needed to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4103,
+  "completion_tokens": 173,
+  "total_tokens": 4276,
+  "processing_time_seconds": 2.6059861169999294,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939365+00:00"
+}

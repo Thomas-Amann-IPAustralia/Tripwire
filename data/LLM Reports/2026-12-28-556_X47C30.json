@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The upstream change is a substantial content update to the 'someone-is-using-my-ip' page, providing detailed guidance on IP infringement and enforcement options. However, the IPFR page under review is a general disclaimer page that does not contain specific legal, procedural, or factual information about IP infringement or enforcement. The disclaimer page's content about the nature of the website, lack of legal advice, and liability disclaimers remains accurate and unaffected by the upstream content changes. There is no indication that the disclaimer page contains any outdated or incorrect information as a result of the upstream change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3872,
+  "completion_tokens": 147,
+  "total_tokens": 4019,
+  "processing_time_seconds": 2.6705984049999643,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938219+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X11701",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the IP Australia webpage content about what to do if someone is using your IP, focusing on clarifying what constitutes infringement, considerations before legal action, and options like lodging a Notice of Objection with Australian Border Force. However, the IPFR page already provides a comprehensive, general overview of steps to take if someone infringes your IP, including gathering information, evaluating infringement, considering options, alternative dispute resolution, and seeking professional advice. The IPFR content remains accurate and consistent with the updated source. There are no specific factual details, statutory references, or procedural steps in the IPFR page that are contradicted or outdated by the change. The IPFR page's guidance is higher-level and does not conflict with or omit any critical new information from the updated source that would require amendment.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4348,
+  "completion_tokens": 193,
+  "total_tokens": 4541,
+  "processing_time_seconds": 2.9718024690000675,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939419+00:00"
+}

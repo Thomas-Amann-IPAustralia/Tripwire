@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XAB10A",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a content update to the IP Australia webpage about what to do if someone is using your IP without permission, focusing on infringement and enforcement options. The IPFR page XAB10A is a simple breakdown of names and trade marks aimed at clarifying the differences between legal names, business names, domain names, and trade marks for small business owners. It does not provide detailed guidance on infringement or enforcement actions. The change does not affect any specific factual information, definitions, or descriptions in the IPFR page. Therefore, the IPFR page remains accurate and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5045,
+  "completion_tokens": 156,
+  "total_tokens": 5201,
+  "processing_time_seconds": 2.753523646000076,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.939003+00:00"
+}

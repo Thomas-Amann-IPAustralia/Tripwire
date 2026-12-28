@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XD7FA7",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change is a revision of the IP Australia webpage about someone using your IP, focusing on general IP infringement and enforcement options. The IPFR page specifically addresses the trade mark opposition process to challenge a new trade mark registration. The updated upstream content does not provide new or changed procedural details, timeframes, fees, or legal thresholds directly related to the trade mark opposition process described in the IPFR page. Therefore, the IPFR page content remains accurate and current regarding trade mark opposition, and no specific amendments are required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4577,
+  "completion_tokens": 137,
+  "total_tokens": 4714,
+  "processing_time_seconds": 2.531769420000046,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938491+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "X5E7DD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes to the IP Australia webpage focus on general information about IP infringement, how to identify it, and options for stopping infringement, including border force actions. These changes do not address or modify the specific legal framework, procedures, or definitions related to unjustified threats of IP infringement in Australia, which is the core topic of the IPFR page. There is no indication that the changes affect the accuracy or currency of the IPFR page content about unjustified threats, legal actions, or outcomes. Therefore, no update to the IPFR page is required based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7451,
+  "completion_tokens": 149,
+  "total_tokens": 7600,
+  "processing_time_seconds": 4.413767760000155,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938069+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-28-556",
+  "ipfr_page_id": "XEBB76",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the IP Australia webpage about what to do if someone is using your IP, focusing on infringement definitions, considerations before legal action, and enforcement options. However, the IPFR page 'What is IP and how does it protect me?' provides a general overview of IP types and the benefits of IP rights, without specific procedural or enforcement details. The change does not contradict or update any specific factual statements, dates, or legal thresholds in the IPFR page. Therefore, no amendment is needed to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3803,
+  "completion_tokens": 142,
+  "total_tokens": 3945,
+  "processing_time_seconds": 2.37219901200001,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-28T09:47:08.938927+00:00"
+}
