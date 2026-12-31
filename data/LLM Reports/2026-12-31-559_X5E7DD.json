@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X5E7DD",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates content on the 'How to find an attorney' page on the IP Australia website, providing detailed guidance on selecting and engaging an IP attorney, including cost expectations and preparation tips. While this information is related to IP attorneys, the IPFR page 'Respond to an unjustified threat' already advises readers to seek legal advice and consult an IP lawyer or attorney. The IPFR page does not provide specific attorney selection guidance or cost details that would be contradicted or outdated by the new content. Therefore, the change does not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4898,
+  "completion_tokens": 152,
+  "total_tokens": 5050,
+  "processing_time_seconds": 5.753721928999994,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598706+00:00"
+}

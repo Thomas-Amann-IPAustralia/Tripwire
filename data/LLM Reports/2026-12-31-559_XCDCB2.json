@@ -1,0 +1,20 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "XCDCB2",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the 'Find an IP attorney or firm' section by replacing the previous link and minimal text with a more detailed and comprehensive guide on how to find and choose an IP attorney, including considerations on experience, costs, fee structures, and preparation for meetings. The current IPFR page only provides a brief mention and link to 'Find an IP attorney or firm | Trans-Tasman IP Attorneys Board' without further guidance. To maintain accuracy and provide up-to-date, helpful information to small business owners, the IPFR page should be amended to reflect the new detailed guidance and updated URL from the authoritative source.",
+  "suggested_changes": [
+    "Replace the existing brief mention and link to 'Find an IP attorney or firm | Trans-Tasman IP Attorneys Board' with the updated content from the new source, including guidance on how to find an attorney, factors to consider when choosing one, typical costs and fee structures, and tips on preparing for meetings with an attorney.",
+    "Update the hyperlink to point to the new URL: https://www.ttipattorney.gov.au/for-clients/how-to-engage-an-attorney#find-an-attorney.",
+    "Add a summary of the typical costs for trade marks attorneys ($1,000-2,000 total for filing and registration) and patent attorneys ($400-700 per hour) as provided in the new source to help users better understand potential expenses."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4602,
+  "completion_tokens": 318,
+  "total_tokens": 4920,
+  "processing_time_seconds": 4.872772500999872,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599353+00:00"
+}

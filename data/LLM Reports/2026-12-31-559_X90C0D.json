@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X90C0D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Amazon Brand Registry webpage primarily involve the removal of promotional details such as cashback offers, credits, and specific marketing claims, streamlining the description of the program's benefits and requirements. The IPFR page content provides a general overview of IP protection for businesses without referencing Amazon Brand Registry or its specific programs. Since the IPFR page does not mention Amazon Brand Registry or any related promotional or procedural details, these upstream changes do not affect the accuracy or currency of the IPFR content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 5470,
+  "completion_tokens": 131,
+  "total_tokens": 5601,
+  "processing_time_seconds": 2.2174349390002135,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598982+00:00"
+}

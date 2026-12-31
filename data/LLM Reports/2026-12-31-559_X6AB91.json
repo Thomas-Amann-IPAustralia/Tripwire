@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X6AB91",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes update content on the 'How to find an attorney' webpage, providing detailed guidance on selecting and engaging an IP attorney, including cost expectations and preparation tips. However, the IPFR page 'Prevent risks to public interest' does not contain specific details about attorney engagement, costs, or selection criteria that would be rendered inaccurate by these changes. The IPFR page only generally references seeking legal or professional advice and mentions the Institute of Patent and Trade Mark Attorneys Australia offering free consultations, without specific procedural or cost details. Therefore, the changes do not affect the accuracy or currency of the IPFR page content.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6928,
+  "completion_tokens": 155,
+  "total_tokens": 7083,
+  "processing_time_seconds": 2.971254320999833,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599132+00:00"
+}

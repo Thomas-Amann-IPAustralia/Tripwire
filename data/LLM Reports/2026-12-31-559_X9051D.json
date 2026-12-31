@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X9051D",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the Amazon Brand Registry webpage primarily update promotional and program details related to brand enrollment, marketing tools, and support services offered by Amazon. The IPFR page content focuses on general advice about educating customers to differentiate genuine products from lookalikes and does not mention Amazon Brand Registry or specific online brand protection programs. There are no specific references, procedural steps, or factual details in the IPFR page that are contradicted or rendered outdated by the changes in the Amazon Brand Registry information. Therefore, the IPFR page remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6856,
+  "completion_tokens": 148,
+  "total_tokens": 7004,
+  "processing_time_seconds": 2.4641737710001053,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599025+00:00"
+}

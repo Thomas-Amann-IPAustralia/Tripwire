@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "XD0E48",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updated content on the Amazon Brand Registry webpage and the IP attorney engagement guidance on the IP Australia website. The IPFR page mentions Amazon Brand Registry and the option to engage IP professionals but does not provide detailed or specific procedural, cost, or eligibility information that conflicts with or is outdated by the new content. The IPFR page's references to Amazon Brand Registry and IP professionals remain accurate in general terms. There are no specific figures, procedural steps, or legal thresholds in the IPFR page that are contradicted or require updating based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 8953,
+  "completion_tokens": 146,
+  "total_tokens": 9099,
+  "processing_time_seconds": 2.4012870589999693,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598938+00:00"
+}

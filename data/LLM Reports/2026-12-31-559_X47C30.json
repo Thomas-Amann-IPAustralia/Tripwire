@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X47C30",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.95,
+  "reasoning": "The IPFR page 'X47C30 \u2014 Disclaimers' contains general disclaimers about the website's content, legal liability, and advice limitations. The upstream change relates to content on how to find and engage an IP attorney, including costs and considerations. There is no overlap in specific factual details, legal thresholds, or procedural steps mentioned in the disclaimers page that would be affected by the updated attorney guidance. The disclaimers remain accurate and do not reference attorney engagement specifics, so no update is required.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3883,
+  "completion_tokens": 135,
+  "total_tokens": 4018,
+  "processing_time_seconds": 4.089710016000026,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598754+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "XFF7CD",
+  "verdict": "CHANGE_REQUIRED",
+  "confidence": 0.85,
+  "reasoning": "The upstream change updates the content of the 'Find an IP attorney or firm' section, providing detailed guidance on how to find an attorney, what to consider when choosing one, typical costs, and how to prepare for a meeting. The current IPFR page only briefly mentions the Trans-Tasman IP Attorneys Board as a tool to find an attorney without these details. Since the change is significant and improves the accuracy and helpfulness of the content for small business owners seeking IP attorney services, the IPFR page should be amended to incorporate this updated and expanded information.",
+  "suggested_changes": [
+    "Expand the 'Find an IP attorney or firm \u2013 Trans-Tasman IP Attorneys Board' entry to include guidance on how to find an attorney using the directory or recommendations, factors to consider when choosing an attorney (expertise, experience, cost, communication, insurance), typical cost ranges for patent and trade mark attorneys, and advice on preparing for the first meeting with an attorney.",
+    "Add information that some attorneys offer free consultations and that attorneys should provide cost estimates and explain procedures and timing before engagement."
+  ],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3983,
+  "completion_tokens": 249,
+  "total_tokens": 4232,
+  "processing_time_seconds": 3.636641757000234,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599403+00:00"
+}

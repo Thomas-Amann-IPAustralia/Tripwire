@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X9A039",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes primarily concern updates to the Amazon Brand Registry webpage and the 'Find an Attorney' page from the Trans-Tasman IP Attorneys Board website. The Amazon Brand Registry changes involve marketing content and program details for brand owners on Amazon, which are not directly related to the Australian trade mark registration process or the specific content of the IPFR page about registering trade marks in Australia. The changes to the attorney engagement page provide updated guidance on finding and engaging IP attorneys, but the IPFR page already references the Find an IP attorney or firm resource without specific procedural or fee details that would be affected by these changes. There are no amendments to Australian trade mark law, fees, procedures, or timelines that would require updating the IPFR page content. Therefore, no changes to the IPFR page are necessary based on these upstream changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 13791,
+  "completion_tokens": 198,
+  "total_tokens": 13989,
+  "processing_time_seconds": 3.9033769959999063,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598891+00:00"
+}

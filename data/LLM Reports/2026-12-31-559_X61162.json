@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X61162",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The change document describes updates to the Amazon Brand Registry webpage, focusing on enrollment benefits, tools, and promotional programs for brand owners on Amazon. While the IPFR page discusses the importance of consistent trade mark use and brand recognition, it does not mention Amazon Brand Registry or any specific online brand protection platforms. The changes do not affect the accuracy or currency of the IPFR page content, which remains general and platform-neutral. Therefore, no amendments are required to the IPFR page based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 2942,
+  "completion_tokens": 132,
+  "total_tokens": 3074,
+  "processing_time_seconds": 2.3798049199999696,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599447+00:00"
+}

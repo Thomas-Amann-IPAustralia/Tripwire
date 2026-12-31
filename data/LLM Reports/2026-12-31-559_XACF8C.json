@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "XACF8C",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes relate to detailed guidance on how to find and engage an IP attorney, including considerations about costs, experience, and preparation for meetings. The IPFR page on common scams briefly mentions verifying 'IP attorneys' against the Trans-Tasman IP Attorneys Board register but does not provide detailed guidance on engaging attorneys or their costs. The changes do not affect the accuracy or currency of the scam-related warnings or advice on the IPFR page. Therefore, no update is required to maintain the accuracy of the common scams page.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 6580,
+  "completion_tokens": 137,
+  "total_tokens": 6717,
+  "processing_time_seconds": 3.648701444999915,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598453+00:00"
+}

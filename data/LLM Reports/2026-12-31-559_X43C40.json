@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X43C40",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes relate to updated content on the external 'How to engage an attorney' webpage, including details on finding an attorney, considerations when choosing one, and cost estimates. The IPFR page already advises consulting local IP lawyers or attorneys for overseas infringement issues and references the Directory of Intellectual Property Offices for finding relevant IP offices. However, the IPFR page does not provide detailed guidance on how to find or engage an attorney, nor does it include specific cost or procedural details that would be affected by these upstream changes. Therefore, while the topics are related, the IPFR page content remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 15298,
+  "completion_tokens": 160,
+  "total_tokens": 15458,
+  "processing_time_seconds": 3.952807412000084,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598635+00:00"
+}

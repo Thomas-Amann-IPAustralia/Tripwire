@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X76958",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream changes provide detailed guidance on how to find and engage an IP attorney, including considerations about costs, expertise, and preparation for meetings. However, the IPFR page content already advises users to seek local legal representatives or IP professionals and mentions the availability of professional assistance. The changes do not contradict or update any specific factual information on the IPFR page, nor do they provide new statutory or procedural details that would require amending the existing content. The IPFR page remains accurate and current in its general guidance about engaging legal professionals for overseas IP enforcement.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 7397,
+  "completion_tokens": 143,
+  "total_tokens": 7540,
+  "processing_time_seconds": 2.9618239359999734,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599067+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X76412",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The external change updates the content of a webpage about how to find and engage an IP attorney, including considerations on costs, experience, and preparation for meetings. The IPFR page 'Ask your suppliers and sellers to help protect your IP' does mention that legal professionals such as lawyers or patent/trade-mark attorneys can be optionally involved, but it does not provide specific details about how to find or engage an attorney, nor does it provide cost estimates or procedural advice related to attorneys. Therefore, the updated information about attorneys does not affect the accuracy or currency of the IPFR page content. The IPFR page remains correct and does not require amendment based on this change.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 4359,
+  "completion_tokens": 165,
+  "total_tokens": 4524,
+  "processing_time_seconds": 3.2537583640000776,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599307+00:00"
+}

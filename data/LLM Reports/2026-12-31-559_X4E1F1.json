@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X4E1F1",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The changes to the external webpage at ttipattorney.gov.au provide detailed guidance on how to find and engage an IP attorney, including considerations on costs and preparation for meetings. However, the IPFR page content already includes a general recommendation to seek advice from a qualified legal professional such as an IP lawyer or patent/trade mark attorney, without specific procedural or cost details. The IPFR page does not currently provide detailed attorney engagement guidance or cost estimates that would be rendered inaccurate by the updated external content. Therefore, while the topics overlap, the IPFR page content remains accurate and does not require amendment based on these changes.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 9200,
+  "completion_tokens": 157,
+  "total_tokens": 9357,
+  "processing_time_seconds": 3.143338893999953,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.598800+00:00"
+}

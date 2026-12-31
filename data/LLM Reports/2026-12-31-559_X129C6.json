@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-12-31-559",
+  "ipfr_page_id": "X129C6",
+  "verdict": "NO_CHANGE",
+  "confidence": 0.85,
+  "reasoning": "The upstream change document shows a significant update to the Amazon Brand Registry webpage, focusing on brand-building tools, marketing benefits, and promotional programs such as the New Seller Success program and IP Accelerator. However, the IPFR page content primarily describes the eligibility and basic enrollment requirements for the Amazon Brand Registry as an IP protection program, emphasizing the need for a registered or pending trade mark and the provision of a government-issued trade mark registration number. The updated Amazon page does not alter these fundamental eligibility criteria or the core process of enrolling for IP protection. Instead, it expands on additional benefits and marketing tools available after enrollment, which are not currently detailed in the IPFR page. Since the IPFR page's existing content about Amazon Brand Registry remains accurate and no specific enrollment requirements or procedural details have changed, no amendment is required to maintain accuracy or currency.",
+  "suggested_changes": [],
+  "model": "gpt-4.1-mini",
+  "prompt_tokens": 3029,
+  "completion_tokens": 200,
+  "total_tokens": 3229,
+  "processing_time_seconds": 3.5599773310000273,
+  "retries": 0,
+  "schema_valid": true,
+  "generated_at": "2026-12-31T09:32:48.599181+00:00"
+}
